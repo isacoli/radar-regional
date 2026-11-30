@@ -1,76 +1,76 @@
 {
- "actualizado": "2026-11-27",
- "ventana": "26 nov 07:01 → 27 nov 07:00 (ventana del N.º 42)",
+ "actualizado": "2026-11-30",
+ "ventana": "27 nov 07:01 → 30 nov 07:00 (ventana del N.º 43)",
  "fuente": "Noticia del día por país (incluida o no en el boletín, solo fuentes de confianza) y financiamiento de los últimos 30 días",
  "nota_oportunidades": "Las oportunidades son un análisis orientativo del Radar a partir de la noticia y el financiamiento del país; no constituyen una posición oficial de la ONUDI.",
  "paises": {
   "604": {
    "nombre": "Perú",
    "principal": {
-    "texto": "El Minem y Cálidda suscribieron la adenda que inicia la masificación del gas natural en siete regiones del centro y sur, con US$ 550 millones.",
-    "fuente": "Minem (gob.pe)",
-    "fecha": "2026-11-26",
-    "url": "https://www.gob.pe/institucion/minem/noticias/1481524",
+    "texto": "El Gobierno autorizó más de S/ 1.154 millones en créditos y transferencias para la emergencia de El Niño, que pone en riesgo a más de un millón de personas en Piura.",
+    "fuente": "MEF (gob.pe)",
+    "fecha": "2026-11-28",
+    "url": "https://www.gob.pe/institucion/mef/noticias/1482274",
     "en_boletin": true,
     "en_ventana": true
    },
    "financiamiento": {
-    "texto": "El BID pone a disposición del Perú unos US$ 10.000 millones en cuatro años, US$ 4.000 millones de ellos para el sector privado vía BID Invest.",
-    "institucion": "BID y BID Invest (público)",
-    "monto": "Unos US$ 10.000 millones (indicativo, 2027-2030)",
-    "fecha": "2026-11-27",
-    "url": "https://gestion.pe/economia/bid-pone-a-disposicion-del-peru-us-10-mil-millones-los-5-frentes-de-interes-noticia/",
-    "fuente": "Gestión"
+    "texto": "Créditos suplementarios y transferencias del MEF para atender la emergencia de El Niño.",
+    "institucion": "Gobierno del Perú (MEF) (público)",
+    "monto": "S/ 1.154 millones",
+    "fecha": "2026-11-28",
+    "url": "https://www.gob.pe/institucion/mef/noticias/1482274",
+    "fuente": "MEF (gob.pe)"
    },
-   "oportunidades": "Con el gas natural llegando a siete regiones y un nuevo marco del BID para el sector privado, explorar apoyo técnico para la conversión energética de mipymes industriales del centro y sur."
+   "oportunidades": "Con El Niño golpeando pesca y agro del norte y recursos de emergencia en marcha, explorar apoyo técnico para la recuperación productiva de mipymes y cadenas agroindustriales afectadas."
   },
   "170": {
    "nombre": "Colombia",
    "principal": {
-    "texto": "Arrancó la negociación del salario mínimo de 2027 con las cifras de productividad del DANE: la productividad por hora subió y por persona ocupada cayó.",
+    "texto": "MinEnergía reconoció que los embalses (75,98 %) no llegarán a la meta del 80 % para enfrentar El Niño y reforzará el ahorro y la generación térmica.",
     "fuente": "La República",
-    "fecha": "2026-11-26",
-    "url": "https://www.larepublica.co/economia/mintrabajo-dio-inicio-a-la-negociacion-que-definira-salario-minimo-para-2027-4534284",
+    "fecha": "2026-11-28",
+    "url": "https://www.larepublica.co/economia/gobierno-reconoce-que-embalses-no-llegaran-a-meta-de-80-para-enfrentar-el-nino-4536190",
     "en_boletin": true,
     "en_ventana": true
    },
    "financiamiento": {
-    "texto": "El Congreso aprobó la adición presupuestal: unos $2,7 billones para el Fondo Milagro (reconstrucción tras el terremoto) y $1,1 billones para Colombia Mayor; pasa a sanción.",
-    "institucion": "Gobierno de Colombia (Congreso) (público)",
-    "monto": "$3,8 billones (pesos colombianos)",
-    "fecha": "2026-11-25",
-    "url": "https://www.larepublica.co/economia/camara-acogio-el-texto-de-senado-y-aprobo-el-proyecto-de-adicion-presupuestal-4533363",
+    "texto": "Un fondo público de Noruega anunció inversiones por más de US$ 100 millones en Colombia.",
+    "institucion": "Fondo público de Noruega (público)",
+    "monto": "Más de US$ 100 millones",
+    "fecha": "2026-11-29",
+    "url": "https://www.larepublica.co/economia/fondo-publico-de-noruega-invertira-mas-de-us-100-millones-en-colombia-4536335",
     "fuente": "La República"
    },
-   "oportunidades": "El debate salarial pone la productividad en el centro: ofrecer evidencia y programas de mejora productiva en planta, con recursos de reconstrucción del Fondo Milagro para la industria afectada."
+   "oportunidades": "El riesgo de estrechez energética por El Niño abre espacio para programas de eficiencia energética en la industria, que podrían atraer a inversionistas públicos europeos como el fondo noruego."
   },
   "218": {
    "nombre": "Ecuador",
    "principal": {
-    "texto": "El Gobierno publicó la lista de equipos del sector eléctrico que pagarán 0 % de IVA y de impuesto a la salida de divisas.",
-    "fuente": "El Universo",
-    "fecha": "2026-11-26",
-    "url": "https://www.eluniverso.com/economia/industrias/estos-son-los-equipos-electricos-exentos-de-iva-e-isd-ecuador-gobierno-nota/",
+    "texto": "El embalse de Mazar, clave del complejo Paute, cayó a su cota crítica por primera vez desde la crisis eléctrica de 2024.",
+    "fuente": "Primicias",
+    "fecha": "2026-11-29",
+    "url": "https://www.primicias.ec/economia/nivel-cota-caida-embalse-mazar-cortes-luz-apagones-nivel-critico-138284/",
     "en_boletin": true,
     "en_ventana": true
    },
    "financiamiento": {
-    "texto": "Celec EP inició la construcción del sistema de transmisión Palestina (Guayas), para abastecer actividades productivas, sobre todo camaroneras.",
-    "institucion": "Celec EP (público)",
-    "monto": "US$ 43,1 millones",
-    "fecha": "2026-11-26",
-    "url": "https://www.eluniverso.com/economia/industrias/construccion-sistema-de-transmision-palestina-inversion-431-millones-ecuador-2026-nota/",
-    "fuente": "El Universo"
+    "texto": "Celec adjudicó la línea de 500 kV de interconexión con el Perú; el tramo ecuatoriano suma US$ 324,6 millones.",
+    "institucion": "Celec EP con dos organismos internacionales (público)",
+    "monto": "US$ 324,6 millones",
+    "fecha": "2026-11-27",
+    "url": "https://www.primicias.ec/economia/peru-electricidad-ecuador-colombia-cortes-luz-138076/",
+    "fuente": "Primicias"
    },
-   "oportunidades": "Las exenciones a equipos eléctricos y la nueva transmisión en Guayas crean margen para proyectos de eficiencia energética y electrificación en la agroindustria y la acuicultura."
+   "oportunidades": "Con el sistema eléctrico bajo presión y la interconexión con el Perú en marcha, apoyar eficiencia energética y autogeneración limpia en la industria puede reducir la exposición a cortes."
   },
   "068": {
    "nombre": "Bolivia",
    "principal": {
-    "texto": "El Gobierno y el FMI acordaron la primera revisión del programa de US$ 1.900 millones, lo que habilita un segundo desembolso de US$ 212 millones.",
+    "texto": "Bolivia y el Perú relanzaron su Gabinete Binacional tras cinco años, con 33 de 48 propuestas consensuadas y un convenio entre sus cámaras industriales.",
     "fuente": "El Deber",
-    "fecha": "2026-11-26",
-    "url": "https://eldeber.com.bo/economia/bolivia-accede-segundo-desembolso-fmi-us-212-millones_1795744614",
+    "fecha": "2026-11-27",
+    "url": "https://eldeber.com.bo/economia/bolivia-peru-buscan-abrir-negocios-inversiones_1795819130",
     "en_boletin": true,
     "en_ventana": true
    },
@@ -82,7 +82,7 @@
     "url": "https://eldeber.com.bo/economia/bolivia-accede-segundo-desembolso-fmi-us-212-millones_1795744614",
     "fuente": "El Deber"
    },
-   "oportunidades": "Con la estabilización avanzando y tensiones por el diésel en el sector productivo, explorar apoyo a eficiencia energética y logística exportadora, incluido el uso de puertos peruanos."
+   "oportunidades": "El convenio CNI–SNI y la nueva agenda binacional abren espacio para proyectos de integración productiva entre empresas bolivianas y peruanas, en un momento de ajuste por el alza del diésel."
   },
   "076": {
    "nombre": "Brasil",
