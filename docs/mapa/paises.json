@@ -1,56 +1,56 @@
 {
- "actualizado": "2026-11-30",
- "ventana": "27 nov 07:01 → 30 nov 07:00 (ventana del N.º 43)",
+ "actualizado": "2026-12-01",
+ "ventana": "30 nov 07:01 → 1 dic 07:00 (ventana del N.º 44)",
  "fuente": "Noticia del día por país (incluida o no en el boletín, solo fuentes de confianza) y financiamiento de los últimos 30 días",
  "nota_oportunidades": "Las oportunidades son un análisis orientativo del Radar a partir de la noticia y el financiamiento del país; no constituyen una posición oficial de la ONUDI.",
  "paises": {
   "604": {
    "nombre": "Perú",
    "principal": {
-    "texto": "El Gobierno autorizó más de S/ 1.154 millones en créditos y transferencias para la emergencia de El Niño, que pone en riesgo a más de un millón de personas en Piura.",
-    "fuente": "MEF (gob.pe)",
-    "fecha": "2026-11-28",
-    "url": "https://www.gob.pe/institucion/mef/noticias/1482274",
+    "texto": "La inflación de Lima subió a 6,3 % en noviembre, su peor registro en 41 meses, por alimentos y combustibles afectados por El Niño.",
+    "fuente": "Infobae Perú",
+    "fecha": "2026-12-01",
+    "url": "https://www.infobae.com/peru/2026/12/01/la-inflacion-de-lima-metropolitana-se-dispara-63-en-noviembre-y-alcanza-su-peor-registro-desde-2023/",
     "en_boletin": true,
     "en_ventana": true
    },
    "financiamiento": {
-    "texto": "Créditos suplementarios y transferencias del MEF para atender la emergencia de El Niño.",
-    "institucion": "Gobierno del Perú (MEF) (público)",
-    "monto": "S/ 1.154 millones",
-    "fecha": "2026-11-28",
-    "url": "https://www.gob.pe/institucion/mef/noticias/1482274",
-    "fuente": "MEF (gob.pe)"
+    "texto": "Eternit invertirá para convertir al Perú en su centro de exportación de placas de yeso.",
+    "institucion": "Eternit, Grupo Etex (privado)",
+    "monto": "US$ 40 millones",
+    "fecha": "2026-12-01",
+    "url": "https://gestion.pe/economia/empresas/eternit-invierte-us-40-millones-en-peru-y-apunta-a-convertirlo-en-hub-de-exportacion-de-placas-de-yeso-noticia/",
+    "fuente": "Gestión"
    },
-   "oportunidades": "Con El Niño golpeando pesca y agro del norte y recursos de emergencia en marcha, explorar apoyo técnico para la recuperación productiva de mipymes y cadenas agroindustriales afectadas."
+   "oportunidades": "Con la inflación al alza por El Niño y nuevas inversiones manufactureras orientadas a exportar, explorar apoyo a la productividad y a la inserción exportadora de proveedores mype de esas cadenas."
   },
   "170": {
    "nombre": "Colombia",
    "principal": {
-    "texto": "MinEnergía reconoció que los embalses (75,98 %) no llegarán a la meta del 80 % para enfrentar El Niño y reforzará el ahorro y la generación térmica.",
+    "texto": "El desempleo subió a 8,4 % en octubre y Colombia perdió 325.000 ocupados en un año, con la mayor caída en el agro.",
     "fuente": "La República",
-    "fecha": "2026-11-28",
-    "url": "https://www.larepublica.co/economia/gobierno-reconoce-que-embalses-no-llegaran-a-meta-de-80-para-enfrentar-el-nino-4536190",
+    "fecha": "2026-11-30",
+    "url": "https://www.larepublica.co/economia/el-dane-reporto-325-000-ocupados-menos-en-octubre-y-la-tasa-de-desempleo-subio-a-8-4-4536860",
     "en_boletin": true,
     "en_ventana": true
    },
    "financiamiento": {
-    "texto": "Un fondo público de Noruega anunció inversiones por más de US$ 100 millones en Colombia.",
-    "institucion": "Fondo público de Noruega (público)",
-    "monto": "Más de US$ 100 millones",
-    "fecha": "2026-11-29",
-    "url": "https://www.larepublica.co/economia/fondo-publico-de-noruega-invertira-mas-de-us-100-millones-en-colombia-4536335",
-    "fuente": "La República"
+    "texto": "El Puerto de Cartagena ampliará su terminal de cruceros para pasar de 1.300 a 3.500 pasajeros embarcados.",
+    "institucion": "Puerto de Cartagena (privado)",
+    "monto": "Cerca de $60.000 millones (COP)",
+    "fecha": "2026-11-30",
+    "url": "https://www.mincit.gov.co/prensa/noticias/turismo/cartagena-sera-puerto-de-embarque-base-2026",
+    "fuente": "MinCIT"
    },
-   "oportunidades": "El riesgo de estrechez energética por El Niño abre espacio para programas de eficiencia energética en la industria, que podrían atraer a inversionistas públicos europeos como el fondo noruego."
+   "oportunidades": "Ante la pérdida de empleo rural y nuevas inversiones en infraestructura turística, explorar programas de empleo productivo y encadenamiento de mipymes locales como proveedoras."
   },
   "218": {
    "nombre": "Ecuador",
    "principal": {
-    "texto": "El embalse de Mazar, clave del complejo Paute, cayó a su cota crítica por primera vez desde la crisis eléctrica de 2024.",
-    "fuente": "Primicias",
-    "fecha": "2026-11-29",
-    "url": "https://www.primicias.ec/economia/nivel-cota-caida-embalse-mazar-cortes-luz-apagones-nivel-critico-138284/",
+    "texto": "Llegaron a Ecuador los equipos para procesar el mineral de la mina El Domo, que empezaría a producir en noviembre de 2027.",
+    "fuente": "El Universo",
+    "fecha": "2026-11-30",
+    "url": "https://www.eluniverso.com/economia/produccion/mineria-proyecto-el-domo-mina-curipamba-el-domo-equipos-arribo-puerto-compania-salazar-resources-ecuador-2026-nota/",
     "en_boletin": true,
     "en_ventana": true
    },
@@ -62,15 +62,15 @@
     "url": "https://www.primicias.ec/economia/peru-electricidad-ecuador-colombia-cortes-luz-138076/",
     "fuente": "Primicias"
    },
-   "oportunidades": "Con el sistema eléctrico bajo presión y la interconexión con el Perú en marcha, apoyar eficiencia energética y autogeneración limpia en la industria puede reducir la exposición a cortes."
+   "oportunidades": "Con nuevos proyectos mineros e inversión en transmisión eléctrica con el Perú, explorar apoyo a proveedores locales de la minería y a la eficiencia energética industrial."
   },
   "068": {
    "nombre": "Bolivia",
    "principal": {
-    "texto": "Bolivia y el Perú relanzaron su Gabinete Binacional tras cinco años, con 33 de 48 propuestas consensuadas y un convenio entre sus cámaras industriales.",
-    "fuente": "El Deber",
-    "fecha": "2026-11-27",
-    "url": "https://eldeber.com.bo/economia/bolivia-peru-buscan-abrir-negocios-inversiones_1795819130",
+    "texto": "Bolivia bajó el diésel de Bs 20,57 a Bs 18,86 por litro con su nueva fórmula de precio, pero el transporte mantiene el paro indefinido.",
+    "fuente": "Los Tiempos",
+    "fecha": "2026-11-30",
+    "url": "https://www.lostiempos.com/actualidad/economia/20261130/baja-precio-del-diesel-bs-1886-bolivia",
     "en_boletin": true,
     "en_ventana": true
    },
@@ -82,15 +82,15 @@
     "url": "https://eldeber.com.bo/economia/bolivia-accede-segundo-desembolso-fmi-us-212-millones_1795744614",
     "fuente": "El Deber"
    },
-   "oportunidades": "El convenio CNI–SNI y la nueva agenda binacional abren espacio para proyectos de integración productiva entre empresas bolivianas y peruanas, en un momento de ajuste por el alza del diésel."
+   "oportunidades": "Con costos de combustible volátiles y un programa de competitividad industrial (IBEX) en marcha, explorar asistencia en eficiencia energética y calidad para la industria exportadora."
   },
   "076": {
    "nombre": "Brasil",
    "principal": {
-    "texto": "Lula nombró al banquero Luiz Carlos Trabuco ministro de Hacienda para 2027, ante la creciente preocupación por el déficit fiscal.",
+    "texto": "Brasil registró en octubre su menor creación de empleo formal para ese mes desde 2016, muy por debajo de lo previsto.",
     "fuente": "Bloomberg Línea",
-    "fecha": "2026-11-26",
-    "url": "https://www.bloomberglinea.com/latinoamerica/brasil/lula-nombra-a-luiz-carlos-trabuco-ministro-de-hacienda-ante-el-creciente-deficit-fiscal-de-brasil/",
+    "fecha": "2026-11-30",
+    "url": "https://www.bloomberglinea.com/latinoamerica/brasil/creacion-de-empleo-formal-en-brasil-se-desploma-en-octubre-y-queda-muy-por-debajo-de-lo-previsto/",
     "en_boletin": false,
     "en_ventana": true
    },
@@ -102,15 +102,15 @@
     "url": "https://www.bloomberglinea.com/negocios/petrobras-eleva-un-12-su-plan-de-inversion-a-us122000-millones-y-promete-mantener-dividendos/",
     "fuente": "Bloomberg Línea"
    },
-   "oportunidades": "Un ajuste fiscal en Brasil puede afectar el financiamiento de Nova Indústria Brasil: seguir de cerca sus instrumentos como referencia para la región andina."
+   "oportunidades": "El enfriamiento del empleo formal y el plan de inversión de Petrobras sugieren seguir las políticas brasileñas de contenido local y empleo industrial como referencia regional."
   },
   "152": {
    "nombre": "Chile",
    "principal": {
-    "texto": "Iansa dejará de producir azúcar de remolacha después de más de 70 años y adaptará su última fábrica para procesar caña en bruto.",
+    "texto": "La economía chilena profundizó su contracción en octubre: la producción industrial cayó 3,3 % interanual, más de lo previsto.",
     "fuente": "Bloomberg Línea",
-    "fecha": "2026-11-26",
-    "url": "https://www.bloomberglinea.com/latinoamerica/chile/chile-pone-fin-a-mas-de-70-anos-de-produccion-de-azucar-de-remolacha-tras-decision-de-iansa/",
+    "fecha": "2026-11-30",
+    "url": "https://www.bloomberglinea.com/latinoamerica/chile/economia-de-chile-profundiza-su-contraccion-en-octubre-por-caida-de-la-industria-y-el-comercio/",
     "en_boletin": true,
     "en_ventana": true
    },
@@ -122,35 +122,35 @@
     "url": "https://www.df.cl/empresas/industria/blumar-confirma-negociaciones-con-agrosuper-para-vender-negocio-salmonero-y",
     "fuente": "Diario Financiero"
    },
-   "oportunidades": "El cierre de una cadena agroindustrial histórica es un caso para estudiar reconversión productiva de agricultores y plantas, útil para cadenas andinas expuestas a precios internacionales."
+   "oportunidades": "La caída industrial chilena refuerza el interés por políticas de diversificación productiva; seguir sus respuestas como referencia para los países andinos."
   },
   "032": {
    "nombre": "Argentina",
    "principal": {
-    "texto": "232 empresas iniciaron en 2026 un procedimiento preventivo de crisis para despedir o suspender personal, el peor registro de la década.",
-    "fuente": "Infobae",
-    "fecha": "2026-11-26",
-    "url": "https://www.infobae.com/economia/2026/11/26/mas-de-230-empresas-recurrieron-al-procedimiento-preventivo-de-crisis-en-2026-es-el-peor-registro-de-la-ultima-decada/",
+    "texto": "YPF, Eni y XRG arrancaron la inversión de US$ 50.750 millones de Argentina LNG para exportar gas de Vaca Muerta.",
+    "fuente": "Bloomberg Línea",
+    "fecha": "2026-11-30",
+    "url": "https://www.bloomberglinea.com/latinoamerica/argentina/argentina-lng-ypf-y-sus-socios-sellan-megainversion-para-llevar-el-gas-de-vaca-muerta-al-mundo/",
     "en_boletin": true,
     "en_ventana": true
    },
    "financiamiento": {
-    "texto": "Solicitud de ingreso al RIGI del desarrollo Narambuena (Vaca Muerta), con 606 pozos y exportaciones previstas por US$ 33.000 millones.",
-    "institucion": "YPF y Chevron (privado)",
-    "monto": "US$ 11.688 millones",
-    "fecha": "2026-11-24",
-    "url": "https://www.bloomberglinea.com/latinoamerica/argentina/vaca-muerta-ypf-presenta-otro-megaproyecto-al-rigi-por-us11688-millones/",
+    "texto": "Arranque de la inversión del proyecto de GNL Argentina LNG.",
+    "institucion": "YPF, Eni y XRG (privado)",
+    "monto": "US$ 50.750 millones",
+    "fecha": "2026-11-30",
+    "url": "https://www.bloomberglinea.com/latinoamerica/argentina/argentina-lng-ypf-y-sus-socios-sellan-megainversion-para-llevar-el-gas-de-vaca-muerta-al-mundo/",
     "fuente": "Bloomberg Línea"
    },
-   "oportunidades": "La ola de crisis en sectores intensivos en empleo muestra el valor de programas de reconversión y productividad para pymes industriales, aplicables también en los países andinos."
+   "oportunidades": "La megainversión en GNL abre espacio para desarrollar proveedores industriales locales y estándares de contenido nacional, un modelo de referencia para los países andinos."
   },
   "484": {
    "nombre": "México",
    "principal": {
-    "texto": "Banxico subió a 1,9 % su pronóstico de crecimiento para 2026, cerca de la estimación del Gobierno.",
+    "texto": "Los ingresos presupuestarios de México cayeron 1,7 % real hasta octubre por la menor renta petrolera y del ISR.",
     "fuente": "Bloomberg Línea",
-    "fecha": "2026-11-26",
-    "url": "https://www.bloomberglinea.com/latinoamerica/mexico/banxico-sube-a-19-pronostico-de-crecimiento-para-2026-y-se-acerca-a-estimado-del-gobierno/",
+    "fecha": "2026-11-30",
+    "url": "https://www.bloomberglinea.com/latinoamerica/mexico/ingresos-de-mexico-se-contraen-a-octubre-golpeados-por-caida-en-petroleo-e-isr/",
     "en_boletin": false,
     "en_ventana": true
    },
@@ -162,15 +162,15 @@
     "url": "https://www.bloomberglinea.com/latinoamerica/mexico/cfe-fibra-e-realiza-nueva-emision-de-capital-por-us776-millones-para-financiar-redes-electricas-de-mexico/",
     "fuente": "Bloomberg Línea"
    },
-   "oportunidades": "Con un crecimiento moderado, el nearshoring mexicano sigue siendo un referente para atraer proveedores industriales; útil como comparación para la región andina."
+   "oportunidades": "Con presión fiscal y financiamiento en infraestructura energética, seguir cómo México sostiene su inversión industrial y de energía como referencia para la región."
   },
   "862": {
    "nombre": "Venezuela",
    "principal": {
-    "texto": "Se reportó un incendio en la refinería de Amuay (Falcón); versiones locales apuntan a la Planta 1 y a una posible fuga de combustible.",
+    "texto": "La líder opositora María Corina Machado presentó un plan con menos regalías y nuevas licitaciones para atraer inversión petrolera a Venezuela.",
     "fuente": "Bloomberg Línea",
-    "fecha": "2026-11-26",
-    "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/amuay-que-esta-pasando-con-el-incendio-en-la-refineria-de-falcon-hoy-26-de-noviembre/",
+    "fecha": "2026-11-30",
+    "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/menos-regalias-y-nuevas-licitaciones-asi-es-el-plan-de-machado-para-atraer-inversion-petrolera-a-venezuela/",
     "en_boletin": false,
     "en_ventana": true
    },
@@ -182,7 +182,7 @@
     "url": "https://www.larepublica.co/globoeconomia/bid-establece-un-limite-maximo-indicativo-de-us-6-000-millones-para-prestamos-a-venezuela-4531259",
     "fuente": "La República"
    },
-   "oportunidades": "Los incidentes en refinerías muestran la necesidad de seguridad industrial y mantenimiento; una línea de cooperación técnica a seguir, junto con el financiamiento del BID ya registrado."
+   "oportunidades": "Los planes para reabrir el sector energético y el marco de financiamiento del BID sugieren seguir posibles programas de reactivación industrial y de proveedores."
   },
   "858": {
    "nombre": "Uruguay",
@@ -272,7 +272,7 @@
     "fecha": "2026-11-26",
     "url": "https://www.bloomberglinea.com/latinoamerica/guatemala/las-consecuencias-de-que-arevalo-vete-el-presupuesto-2027-aprobado-por-el-congreso-de-guatemala/",
     "en_boletin": false,
-    "en_ventana": true
+    "en_ventana": false
    },
    "financiamiento": {
     "texto": "No se registran operaciones de financiamiento en los últimos 30 días.",
