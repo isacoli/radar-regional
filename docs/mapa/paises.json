@@ -1,36 +1,36 @@
 {
- "actualizado": "2026-12-01",
- "ventana": "30 nov 07:01 → 1 dic 07:00 (ventana del N.º 44)",
+ "actualizado": "2026-12-02",
+ "ventana": "1 dic 07:01 → 2 dic 07:00 (ventana del N.º 45)",
  "fuente": "Noticia del día por país (incluida o no en el boletín, solo fuentes de confianza) y financiamiento de los últimos 30 días",
  "nota_oportunidades": "Las oportunidades son un análisis orientativo del Radar a partir de la noticia y el financiamiento del país; no constituyen una posición oficial de la ONUDI.",
  "paises": {
   "604": {
    "nombre": "Perú",
    "principal": {
-    "texto": "La inflación de Lima subió a 6,3 % en noviembre, su peor registro en 41 meses, por alimentos y combustibles afectados por El Niño.",
-    "fuente": "Infobae Perú",
+    "texto": "El Gobierno pidió cerrar el Reinfo y aprobar la Ley MAPE; tras las críticas, el Congreso revisará la propuesta de ampliar ese registro minero.",
+    "fuente": "Gestión",
     "fecha": "2026-12-01",
-    "url": "https://www.infobae.com/peru/2026/12/01/la-inflacion-de-lima-metropolitana-se-dispara-63-en-noviembre-y-alcanza-su-peor-registro-desde-2023/",
+    "url": "https://gestion.pe/economia/ley-mape-congreso-revisara-propuesta-para-extender-reinfo-tras-cuestionamientos-por-defensa-a-mineria-ilegal-noticia/",
     "en_boletin": true,
     "en_ventana": true
    },
    "financiamiento": {
-    "texto": "Eternit invertirá para convertir al Perú en su centro de exportación de placas de yeso.",
-    "institucion": "Eternit, Grupo Etex (privado)",
-    "monto": "US$ 40 millones",
+    "texto": "Segunda convocatoria de Concursos Regionales con 11 instrumentos no reembolsables para mipymes, startups y productores de siete regiones.",
+    "institucion": "ProInnóvate, PRODUCE (público)",
+    "monto": "Más de S/ 4 millones",
     "fecha": "2026-12-01",
-    "url": "https://gestion.pe/economia/empresas/eternit-invierte-us-40-millones-en-peru-y-apunta-a-convertirlo-en-hub-de-exportacion-de-placas-de-yeso-noticia/",
-    "fuente": "Gestión"
+    "url": "https://www.gob.pe/institucion/produce/noticias/1483480-proinnovate-recibe-128-postulaciones-en-la-segunda-convocatoria-de-concursos-regionales",
+    "fuente": "PRODUCE (gob.pe)"
    },
-   "oportunidades": "Con la inflación al alza por El Niño y nuevas inversiones manufactureras orientadas a exportar, explorar apoyo a la productividad y a la inserción exportadora de proveedores mype de esas cadenas."
+   "oportunidades": "La formalización de la pequeña minería y los fondos regionales de innovación abren espacio para apoyar cadenas de valor mineras formales y la productividad de mipymes en regiones."
   },
   "170": {
    "nombre": "Colombia",
    "principal": {
-    "texto": "El desempleo subió a 8,4 % en octubre y Colombia perdió 325.000 ocupados en un año, con la mayor caída en el agro.",
+    "texto": "Gobierno y ponentes terminaron sin radicar la ponencia de la Ley de Rescate; la negociación se concentra en los ajustes al IVA.",
     "fuente": "La República",
-    "fecha": "2026-11-30",
-    "url": "https://www.larepublica.co/economia/el-dane-reporto-325-000-ocupados-menos-en-octubre-y-la-tasa-de-desempleo-subio-a-8-4-4536860",
+    "fecha": "2026-12-01",
+    "url": "https://www.larepublica.co/economia/gobierno-y-ponentes-levantan-reunion-y-no-habra-ponencia-de-ley-de-rescate-4538364",
     "en_boletin": true,
     "en_ventana": true
    },
@@ -42,15 +42,15 @@
     "url": "https://www.mincit.gov.co/prensa/noticias/turismo/cartagena-sera-puerto-de-embarque-base-2026",
     "fuente": "MinCIT"
    },
-   "oportunidades": "Ante la pérdida de empleo rural y nuevas inversiones en infraestructura turística, explorar programas de empleo productivo y encadenamiento de mipymes locales como proveedoras."
+   "oportunidades": "Con la reforma tributaria en suspenso y nuevas inversiones portuarias en turismo, seguir cómo los cambios fiscales afectan a la industria y apoyar encadenamientos locales de proveedores."
   },
   "218": {
    "nombre": "Ecuador",
    "principal": {
-    "texto": "Llegaron a Ecuador los equipos para procesar el mineral de la mina El Domo, que empezaría a producir en noviembre de 2027.",
-    "fuente": "El Universo",
-    "fecha": "2026-11-30",
-    "url": "https://www.eluniverso.com/economia/produccion/mineria-proyecto-el-domo-mina-curipamba-el-domo-equipos-arribo-puerto-compania-salazar-resources-ecuador-2026-nota/",
+    "texto": "El proyecto de ley urgente de Noboa por El Niño plantea prorrogar impuestos, diferir créditos y frenar desalojos.",
+    "fuente": "Primicias",
+    "fecha": "2026-12-01",
+    "url": "https://www.primicias.ec/economia/proyecto-ley-ecuador-daniel-noboa-impuestos-diferimiento-iess-biess-creditos-fenomeno-nino-138409/",
     "en_boletin": true,
     "en_ventana": true
    },
@@ -62,15 +62,15 @@
     "url": "https://www.primicias.ec/economia/peru-electricidad-ecuador-colombia-cortes-luz-138076/",
     "fuente": "Primicias"
    },
-   "oportunidades": "Con nuevos proyectos mineros e inversión en transmisión eléctrica con el Perú, explorar apoyo a proveedores locales de la minería y a la eficiencia energética industrial."
+   "oportunidades": "El alivio por El Niño y la nueva interconexión eléctrica con el Perú sugieren explorar apoyo a la recuperación productiva de empresas afectadas y a la eficiencia energética industrial."
   },
   "068": {
    "nombre": "Bolivia",
    "principal": {
-    "texto": "Bolivia bajó el diésel de Bs 20,57 a Bs 18,86 por litro con su nueva fórmula de precio, pero el transporte mantiene el paro indefinido.",
-    "fuente": "Los Tiempos",
-    "fecha": "2026-11-30",
-    "url": "https://www.lostiempos.com/actualidad/economia/20261130/baja-precio-del-diesel-bs-1886-bolivia",
+    "texto": "Fracasó el diálogo entre el Gobierno y los choferes y el paro nacional continúa por el decreto de precios variables del diésel.",
+    "fuente": "El Deber",
+    "fecha": "2026-12-02",
+    "url": "https://eldeber.com.bo/economia/fracasa-dialogo-gobierno-choferes-prolonga-paro-nacional_1796208194",
     "en_boletin": true,
     "en_ventana": true
    },
@@ -82,7 +82,7 @@
     "url": "https://eldeber.com.bo/economia/bolivia-accede-segundo-desembolso-fmi-us-212-millones_1795744614",
     "fuente": "El Deber"
    },
-   "oportunidades": "Con costos de combustible volátiles y un programa de competitividad industrial (IBEX) en marcha, explorar asistencia en eficiencia energética y calidad para la industria exportadora."
+   "oportunidades": "El conflicto por el diésel y el apoyo del FMI al programa económico muestran la urgencia de reducir costos logísticos y energéticos de la industria; explorar eficiencia energética en el transporte de carga."
   },
   "076": {
    "nombre": "Brasil",
@@ -92,7 +92,7 @@
     "fecha": "2026-11-30",
     "url": "https://www.bloomberglinea.com/latinoamerica/brasil/creacion-de-empleo-formal-en-brasil-se-desploma-en-octubre-y-queda-muy-por-debajo-de-lo-previsto/",
     "en_boletin": false,
-    "en_ventana": true
+    "en_ventana": false
    },
    "financiamiento": {
     "texto": "Plan de negocios quinquenal 12 % mayor que el anterior (US$ 109.000 millones), con más recursos para producción y refinación de petróleo.",
@@ -107,11 +107,11 @@
   "152": {
    "nombre": "Chile",
    "principal": {
-    "texto": "La economía chilena profundizó su contracción en octubre: la producción industrial cayó 3,3 % interanual, más de lo previsto.",
+    "texto": "El Imacec cayó 0,1 % en octubre frente a septiembre, por debajo de lo previsto, y el banco central advirtió que la recuperación tardará más.",
     "fuente": "Bloomberg Línea",
-    "fecha": "2026-11-30",
-    "url": "https://www.bloomberglinea.com/latinoamerica/chile/economia-de-chile-profundiza-su-contraccion-en-octubre-por-caida-de-la-industria-y-el-comercio/",
-    "en_boletin": true,
+    "fecha": "2026-12-01",
+    "url": "https://www.bloomberglinea.com/latinoamerica/chile/economia-chilena-cae-en-octubre-y-el-banco-central-advierte-que-la-recuperacion-tardara-mas/",
+    "en_boletin": false,
     "en_ventana": true
    },
    "financiamiento": {
@@ -122,35 +122,35 @@
     "url": "https://www.df.cl/empresas/industria/blumar-confirma-negociaciones-con-agrosuper-para-vender-negocio-salmonero-y",
     "fuente": "Diario Financiero"
    },
-   "oportunidades": "La caída industrial chilena refuerza el interés por políticas de diversificación productiva; seguir sus respuestas como referencia para los países andinos."
+   "oportunidades": "La debilidad de la actividad chilena y las inversiones en agroindustria acuícola sugieren observar estrategias de diversificación productiva útiles para la región andina."
   },
   "032": {
    "nombre": "Argentina",
    "principal": {
-    "texto": "YPF, Eni y XRG arrancaron la inversión de US$ 50.750 millones de Argentina LNG para exportar gas de Vaca Muerta.",
-    "fuente": "Bloomberg Línea",
-    "fecha": "2026-11-30",
-    "url": "https://www.bloomberglinea.com/latinoamerica/argentina/argentina-lng-ypf-y-sus-socios-sellan-megainversion-para-llevar-el-gas-de-vaca-muerta-al-mundo/",
+    "texto": "GeoPark avanzará en Vaca Muerta con beneficios tributarios, aduaneros y cambiarios para invertir US$ 1.068 millones.",
+    "fuente": "La República",
+    "fecha": "2026-12-01",
+    "url": "https://www.larepublica.co/empresas/geopark-avanzara-en-vaca-muerta-con-incentivos-a-su-inversion-de-us-1-068-millones-4538068",
     "en_boletin": true,
     "en_ventana": true
    },
    "financiamiento": {
-    "texto": "Arranque de la inversión del proyecto de GNL Argentina LNG.",
-    "institucion": "YPF, Eni y XRG (privado)",
-    "monto": "US$ 50.750 millones",
-    "fecha": "2026-11-30",
-    "url": "https://www.bloomberglinea.com/latinoamerica/argentina/argentina-lng-ypf-y-sus-socios-sellan-megainversion-para-llevar-el-gas-de-vaca-muerta-al-mundo/",
-    "fuente": "Bloomberg Línea"
+    "texto": "Beneficios tributarios, aduaneros y cambiarios para desarrollar dos bloques en Vaca Muerta y llegar a 20.000 barriles diarios.",
+    "institucion": "GeoPark (privado)",
+    "monto": "US$ 1.068 millones",
+    "fecha": "2026-12-01",
+    "url": "https://www.larepublica.co/empresas/geopark-avanzara-en-vaca-muerta-con-incentivos-a-su-inversion-de-us-1-068-millones-4538068",
+    "fuente": "La República"
    },
-   "oportunidades": "La megainversión en GNL abre espacio para desarrollar proveedores industriales locales y estándares de contenido nacional, un modelo de referencia para los países andinos."
+   "oportunidades": "Los incentivos a grandes inversiones energéticas son una referencia para atraer capital; observar cómo se generan proveedores locales y contenido nacional."
   },
   "484": {
    "nombre": "México",
    "principal": {
-    "texto": "Los ingresos presupuestarios de México cayeron 1,7 % real hasta octubre por la menor renta petrolera y del ISR.",
+    "texto": "México figura con Costa Rica y Colombia entre los países de la OCDE con menor inflación energética, en un mes en que la energía impulsó la inflación del bloque.",
     "fuente": "Bloomberg Línea",
-    "fecha": "2026-11-30",
-    "url": "https://www.bloomberglinea.com/latinoamerica/mexico/ingresos-de-mexico-se-contraen-a-octubre-golpeados-por-caida-en-petroleo-e-isr/",
+    "fecha": "2026-12-01",
+    "url": "https://www.bloomberglinea.com/latinoamerica/mexico/costa-rica-mexico-y-colombia-entre-los-paises-de-la-ocde-con-inflacion-energetica-mas-baja/",
     "en_boletin": false,
     "en_ventana": true
    },
@@ -162,16 +162,16 @@
     "url": "https://www.bloomberglinea.com/latinoamerica/mexico/cfe-fibra-e-realiza-nueva-emision-de-capital-por-us776-millones-para-financiar-redes-electricas-de-mexico/",
     "fuente": "Bloomberg Línea"
    },
-   "oportunidades": "Con presión fiscal y financiamiento en infraestructura energética, seguir cómo México sostiene su inversión industrial y de energía como referencia para la región."
+   "oportunidades": "Precios energéticos contenidos y nuevas emisiones para redes de transmisión ofrecen una referencia sobre financiamiento de infraestructura eléctrica para la industria."
   },
   "862": {
    "nombre": "Venezuela",
    "principal": {
-    "texto": "La líder opositora María Corina Machado presentó un plan con menos regalías y nuevas licitaciones para atraer inversión petrolera a Venezuela.",
-    "fuente": "Bloomberg Línea",
-    "fecha": "2026-11-30",
-    "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/menos-regalias-y-nuevas-licitaciones-asi-es-el-plan-de-machado-para-atraer-inversion-petrolera-a-venezuela/",
-    "en_boletin": false,
+    "texto": "GeoPark asumió el bloque Bare y prepara la reactivación de hasta 400 pozos para pasar de 11.000 a cerca de 90.000 barriles diarios.",
+    "fuente": "La República",
+    "fecha": "2026-12-01",
+    "url": "https://www.larepublica.co/empresas/geopark-asumio-el-bloque-bare-en-venezuela-y-alista-la-reactivacion-de-hasta-400-pozos-4538148",
+    "en_boletin": true,
     "en_ventana": true
    },
    "financiamiento": {
@@ -182,7 +182,7 @@
     "url": "https://www.larepublica.co/globoeconomia/bid-establece-un-limite-maximo-indicativo-de-us-6-000-millones-para-prestamos-a-venezuela-4531259",
     "fuente": "La República"
    },
-   "oportunidades": "Los planes para reabrir el sector energético y el marco de financiamiento del BID sugieren seguir posibles programas de reactivación industrial y de proveedores."
+   "oportunidades": "La reactivación petrolera con capital regional y el marco indicativo del BID sugieren seguir posibles programas de proveedores y reactivación industrial."
   },
   "858": {
    "nombre": "Uruguay",
@@ -327,12 +327,12 @@
   "188": {
    "nombre": "Costa Rica",
    "principal": {
-    "texto": "Costa Rica habría perdido unos US$ 2.000 millones por la extracción ilegal de oro en Crucitas; la presidenta pidió endurecer las sanciones.",
-    "fuente": "Infobae",
-    "fecha": "2026-11-25",
-    "url": "https://www.infobae.com/costa-rica/2026/11/25/costa-rica-habria-perdido-usd-2000-millones-por-la-extraccion-ilegal-de-oro-en-crucitas-se-nos-esta-saliendo-de-las-manos/",
+    "texto": "Costa Rica figura con México y Colombia entre los países de la OCDE con menor inflación energética.",
+    "fuente": "Bloomberg Línea",
+    "fecha": "2026-12-01",
+    "url": "https://www.bloomberglinea.com/latinoamerica/mexico/costa-rica-mexico-y-colombia-entre-los-paises-de-la-ocde-con-inflacion-energetica-mas-baja/",
     "en_boletin": false,
-    "en_ventana": false
+    "en_ventana": true
    },
    "financiamiento": {
     "texto": "No se registran operaciones de financiamiento en los últimos 30 días.",

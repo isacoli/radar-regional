@@ -1,0 +1,348 @@
+{
+ "actualizado": "2026-12-02",
+ "ventana": "1 dic 07:01 → 2 dic 07:00 (ventana del N.º 45)",
+ "fuente": "Noticia del día por país (incluida o no en el boletín, solo fuentes de confianza) y financiamiento de los últimos 30 días",
+ "nota_oportunidades": "Las oportunidades son un análisis orientativo del Radar a partir de la noticia y el financiamiento del país; no constituyen una posición oficial de la ONUDI.",
+ "paises": {
+  "604": {
+   "nombre": "Perú",
+   "principal": {
+    "texto": "El Gobierno pidió cerrar el Reinfo y aprobar la Ley MAPE; tras las críticas, el Congreso revisará la propuesta de ampliar ese registro minero.",
+    "fuente": "Gestión",
+    "fecha": "2026-12-01",
+    "url": "https://gestion.pe/economia/ley-mape-congreso-revisara-propuesta-para-extender-reinfo-tras-cuestionamientos-por-defensa-a-mineria-ilegal-noticia/",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Segunda convocatoria de Concursos Regionales con 11 instrumentos no reembolsables para mipymes, startups y productores de siete regiones.",
+    "institucion": "ProInnóvate, PRODUCE (público)",
+    "monto": "Más de S/ 4 millones",
+    "fecha": "2026-12-01",
+    "url": "https://www.gob.pe/institucion/produce/noticias/1483480-proinnovate-recibe-128-postulaciones-en-la-segunda-convocatoria-de-concursos-regionales",
+    "fuente": "PRODUCE (gob.pe)"
+   },
+   "oportunidades": "La formalización de la pequeña minería y los fondos regionales de innovación abren espacio para apoyar cadenas de valor mineras formales y la productividad de mipymes en regiones."
+  },
+  "170": {
+   "nombre": "Colombia",
+   "principal": {
+    "texto": "Gobierno y ponentes terminaron sin radicar la ponencia de la Ley de Rescate; la negociación se concentra en los ajustes al IVA.",
+    "fuente": "La República",
+    "fecha": "2026-12-01",
+    "url": "https://www.larepublica.co/economia/gobierno-y-ponentes-levantan-reunion-y-no-habra-ponencia-de-ley-de-rescate-4538364",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "El Puerto de Cartagena ampliará su terminal de cruceros para pasar de 1.300 a 3.500 pasajeros embarcados.",
+    "institucion": "Puerto de Cartagena (privado)",
+    "monto": "Cerca de $60.000 millones (COP)",
+    "fecha": "2026-11-30",
+    "url": "https://www.mincit.gov.co/prensa/noticias/turismo/cartagena-sera-puerto-de-embarque-base-2026",
+    "fuente": "MinCIT"
+   },
+   "oportunidades": "Con la reforma tributaria en suspenso y nuevas inversiones portuarias en turismo, seguir cómo los cambios fiscales afectan a la industria y apoyar encadenamientos locales de proveedores."
+  },
+  "218": {
+   "nombre": "Ecuador",
+   "principal": {
+    "texto": "El proyecto de ley urgente de Noboa por El Niño plantea prorrogar impuestos, diferir créditos y frenar desalojos.",
+    "fuente": "Primicias",
+    "fecha": "2026-12-01",
+    "url": "https://www.primicias.ec/economia/proyecto-ley-ecuador-daniel-noboa-impuestos-diferimiento-iess-biess-creditos-fenomeno-nino-138409/",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Celec adjudicó la línea de 500 kV de interconexión con el Perú; el tramo ecuatoriano suma US$ 324,6 millones.",
+    "institucion": "Celec EP con dos organismos internacionales (público)",
+    "monto": "US$ 324,6 millones",
+    "fecha": "2026-11-27",
+    "url": "https://www.primicias.ec/economia/peru-electricidad-ecuador-colombia-cortes-luz-138076/",
+    "fuente": "Primicias"
+   },
+   "oportunidades": "El alivio por El Niño y la nueva interconexión eléctrica con el Perú sugieren explorar apoyo a la recuperación productiva de empresas afectadas y a la eficiencia energética industrial."
+  },
+  "068": {
+   "nombre": "Bolivia",
+   "principal": {
+    "texto": "Fracasó el diálogo entre el Gobierno y los choferes y el paro nacional continúa por el decreto de precios variables del diésel.",
+    "fuente": "El Deber",
+    "fecha": "2026-12-02",
+    "url": "https://eldeber.com.bo/economia/fracasa-dialogo-gobierno-choferes-prolonga-paro-nacional_1796208194",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Segundo desembolso del programa del Servicio Ampliado, sujeto a la aprobación del Directorio del FMI (esperado en diciembre).",
+    "institucion": "FMI (público)",
+    "monto": "US$ 212 millones",
+    "fecha": "2026-11-26",
+    "url": "https://eldeber.com.bo/economia/bolivia-accede-segundo-desembolso-fmi-us-212-millones_1795744614",
+    "fuente": "El Deber"
+   },
+   "oportunidades": "El conflicto por el diésel y el apoyo del FMI al programa económico muestran la urgencia de reducir costos logísticos y energéticos de la industria; explorar eficiencia energética en el transporte de carga."
+  },
+  "076": {
+   "nombre": "Brasil",
+   "principal": {
+    "texto": "Brasil registró en octubre su menor creación de empleo formal para ese mes desde 2016, muy por debajo de lo previsto.",
+    "fuente": "Bloomberg Línea",
+    "fecha": "2026-11-30",
+    "url": "https://www.bloomberglinea.com/latinoamerica/brasil/creacion-de-empleo-formal-en-brasil-se-desploma-en-octubre-y-queda-muy-por-debajo-de-lo-previsto/",
+    "en_boletin": false,
+    "en_ventana": false
+   },
+   "financiamiento": {
+    "texto": "Plan de negocios quinquenal 12 % mayor que el anterior (US$ 109.000 millones), con más recursos para producción y refinación de petróleo.",
+    "institucion": "Petrobras (público)",
+    "monto": "US$ 122.000 millones (plan 2027-2031)",
+    "fecha": "2026-11-23",
+    "url": "https://www.bloomberglinea.com/negocios/petrobras-eleva-un-12-su-plan-de-inversion-a-us122000-millones-y-promete-mantener-dividendos/",
+    "fuente": "Bloomberg Línea"
+   },
+   "oportunidades": "El enfriamiento del empleo formal y el plan de inversión de Petrobras sugieren seguir las políticas brasileñas de contenido local y empleo industrial como referencia regional."
+  },
+  "152": {
+   "nombre": "Chile",
+   "principal": {
+    "texto": "El Imacec cayó 0,1 % en octubre frente a septiembre, por debajo de lo previsto, y el banco central advirtió que la recuperación tardará más.",
+    "fuente": "Bloomberg Línea",
+    "fecha": "2026-12-01",
+    "url": "https://www.bloomberglinea.com/latinoamerica/chile/economia-chilena-cae-en-octubre-y-el-banco-central-advierte-que-la-recuperacion-tardara-mas/",
+    "en_boletin": false,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Negociación para comprar el 100 % de Salmones Blumar; US$ 40 millones quedarían retenidos y sujetos a metas de crecimiento.",
+    "institucion": "Empresas Agrosuper (privado)",
+    "monto": "US$ 540 millones (valor empresa)",
+    "fecha": "2026-11-04",
+    "url": "https://www.df.cl/empresas/industria/blumar-confirma-negociaciones-con-agrosuper-para-vender-negocio-salmonero-y",
+    "fuente": "Diario Financiero"
+   },
+   "oportunidades": "La debilidad de la actividad chilena y las inversiones en agroindustria acuícola sugieren observar estrategias de diversificación productiva útiles para la región andina."
+  },
+  "032": {
+   "nombre": "Argentina",
+   "principal": {
+    "texto": "GeoPark avanzará en Vaca Muerta con beneficios tributarios, aduaneros y cambiarios para invertir US$ 1.068 millones.",
+    "fuente": "La República",
+    "fecha": "2026-12-01",
+    "url": "https://www.larepublica.co/empresas/geopark-avanzara-en-vaca-muerta-con-incentivos-a-su-inversion-de-us-1-068-millones-4538068",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Beneficios tributarios, aduaneros y cambiarios para desarrollar dos bloques en Vaca Muerta y llegar a 20.000 barriles diarios.",
+    "institucion": "GeoPark (privado)",
+    "monto": "US$ 1.068 millones",
+    "fecha": "2026-12-01",
+    "url": "https://www.larepublica.co/empresas/geopark-avanzara-en-vaca-muerta-con-incentivos-a-su-inversion-de-us-1-068-millones-4538068",
+    "fuente": "La República"
+   },
+   "oportunidades": "Los incentivos a grandes inversiones energéticas son una referencia para atraer capital; observar cómo se generan proveedores locales y contenido nacional."
+  },
+  "484": {
+   "nombre": "México",
+   "principal": {
+    "texto": "México figura con Costa Rica y Colombia entre los países de la OCDE con menor inflación energética, en un mes en que la energía impulsó la inflación del bloque.",
+    "fuente": "Bloomberg Línea",
+    "fecha": "2026-12-01",
+    "url": "https://www.bloomberglinea.com/latinoamerica/mexico/costa-rica-mexico-y-colombia-entre-los-paises-de-la-ocde-con-inflacion-energetica-mas-baja/",
+    "en_boletin": false,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Emisión de capital para financiar redes eléctricas de transmisión, la mayor de México en ocho años según la CFE.",
+    "institucion": "CFE Fibra E (público)",
+    "monto": "US$ 776 millones",
+    "fecha": "2026-11-18",
+    "url": "https://www.bloomberglinea.com/latinoamerica/mexico/cfe-fibra-e-realiza-nueva-emision-de-capital-por-us776-millones-para-financiar-redes-electricas-de-mexico/",
+    "fuente": "Bloomberg Línea"
+   },
+   "oportunidades": "Precios energéticos contenidos y nuevas emisiones para redes de transmisión ofrecen una referencia sobre financiamiento de infraestructura eléctrica para la industria."
+  },
+  "862": {
+   "nombre": "Venezuela",
+   "principal": {
+    "texto": "GeoPark asumió el bloque Bare y prepara la reactivación de hasta 400 pozos para pasar de 11.000 a cerca de 90.000 barriles diarios.",
+    "fuente": "La República",
+    "fecha": "2026-12-01",
+    "url": "https://www.larepublica.co/empresas/geopark-asumio-el-bloque-bare-en-venezuela-y-alista-la-reactivacion-de-hasta-400-pozos-4538148",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Techo indicativo para posibles préstamos al sector público venezolano durante el compromiso previsto de dos años.",
+    "institucion": "BID (público)",
+    "monto": "Hasta US$ 6.000 millones (límite indicativo a dos años)",
+    "fecha": "2026-11-23",
+    "url": "https://www.larepublica.co/globoeconomia/bid-establece-un-limite-maximo-indicativo-de-us-6-000-millones-para-prestamos-a-venezuela-4531259",
+    "fuente": "La República"
+   },
+   "oportunidades": "La reactivación petrolera con capital regional y el marco indicativo del BID sugieren seguir posibles programas de proveedores y reactivación industrial."
+  },
+  "858": {
+   "nombre": "Uruguay",
+   "principal": {
+    "texto": "WorkNomads planea un espacio de coworking y vivienda de 200 unidades en Colonia para atraer a profesionales remotos que trabajan en Buenos Aires.",
+    "fuente": "Bloomberg Línea",
+    "fecha": "2026-11-24",
+    "url": "https://www.bloomberglinea.com/latinoamerica/uruguay/un-proyecto-inmobiliario-en-uruguay-busca-atraer-a-jovenes-profesionales-que-trabajan-en-buenos-aires/",
+    "en_boletin": false,
+    "en_ventana": false
+   },
+   "financiamiento": {
+    "texto": "Nuevo servicio ferroviario de carga con siete locomotoras Wabtec y terminales de transferencia, para llevar cargas de Argentina, Brasil y Paraguay al puerto de Montevideo.",
+    "institucion": "Grupo RAS (privado)",
+    "monto": "US$ 102 millones",
+    "fecha": "2026-11-21",
+    "url": "https://www.larepublica.co/globoeconomia/se-inauguro-nuevo-servicio-ferroviario-de-carga-en-uruguay-con-millonaria-inversion-4530172",
+    "fuente": "La República"
+   },
+   "oportunidades": "Proyectos que atraen talento remoto muestran cómo los servicios basados en conocimiento pueden dinamizar economías locales; referencia para estrategias digitales."
+  },
+  "600": {
+   "nombre": "Paraguay",
+   "principal": {
+    "texto": "La Fiscalía ordenó detener al hermano del expresidente Santiago Peña por presunto lavado vinculado a la intervención de Ueno Bank.",
+    "fuente": "La República",
+    "fecha": "2026-11-23",
+    "url": "https://www.larepublica.co/globoeconomia/ordenan-captura-preventiva-contra-el-hermano-del-expresidente-santiago-pena-en-paraguay-4531294",
+    "en_boletin": false,
+    "en_ventana": false
+   },
+   "financiamiento": {
+    "texto": "No se registran operaciones de financiamiento en los últimos 30 días.",
+    "institucion": null,
+    "monto": null,
+    "fecha": null,
+    "url": null,
+    "fuente": null
+   },
+   "oportunidades": "Tras la crisis de Ueno Bank, la estabilidad del crédito a pymes productivas cobra importancia; hay espacio para compartir instrumentos de garantía."
+  },
+  "222": {
+   "nombre": "El Salvador",
+   "principal": {
+    "texto": "El Banco Mundial aprobó US$ 230 millones para un programa habitacional que beneficiaría a unas 39.000 familias de ingresos bajos y medios entre 2027 y 2031.",
+    "fuente": "Infobae",
+    "fecha": "2026-11-25",
+    "url": "https://www.infobae.com/el-salvador/2026/11/26/banco-mundial-aprobo-un-programa-habitacional-en-el-salvador-donde-el-deficit-afecta-al-68-de-los-hogares/",
+    "en_boletin": false,
+    "en_ventana": false
+   },
+   "financiamiento": {
+    "texto": "Programa habitacional para unas 39.000 familias de ingresos bajos y medios entre 2027 y 2031.",
+    "institucion": "Banco Mundial (público)",
+    "monto": "US$ 230 millones (primera etapa)",
+    "fecha": "2026-11-25",
+    "url": "https://www.infobae.com/el-salvador/2026/11/26/banco-mundial-aprobo-un-programa-habitacional-en-el-salvador-donde-el-deficit-afecta-al-68-de-los-hogares/",
+    "fuente": "Infobae"
+   },
+   "oportunidades": "El programa de vivienda puede abrir demanda para fabricantes locales de materiales de construcción; una oportunidad para promover materiales eficientes y de bajo carbono."
+  },
+  "591": {
+   "nombre": "Panamá",
+   "principal": {
+    "texto": "Los puertos de Panamá movilizaron más de 8,4 millones de TEU entre enero y octubre de 2026; SSA Marine MIT lideró con un alza de 16,9 %.",
+    "fuente": "Infobae",
+    "fecha": "2026-11-25",
+    "url": "https://www.infobae.com/panama/2026/11/25/puertos-en-panama-movilizan-mas-de-84-millones-de-teu-durante-los-primeros-diez-meses-de-2026/",
+    "en_boletin": false,
+    "en_ventana": false
+   },
+   "financiamiento": {
+    "texto": "No se registran operaciones de financiamiento en los últimos 30 días.",
+    "institucion": null,
+    "monto": null,
+    "fecha": null,
+    "url": null,
+    "fuente": null
+   },
+   "oportunidades": "El dinamismo portuario refuerza a Panamá como centro logístico; una oportunidad para conectar exportadores andinos con servicios logísticos y de valor agregado."
+  },
+  "320": {
+   "nombre": "Guatemala",
+   "principal": {
+    "texto": "El presidente Arévalo vetará el presupuesto 2027 aprobado por el Congreso por los recortes a educación, salud y seguridad.",
+    "fuente": "Bloomberg Línea",
+    "fecha": "2026-11-26",
+    "url": "https://www.bloomberglinea.com/latinoamerica/guatemala/las-consecuencias-de-que-arevalo-vete-el-presupuesto-2027-aprobado-por-el-congreso-de-guatemala/",
+    "en_boletin": false,
+    "en_ventana": false
+   },
+   "financiamiento": {
+    "texto": "No se registran operaciones de financiamiento en los últimos 30 días.",
+    "institucion": null,
+    "monto": null,
+    "fecha": null,
+    "url": null,
+    "fuente": null
+   },
+   "oportunidades": "La incertidumbre presupuestaria puede frenar programas productivos públicos; conviene priorizar iniciativas con financiamiento de cooperación ya asegurado."
+  },
+  "558": {
+   "nombre": "Nicaragua",
+   "principal": {
+    "texto": "El encargado de Negocios de EE. UU. afirmó que ese mercado, destino de 38 % de las exportaciones nicaragüenses, no tiene reemplazo.",
+    "fuente": "Infobae",
+    "fecha": "2026-11-23",
+    "url": "https://www.infobae.com/nicaragua/2026/11/23/encargado-de-negocios-de-estados-unidos-afirma-que-ese-mercado-no-tiene-reemplazo-para-nicaragua/",
+    "en_boletin": false,
+    "en_ventana": false
+   },
+   "financiamiento": {
+    "texto": "No se registran operaciones de financiamiento en los últimos 30 días.",
+    "institucion": null,
+    "monto": null,
+    "fecha": null,
+    "url": null,
+    "fuente": null
+   },
+   "oportunidades": "Con alta dependencia del mercado de EE. UU., la diversificación de exportaciones de zonas francas es un tema de cooperación técnica."
+  },
+  "340": {
+   "nombre": "Honduras",
+   "principal": {
+    "texto": "El Banco Mundial propuso un financiamiento de US$ 80 millones para que Honduras responda a desastres y proteja la seguridad alimentaria ante El Niño.",
+    "fuente": "Infobae",
+    "fecha": "2026-11-23",
+    "url": "https://www.infobae.com/honduras/2026/11/23/honduras-banco-mundial-anuncia-financiamiento-por-80-millones-de-dolares/",
+    "en_boletin": false,
+    "en_ventana": false
+   },
+   "financiamiento": {
+    "texto": "Propuesta de financiamiento para mejorar la respuesta ante desastres y reducir riesgos para la seguridad alimentaria, incluido El Niño.",
+    "institucion": "Banco Mundial (público)",
+    "monto": "US$ 80 millones (unos 2.100 millones de lempiras)",
+    "fecha": "2026-11-23",
+    "url": "https://www.infobae.com/honduras/2026/11/23/honduras-banco-mundial-anuncia-financiamiento-por-80-millones-de-dolares/",
+    "fuente": "Infobae"
+   },
+   "oportunidades": "Con financiamiento del Banco Mundial ante El Niño, hay espacio para sumar la resiliencia de cadenas agroalimentarias y de pequeñas agroindustrias."
+  },
+  "188": {
+   "nombre": "Costa Rica",
+   "principal": {
+    "texto": "Costa Rica figura con México y Colombia entre los países de la OCDE con menor inflación energética.",
+    "fuente": "Bloomberg Línea",
+    "fecha": "2026-12-01",
+    "url": "https://www.bloomberglinea.com/latinoamerica/mexico/costa-rica-mexico-y-colombia-entre-los-paises-de-la-ocde-con-inflacion-energetica-mas-baja/",
+    "en_boletin": false,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "No se registran operaciones de financiamiento en los últimos 30 días.",
+    "institucion": null,
+    "monto": null,
+    "fecha": null,
+    "url": null,
+    "fuente": null
+   },
+   "oportunidades": "La minería ilegal de oro, también presente en los países andinos, abre espacio para cooperar en formalización, trazabilidad y alternativas productivas en zonas mineras."
+  }
+ }
+}
