@@ -1,56 +1,56 @@
 {
- "actualizado": "2026-12-02",
- "ventana": "1 dic 07:01 → 2 dic 07:00 (ventana del N.º 45)",
+ "actualizado": "2026-12-03",
+ "ventana": "2 dic 07:01 → 3 dic 07:00 (ventana del N.º 46)",
  "fuente": "Noticia del día por país (incluida o no en el boletín, solo fuentes de confianza) y financiamiento de los últimos 30 días",
  "nota_oportunidades": "Las oportunidades son un análisis orientativo del Radar a partir de la noticia y el financiamiento del país; no constituyen una posición oficial de la ONUDI.",
  "paises": {
   "604": {
    "nombre": "Perú",
    "principal": {
-    "texto": "El Gobierno pidió cerrar el Reinfo y aprobar la Ley MAPE; tras las críticas, el Congreso revisará la propuesta de ampliar ese registro minero.",
+    "texto": "Una comisión de Diputados aprobó la Ley MAPE con una prórroga del Reinfo hasta el 31 de diciembre de 2027.",
     "fuente": "Gestión",
-    "fecha": "2026-12-01",
-    "url": "https://gestion.pe/economia/ley-mape-congreso-revisara-propuesta-para-extender-reinfo-tras-cuestionamientos-por-defensa-a-mineria-ilegal-noticia/",
+    "fecha": "2026-12-03",
+    "url": "https://gestion.pe/economia/ley-mape-congreso-aprueba-prorroga-del-reinfo-hasta-el-31-de-diciembre-del-2027-noticia/",
     "en_boletin": true,
     "en_ventana": true
    },
    "financiamiento": {
-    "texto": "Segunda convocatoria de Concursos Regionales con 11 instrumentos no reembolsables para mipymes, startups y productores de siete regiones.",
-    "institucion": "ProInnóvate, PRODUCE (público)",
-    "monto": "Más de S/ 4 millones",
-    "fecha": "2026-12-01",
-    "url": "https://www.gob.pe/institucion/produce/noticias/1483480-proinnovate-recibe-128-postulaciones-en-la-segunda-convocatoria-de-concursos-regionales",
-    "fuente": "PRODUCE (gob.pe)"
+    "texto": "Inversión en innovación tecnológica, inclusión financiera, ciberseguridad y sostenibilidad; el banco prevé además movilizar más de S/ 556.000 millones en créditos hasta 2030.",
+    "institucion": "BBVA (privado)",
+    "monto": "S/ 4.000 millones",
+    "fecha": "2026-12-02",
+    "url": "https://gestion.pe/economia/empresas/bbva-anuncia-mas-de-s-556000-millones-en-creditos-noticia/",
+    "fuente": "Gestión"
    },
-   "oportunidades": "La formalización de la pequeña minería y los fondos regionales de innovación abren espacio para apoyar cadenas de valor mineras formales y la productividad de mipymes en regiones."
+   "oportunidades": "La discusión sobre la pequeña minería y el crédito empresarial anunciado abren espacio para apoyar la formalización productiva y la modernización tecnológica de mipymes proveedoras."
   },
   "170": {
    "nombre": "Colombia",
    "principal": {
-    "texto": "Gobierno y ponentes terminaron sin radicar la ponencia de la Ley de Rescate; la negociación se concentra en los ajustes al IVA.",
+    "texto": "La ponencia de la Ley de Rescate mantiene la renta empresarial en 35 %, añade una sobretasa hasta 2030 y retira el IVA a la canasta básica.",
     "fuente": "La República",
-    "fecha": "2026-12-01",
-    "url": "https://www.larepublica.co/economia/gobierno-y-ponentes-levantan-reunion-y-no-habra-ponencia-de-ley-de-rescate-4538364",
+    "fecha": "2026-12-02",
+    "url": "https://www.larepublica.co/economia/congreso-radico-la-ponencia-de-ley-de-rescate-que-se-discutira-desde-manana-4539120",
     "en_boletin": true,
     "en_ventana": true
    },
    "financiamiento": {
-    "texto": "El Puerto de Cartagena ampliará su terminal de cruceros para pasar de 1.300 a 3.500 pasajeros embarcados.",
-    "institucion": "Puerto de Cartagena (privado)",
-    "monto": "Cerca de $60.000 millones (COP)",
-    "fecha": "2026-11-30",
-    "url": "https://www.mincit.gov.co/prensa/noticias/turismo/cartagena-sera-puerto-de-embarque-base-2026",
-    "fuente": "MinCIT"
+    "texto": "Cofinanciación de cartografía mineral y apoyo a la modernización de la red eléctrica.",
+    "institucion": "Gobierno de Estados Unidos (público)",
+    "monto": "Más de US$ 13,5 millones (en trámite)",
+    "fecha": "2026-12-02",
+    "url": "https://www.portafolio.co/economia/gobierno/estados-unidos-quiere-destinar-mas-de-us-13-5-millones-a-colombia-estos-son-los-sectores-que-se-beneficiarian-507609",
+    "fuente": "Portafolio"
    },
-   "oportunidades": "Con la reforma tributaria en suspenso y nuevas inversiones portuarias en turismo, seguir cómo los cambios fiscales afectan a la industria y apoyar encadenamientos locales de proveedores."
+   "oportunidades": "Ante una mayor carga tributaria, gana valor el apoyo a la productividad industrial; la cartografía mineral y la red eléctrica ofrecen puntos de entrada para agregar valor."
   },
   "218": {
    "nombre": "Ecuador",
    "principal": {
-    "texto": "El proyecto de ley urgente de Noboa por El Niño plantea prorrogar impuestos, diferir créditos y frenar desalojos.",
-    "fuente": "Primicias",
-    "fecha": "2026-12-01",
-    "url": "https://www.primicias.ec/economia/proyecto-ley-ecuador-daniel-noboa-impuestos-diferimiento-iess-biess-creditos-fenomeno-nino-138409/",
+    "texto": "Corea del Sur ratificó el acuerdo comercial con Ecuador; falta definir la fecha de entrada en vigor.",
+    "fuente": "El Universo",
+    "fecha": "2026-12-02",
+    "url": "https://www.eluniverso.com/economia/produccion/acuerdo-comercial-seca-aprobacion-asamblea-nacional-de-corea-del-sur-ecuador-2026-nota/",
     "en_boletin": true,
     "en_ventana": true
    },
@@ -62,15 +62,15 @@
     "url": "https://www.primicias.ec/economia/peru-electricidad-ecuador-colombia-cortes-luz-138076/",
     "fuente": "Primicias"
    },
-   "oportunidades": "El alivio por El Niño y la nueva interconexión eléctrica con el Perú sugieren explorar apoyo a la recuperación productiva de empresas afectadas y a la eficiencia energética industrial."
+   "oportunidades": "El acceso a Corea del Sur abre espacio para fortalecer calidad, normas e industrialización en camarón, cacao y café, y una oferta energética más confiable para la industria."
   },
   "068": {
    "nombre": "Bolivia",
    "principal": {
-    "texto": "Fracasó el diálogo entre el Gobierno y los choferes y el paro nacional continúa por el decreto de precios variables del diésel.",
+    "texto": "El Gobierno inició el cierre de seis empresas estatales consideradas improductivas y aplicará una reingeniería a otras cinco.",
     "fuente": "El Deber",
-    "fecha": "2026-12-02",
-    "url": "https://eldeber.com.bo/economia/fracasa-dialogo-gobierno-choferes-prolonga-paro-nacional_1796208194",
+    "fecha": "2026-12-03",
+    "url": "https://eldeber.com.bo/economia/gobierno-inicia-cierre-6-empresas-estatales-otras-5-van-plan-rescate_1796294612",
     "en_boletin": true,
     "en_ventana": true
    },
@@ -82,17 +82,17 @@
     "url": "https://eldeber.com.bo/economia/bolivia-accede-segundo-desembolso-fmi-us-212-millones_1795744614",
     "fuente": "El Deber"
    },
-   "oportunidades": "El conflicto por el diésel y el apoyo del FMI al programa económico muestran la urgencia de reducir costos logísticos y energéticos de la industria; explorar eficiencia energética en el transporte de carga."
+   "oportunidades": "La reingeniería de cinco estatales industriales abre espacio para diagnósticos de productividad, gestión y uso de la capacidad instalada."
   },
   "076": {
    "nombre": "Brasil",
    "principal": {
-    "texto": "Brasil registró en octubre su menor creación de empleo formal para ese mes desde 2016, muy por debajo de lo previsto.",
-    "fuente": "Bloomberg Línea",
-    "fecha": "2026-11-30",
-    "url": "https://www.bloomberglinea.com/latinoamerica/brasil/creacion-de-empleo-formal-en-brasil-se-desploma-en-octubre-y-queda-muy-por-debajo-de-lo-previsto/",
-    "en_boletin": false,
-    "en_ventana": false
+    "texto": "El PIB de Brasil retrocedió 0,4 % en el tercer trimestre, su primera caída trimestral desde 2021; la industria creció 1 %.",
+    "fuente": "Agência Brasil",
+    "fecha": "2026-12-02",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/economia-brasileira-recua-04-no-terceiro-trimestre-mostra-ibge",
+    "en_boletin": true,
+    "en_ventana": true
    },
    "financiamiento": {
     "texto": "Plan de negocios quinquenal 12 % mayor que el anterior (US$ 109.000 millones), con más recursos para producción y refinación de petróleo.",
@@ -102,15 +102,15 @@
     "url": "https://www.bloomberglinea.com/negocios/petrobras-eleva-un-12-su-plan-de-inversion-a-us122000-millones-y-promete-mantener-dividendos/",
     "fuente": "Bloomberg Línea"
    },
-   "oportunidades": "El enfriamiento del empleo formal y el plan de inversión de Petrobras sugieren seguir las políticas brasileñas de contenido local y empleo industrial como referencia regional."
+   "oportunidades": "Con servicios débiles e industria en crecimiento, la experiencia brasileña de inversión en energía e industria puede servir de referencia para los países andinos."
   },
   "152": {
    "nombre": "Chile",
    "principal": {
-    "texto": "El Imacec cayó 0,1 % en octubre frente a septiembre, por debajo de lo previsto, y el banco central advirtió que la recuperación tardará más.",
-    "fuente": "Bloomberg Línea",
-    "fecha": "2026-12-01",
-    "url": "https://www.bloomberglinea.com/latinoamerica/chile/economia-chilena-cae-en-octubre-y-el-banco-central-advierte-que-la-recuperacion-tardara-mas/",
+    "texto": "Enap y la española IGNIS evaluarán abastecer con energía eólica y gas a futuros centros de datos en Magallanes.",
+    "fuente": "BioBioChile",
+    "fecha": "2026-12-02",
+    "url": "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/02/enap-estudiara-proyecto-para-abastecer-de-energia-a-futuros-centros-de-datos-en-magallanes.shtml",
     "en_boletin": false,
     "en_ventana": true
    },
@@ -122,16 +122,16 @@
     "url": "https://www.df.cl/empresas/industria/blumar-confirma-negociaciones-con-agrosuper-para-vender-negocio-salmonero-y",
     "fuente": "Diario Financiero"
    },
-   "oportunidades": "La debilidad de la actividad chilena y las inversiones en agroindustria acuícola sugieren observar estrategias de diversificación productiva útiles para la región andina."
+   "oportunidades": "La demanda de energía de los centros de datos y la inversión agroindustrial abren espacio para intercambiar experiencias de eficiencia energética en la industria."
   },
   "032": {
    "nombre": "Argentina",
    "principal": {
-    "texto": "GeoPark avanzará en Vaca Muerta con beneficios tributarios, aduaneros y cambiarios para invertir US$ 1.068 millones.",
-    "fuente": "La República",
-    "fecha": "2026-12-01",
-    "url": "https://www.larepublica.co/empresas/geopark-avanzara-en-vaca-muerta-con-incentivos-a-su-inversion-de-us-1-068-millones-4538068",
-    "en_boletin": true,
+    "texto": "Bancos e YPF prueban un modelo para financiar a pymes proveedoras de Vaca Muerta según su potencial de crecimiento.",
+    "fuente": "Infobae",
+    "fecha": "2026-12-02",
+    "url": "https://www.infobae.com/economia/2026/12/02/el-salto-que-necesitan-las-pymes-de-vaca-muerta-como-es-el-modelo-que-prueban-ypf-y-bancos-para-impulsar-el-credito/",
+    "en_boletin": false,
     "en_ventana": true
    },
    "financiamiento": {
@@ -142,15 +142,15 @@
     "url": "https://www.larepublica.co/empresas/geopark-avanzara-en-vaca-muerta-con-incentivos-a-su-inversion-de-us-1-068-millones-4538068",
     "fuente": "La República"
    },
-   "oportunidades": "Los incentivos a grandes inversiones energéticas son una referencia para atraer capital; observar cómo se generan proveedores locales y contenido nacional."
+   "oportunidades": "El financiamiento a pymes proveedoras junto a grandes inversiones energéticas es una referencia para programas de desarrollo de proveedores en la región andina."
   },
   "484": {
    "nombre": "México",
    "principal": {
-    "texto": "México figura con Costa Rica y Colombia entre los países de la OCDE con menor inflación energética, en un mes en que la energía impulsó la inflación del bloque.",
-    "fuente": "Bloomberg Línea",
-    "fecha": "2026-12-01",
-    "url": "https://www.bloomberglinea.com/latinoamerica/mexico/costa-rica-mexico-y-colombia-entre-los-paises-de-la-ocde-con-inflacion-energetica-mas-baja/",
+    "texto": "México y Estados Unidos aceleran la negociación de un acuerdo comercial interino que reduciría algunos aranceles.",
+    "fuente": "El Financiero",
+    "fecha": "2026-12-03",
+    "url": "https://www.elfinanciero.com.mx/economia/2026/12/03/sheinbaum-y-trump-firmarian-acuerdo-provisional-en-cumbre-del-t-mec-reduciran-aranceles/",
     "en_boletin": false,
     "en_ventana": true
    },
@@ -162,16 +162,16 @@
     "url": "https://www.bloomberglinea.com/latinoamerica/mexico/cfe-fibra-e-realiza-nueva-emision-de-capital-por-us776-millones-para-financiar-redes-electricas-de-mexico/",
     "fuente": "Bloomberg Línea"
    },
-   "oportunidades": "Precios energéticos contenidos y nuevas emisiones para redes de transmisión ofrecen una referencia sobre financiamiento de infraestructura eléctrica para la industria."
+   "oportunidades": "Un posible alivio arancelario y la inversión en energía refuerzan el interés de desarrollar proveedores industriales locales con mayor eficiencia energética."
   },
   "862": {
    "nombre": "Venezuela",
    "principal": {
-    "texto": "GeoPark asumió el bloque Bare y prepara la reactivación de hasta 400 pozos para pasar de 11.000 a cerca de 90.000 barriles diarios.",
-    "fuente": "La República",
-    "fecha": "2026-12-01",
-    "url": "https://www.larepublica.co/empresas/geopark-asumio-el-bloque-bare-en-venezuela-y-alista-la-reactivacion-de-hasta-400-pozos-4538148",
-    "en_boletin": true,
+    "texto": "Chevron aumentará en 2027 su gasto en Venezuela, dentro de un presupuesto global de inversión de unos US$ 19.000 millones.",
+    "fuente": "Bloomberg Línea",
+    "fecha": "2026-12-02",
+    "url": "https://www.bloomberglinea.com/negocios/chevron-elevara-su-inversion-global-a-us19000-millones-en-2027-y-aumentara-su-gasto-en-venezuela/",
+    "en_boletin": false,
     "en_ventana": true
    },
    "financiamiento": {
@@ -182,17 +182,17 @@
     "url": "https://www.larepublica.co/globoeconomia/bid-establece-un-limite-maximo-indicativo-de-us-6-000-millones-para-prestamos-a-venezuela-4531259",
     "fuente": "La República"
    },
-   "oportunidades": "La reactivación petrolera con capital regional y el marco indicativo del BID sugieren seguir posibles programas de proveedores y reactivación industrial."
+   "oportunidades": "El aumento de la inversión petrolera y el marco indicativo del BID sugieren seguir posibles programas de proveedores y reactivación industrial."
   },
   "858": {
    "nombre": "Uruguay",
    "principal": {
-    "texto": "WorkNomads planea un espacio de coworking y vivienda de 200 unidades en Colonia para atraer a profesionales remotos que trabajan en Buenos Aires.",
-    "fuente": "Bloomberg Línea",
-    "fecha": "2026-11-24",
-    "url": "https://www.bloomberglinea.com/latinoamerica/uruguay/un-proyecto-inmobiliario-en-uruguay-busca-atraer-a-jovenes-profesionales-que-trabajan-en-buenos-aires/",
+    "texto": "Empresarios del Mercosur y la Unión Europea celebraron en Punta del Este un foro para aprovechar el acuerdo comercial entre ambos bloques.",
+    "fuente": "Los Tiempos (EFE)",
+    "fecha": "2026-12-02",
+    "url": "https://www.lostiempos.com/actualidad/mundo/20261202/se-celebra-1er-foro-empresarial-del-mercosur-ue",
     "en_boletin": false,
-    "en_ventana": false
+    "en_ventana": true
    },
    "financiamiento": {
     "texto": "Nuevo servicio ferroviario de carga con siete locomotoras Wabtec y terminales de transferencia, para llevar cargas de Argentina, Brasil y Paraguay al puerto de Montevideo.",
@@ -202,37 +202,37 @@
     "url": "https://www.larepublica.co/globoeconomia/se-inauguro-nuevo-servicio-ferroviario-de-carga-en-uruguay-con-millonaria-inversion-4530172",
     "fuente": "La República"
    },
-   "oportunidades": "Proyectos que atraen talento remoto muestran cómo los servicios basados en conocimiento pueden dinamizar economías locales; referencia para estrategias digitales."
+   "oportunidades": "El acuerdo Mercosur–Unión Europea abre espacio para ayudar a las mipymes a cumplir normas de calidad y sostenibilidad del mercado europeo."
   },
   "600": {
    "nombre": "Paraguay",
    "principal": {
-    "texto": "La Fiscalía ordenó detener al hermano del expresidente Santiago Peña por presunto lavado vinculado a la intervención de Ueno Bank.",
-    "fuente": "La República",
-    "fecha": "2026-11-23",
-    "url": "https://www.larepublica.co/globoeconomia/ordenan-captura-preventiva-contra-el-hermano-del-expresidente-santiago-pena-en-paraguay-4531294",
+    "texto": "El parque industrial de Hohenau, de 22 hectáreas, ya tiene reservada casi la mitad de sus primeros 32 lotes.",
+    "fuente": "Última Hora",
+    "fecha": "2026-12-02",
+    "url": "https://www.ultimahora.com/hohenau-avanza-en-industrializacion-con-parque-de-22-hectareas-y-reservas-de-lotes",
     "en_boletin": false,
-    "en_ventana": false
+    "en_ventana": true
    },
    "financiamiento": {
-    "texto": "No se registran operaciones de financiamiento en los últimos 30 días.",
-    "institucion": null,
-    "monto": null,
-    "fecha": null,
-    "url": null,
-    "fuente": null
+    "texto": "Préstamo de políticas de desarrollo para el crecimiento y el empleo impulsados por el sector privado.",
+    "institucion": "Banco Mundial (público)",
+    "monto": "Hasta US$ 150 millones (en trámite)",
+    "fecha": "2026-12-02",
+    "url": "https://www.ultimahora.com/senado-otorga-media-sancion-a-credito-de-usd-150-millones-del-banco-mundial",
+    "fuente": "Última Hora"
    },
-   "oportunidades": "Tras la crisis de Ueno Bank, la estabilidad del crédito a pymes productivas cobra importancia; hay espacio para compartir instrumentos de garantía."
+   "oportunidades": "Un parque industrial nuevo permite incorporar desde el inicio criterios de parque ecoindustrial, eficiencia energética y encadenamientos con proveedores locales."
   },
   "222": {
    "nombre": "El Salvador",
    "principal": {
-    "texto": "El Banco Mundial aprobó US$ 230 millones para un programa habitacional que beneficiaría a unas 39.000 familias de ingresos bajos y medios entre 2027 y 2031.",
-    "fuente": "Infobae",
-    "fecha": "2026-11-25",
-    "url": "https://www.infobae.com/el-salvador/2026/11/26/banco-mundial-aprobo-un-programa-habitacional-en-el-salvador-donde-el-deficit-afecta-al-68-de-los-hogares/",
+    "texto": "La agencia de inteligencia artificial de El Salvador desarrolla un sistema de pronóstico del clima por zonas para agricultores y equipos de emergencia.",
+    "fuente": "elsalvador.com",
+    "fecha": "2026-12-02",
+    "url": "https://www.elsalvador.com/noticias/nacional/inteligencia-artificial-pronostico-meteorologico/1306804/2026/",
     "en_boletin": false,
-    "en_ventana": false
+    "en_ventana": true
    },
    "financiamiento": {
     "texto": "Programa habitacional para unas 39.000 familias de ingresos bajos y medios entre 2027 y 2031.",
@@ -242,17 +242,17 @@
     "url": "https://www.infobae.com/el-salvador/2026/11/26/banco-mundial-aprobo-un-programa-habitacional-en-el-salvador-donde-el-deficit-afecta-al-68-de-los-hogares/",
     "fuente": "Infobae"
    },
-   "oportunidades": "El programa de vivienda puede abrir demanda para fabricantes locales de materiales de construcción; una oportunidad para promover materiales eficientes y de bajo carbono."
+   "oportunidades": "Los pronósticos climáticos locales pueden conectarse con la resiliencia de las agroindustrias, y el programa habitacional, con proveedores de materiales de construcción."
   },
   "591": {
    "nombre": "Panamá",
    "principal": {
-    "texto": "Los puertos de Panamá movilizaron más de 8,4 millones de TEU entre enero y octubre de 2026; SSA Marine MIT lideró con un alza de 16,9 %.",
-    "fuente": "Infobae",
-    "fecha": "2026-11-25",
-    "url": "https://www.infobae.com/panama/2026/11/25/puertos-en-panama-movilizan-mas-de-84-millones-de-teu-durante-los-primeros-diez-meses-de-2026/",
+    "texto": "Panamá fijó las reglas para licitar hasta 100 MW de energía renovable con baterías, en contratos de hasta 15 años.",
+    "fuente": "La Prensa",
+    "fecha": "2026-12-02",
+    "url": "https://www.prensa.com/economia/panama-fija-las-reglas-para-contratar-energia-renovable-con-baterias-estas-son-las-fechas-y-requisitos/",
     "en_boletin": false,
-    "en_ventana": false
+    "en_ventana": true
    },
    "financiamiento": {
     "texto": "No se registran operaciones de financiamiento en los últimos 30 días.",
@@ -262,17 +262,17 @@
     "url": null,
     "fuente": null
    },
-   "oportunidades": "El dinamismo portuario refuerza a Panamá como centro logístico; una oportunidad para conectar exportadores andinos con servicios logísticos y de valor agregado."
+   "oportunidades": "La licitación con baterías es una referencia para ofrecer energía renovable más firme a la industria en los países andinos."
   },
   "320": {
    "nombre": "Guatemala",
    "principal": {
-    "texto": "El presidente Arévalo vetará el presupuesto 2027 aprobado por el Congreso por los recortes a educación, salud y seguridad.",
-    "fuente": "Bloomberg Línea",
-    "fecha": "2026-11-26",
-    "url": "https://www.bloomberglinea.com/latinoamerica/guatemala/las-consecuencias-de-que-arevalo-vete-el-presupuesto-2027-aprobado-por-el-congreso-de-guatemala/",
+    "texto": "El Congreso de Guatemala suma más de 30 objeciones al presupuesto de 2027, que el presidente anunció que vetará.",
+    "fuente": "Prensa Libre",
+    "fecha": "2026-12-03",
+    "url": "https://www.prensalibre.com/guatemala/politica/reportan-mas-de-30-objeciones-contra-el-presupuesto-2027-varias-presentadas-por-oficialistas/",
     "en_boletin": false,
-    "en_ventana": false
+    "en_ventana": true
    },
    "financiamiento": {
     "texto": "No se registran operaciones de financiamiento en los últimos 30 días.",
@@ -282,7 +282,7 @@
     "url": null,
     "fuente": null
    },
-   "oportunidades": "La incertidumbre presupuestaria puede frenar programas productivos públicos; conviene priorizar iniciativas con financiamiento de cooperación ya asegurado."
+   "oportunidades": "La incertidumbre presupuestaria aconseja priorizar apoyos a la productividad de mipymes que no dependan de recursos públicos nuevos."
   },
   "558": {
    "nombre": "Nicaragua",
@@ -307,12 +307,12 @@
   "340": {
    "nombre": "Honduras",
    "principal": {
-    "texto": "El Banco Mundial propuso un financiamiento de US$ 80 millones para que Honduras responda a desastres y proteja la seguridad alimentaria ante El Niño.",
-    "fuente": "Infobae",
-    "fecha": "2026-11-23",
-    "url": "https://www.infobae.com/honduras/2026/11/23/honduras-banco-mundial-anuncia-financiamiento-por-80-millones-de-dolares/",
+    "texto": "La financiera hondureña Cofisa inició operaciones como Bancofisa, el decimosexto banco privado del país.",
+    "fuente": "Bloomberg Línea",
+    "fecha": "2026-12-02",
+    "url": "https://www.bloomberglinea.com/latinoamerica/honduras/la-segunda-financiera-de-honduras-da-salto-a-la-banca-tras-cuatro-decadas-de-operaciones/",
     "en_boletin": false,
-    "en_ventana": false
+    "en_ventana": true
    },
    "financiamiento": {
     "texto": "Propuesta de financiamiento para mejorar la respuesta ante desastres y reducir riesgos para la seguridad alimentaria, incluido El Niño.",
@@ -322,27 +322,27 @@
     "url": "https://www.infobae.com/honduras/2026/11/23/honduras-banco-mundial-anuncia-financiamiento-por-80-millones-de-dolares/",
     "fuente": "Infobae"
    },
-   "oportunidades": "Con financiamiento del Banco Mundial ante El Niño, hay espacio para sumar la resiliencia de cadenas agroalimentarias y de pequeñas agroindustrias."
+   "oportunidades": "Un nuevo banco y el financiamiento del Banco Mundial abren espacio para vincular crédito y asistencia técnica a mipymes."
   },
   "188": {
    "nombre": "Costa Rica",
    "principal": {
-    "texto": "Costa Rica figura con México y Colombia entre los países de la OCDE con menor inflación energética.",
-    "fuente": "Bloomberg Línea",
-    "fecha": "2026-12-01",
-    "url": "https://www.bloomberglinea.com/latinoamerica/mexico/costa-rica-mexico-y-colombia-entre-los-paises-de-la-ocde-con-inflacion-energetica-mas-baja/",
+    "texto": "El guatemalteco Grupo AG compró la única planta de varilla de acero de Costa Rica por más de US$ 70 millones.",
+    "fuente": "Prensa Libre",
+    "fecha": "2026-12-02",
+    "url": "https://www.prensalibre.com/economia/grupo-ag-se-expande-en-la-region-e-invierte-us70-millones-en-planta-productora-de-varilla-de-acero-en-costa-rica-y-otros-activos/",
     "en_boletin": false,
     "en_ventana": true
    },
    "financiamiento": {
-    "texto": "No se registran operaciones de financiamiento en los últimos 30 días.",
-    "institucion": null,
-    "monto": null,
-    "fecha": null,
-    "url": null,
-    "fuente": null
+    "texto": "Compra de los activos de ArcelorMittal en Costa Rica, incluida la única planta de varilla de acero del país.",
+    "institucion": "Grupo AG (privado)",
+    "monto": "Más de US$ 70 millones",
+    "fecha": "2026-12-02",
+    "url": "https://www.prensalibre.com/economia/grupo-ag-se-expande-en-la-region-e-invierte-us70-millones-en-planta-productora-de-varilla-de-acero-en-costa-rica-y-otros-activos/",
+    "fuente": "Prensa Libre"
    },
-   "oportunidades": "La minería ilegal de oro, también presente en los países andinos, abre espacio para cooperar en formalización, trazabilidad y alternativas productivas en zonas mineras."
+   "oportunidades": "El cambio de dueño de la planta de acero abre espacio para dialogar sobre eficiencia energética y economía circular en la siderurgia regional."
   }
  }
 }
