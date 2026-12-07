@@ -1,0 +1,26 @@
+{
+ "generado": "2026-12-07",
+ "estado": "aplicada",
+ "nota": "Operaciones nuevas detectadas en la ventana del N.º 48.",
+ "operaciones": [
+  {
+   "fecha": "2026-12-04",
+   "pais": "Bolivia",
+   "iso": "BO",
+   "institucion": "BID",
+   "tipo_institucion": "Banco multilateral de desarrollo",
+   "publico_privado": "Público",
+   "monto_usd_millones": 250,
+   "monto_original": "US$ 250 millones",
+   "sector": "Hidrocarburos y minería",
+   "descripcion": "Primera de dos operaciones programáticas para impulsar inversiones en minería y energía, condicionada a reformas regulatorias e institucionales",
+   "fuente": "El Deber",
+   "url": "https://eldeber.com.bo/economia/bid-aprueba-prestamo-us-250-millones-impulsar-inversiones-mineria-energia-bolivia_1796400277",
+   "nota": "Distinta del paquete de US$ 750 millones aprobado el 5 de noviembre para el plan de estabilización.",
+   "instrumento": "Préstamo",
+   "estado": "Aprobado",
+   "relevancia_onudi": "Media",
+   "lectura": "Busca destrabar la inversión privada en minería y electricidad, clave para agregar valor a los minerales bolivianos."
+  }
+ ]
+}

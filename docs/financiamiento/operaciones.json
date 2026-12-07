@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-04",
- "periodo": "26 sep – 4 dic 2026",
+ "actualizado": "2026-12-07",
+ "periodo": "26 sep – 7 dic 2026",
  "periodo_desde": "2026-09-26",
- "periodo_hasta": "2026-12-04",
+ "periodo_hasta": "2026-12-07",
  "nota": "Operaciones aprobadas, firmadas o anunciadas (préstamos, donaciones e inversiones). Los montos son los informados por las fuentes; las inversiones privadas son compromisos anunciados, no desembolsos. El histórico se conserva desde el 26 de septiembre de 2026.",
  "operaciones": [
   {
@@ -3576,6 +3576,25 @@
    "estado": "Anunciado",
    "relevancia_onudi": "Baja",
    "lectura": "Es un ejemplo de apoyo de liquidez sectorial frente al alza de combustibles."
+  },
+  {
+   "fecha": "2026-12-04",
+   "pais": "Bolivia",
+   "iso": "BO",
+   "institucion": "BID",
+   "tipo_institucion": "Banco multilateral de desarrollo",
+   "publico_privado": "Público",
+   "monto_usd_millones": 250,
+   "monto_original": "US$ 250 millones",
+   "sector": "Hidrocarburos y minería",
+   "descripcion": "Primera de dos operaciones programáticas para impulsar inversiones en minería y energía, condicionada a reformas regulatorias e institucionales",
+   "fuente": "El Deber",
+   "url": "https://eldeber.com.bo/economia/bid-aprueba-prestamo-us-250-millones-impulsar-inversiones-mineria-energia-bolivia_1796400277",
+   "nota": "Distinta del paquete de US$ 750 millones aprobado el 5 de noviembre para el plan de estabilización.",
+   "instrumento": "Préstamo",
+   "estado": "Aprobado",
+   "relevancia_onudi": "Media",
+   "lectura": "Busca destrabar la inversión privada en minería y electricidad, clave para agregar valor a los minerales bolivianos."
   }
  ]
 }

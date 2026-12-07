@@ -1,16 +1,16 @@
 {
- "actualizado": "2026-12-04",
- "ventana": "3 dic 07:01 → 4 dic 07:00 (ventana del N.º 47)",
+ "actualizado": "2026-12-07",
+ "ventana": "4 dic 07:01 → 7 dic 07:00 (ventana del N.º 48)",
  "fuente": "Noticia del día por país (incluida o no en el boletín, solo fuentes de confianza) y financiamiento de los últimos 30 días",
  "nota_oportunidades": "Las oportunidades son un análisis orientativo del Radar a partir de la noticia y el financiamiento del país; no constituyen una posición oficial de la ONUDI.",
  "paises": {
   "604": {
    "nombre": "Perú",
    "principal": {
-    "texto": "El Gobierno destinará más de S/ 530 millones a bonos para población vulnerable y hogares damnificados por El Niño.",
-    "fuente": "Gestión",
-    "fecha": "2026-12-03",
-    "url": "https://gestion.pe/economia/keiko-fujimori-entrega-de-bonos-es-gracias-a-la-fortaleza-macroeconomica-del-peru-noticia/",
+    "texto": "El Gobierno oficializó el Bono FEN de S/ 200 por El Niño para unos 2,69 millones de personas en zonas de emergencia, incluida Lima.",
+    "fuente": "Andina",
+    "fecha": "2026-12-06",
+    "url": "https://andina.pe/agencia/noticia-pcm-bono-fen-s-200-busca-proteger-economia-las-familias-mas-vulnerables-1102837.aspx",
     "en_boletin": true,
     "en_ventana": true
    },
@@ -22,15 +22,15 @@
     "url": "https://www.gob.pe/institucion/produce/noticias/1484237-produce-destina-hasta-s-61-5-millones-para-facilitar-creditos-a-trabajadores-pesqueros-afectados-por-el-nino",
     "fuente": "PRODUCE (gob.pe)"
    },
-   "oportunidades": "La respuesta a El Niño y las garantías para el sector pesquero abren espacio para apoyar la resiliencia productiva de la pesca y la agroindustria."
+   "oportunidades": "La respuesta a El Niño, con bonos a hogares y a más de 55.000 pescadores artesanales, abre espacio para apoyar la resiliencia y la reactivación productiva de la pesca, la agroindustria y las mype."
   },
   "170": {
    "nombre": "Colombia",
    "principal": {
-    "texto": "La Ley de Rescate pasó su primer debate con una sobretasa de renta para empresas con utilidades superiores a $2.000 millones.",
+    "texto": "El recaudo esperado de la Ley de Rescate bajaría de $76 a $55 billones tras los cambios aprobados en el primer debate.",
     "fuente": "Portafolio",
-    "fecha": "2026-12-04",
-    "url": "https://www.portafolio.co/economia/gobierno/ley-de-rescate-fiscal-pasa-su-primer-debate-aprueban-sobretasa-a-grandes-empresas-y-revive-impuesto-a-la-cerveza-507713",
+    "fecha": "2026-12-06",
+    "url": "https://www.portafolio.co/economia/reforma-tributaria-recaudo-esperado-bajaria-de-76-a-55-billones-tras-los-cambios-del-primer-debate-507778",
     "en_boletin": true,
     "en_ventana": true
    },
@@ -42,15 +42,15 @@
     "url": "https://www.portafolio.co/negocios/empresas/bancoldex-coloca-150-000-millones-en-bonos-sociales-y-es-la-primera-entidad-publica-en-hacerlo-por-lotes-sucesivos-507688",
     "fuente": "Portafolio"
    },
-   "oportunidades": "Los bonos sociales de Bancóldex para formalización y transformación digital abren espacio para sumar asistencia técnica en productividad, útil ante una mayor carga tributaria."
+   "oportunidades": "El ajuste fiscal y las nuevas reglas tributarias para empresas, junto con los bonos sociales de Bancóldex, abren espacio para acompañar a las mipymes industriales en su acceso a financiamiento y en la adaptación al nuevo régimen."
   },
   "218": {
    "nombre": "Ecuador",
    "principal": {
-    "texto": "Ecuador y Estados Unidos firmaron un memorando minero que podría movilizar unos US$ 3.000 millones en inversiones.",
+    "texto": "El nuevo crédito del FMI obliga a Ecuador a lanzar una licitación competitiva para inversiones eléctricas con participación privada.",
     "fuente": "Primicias",
-    "fecha": "2026-12-03",
-    "url": "https://www.primicias.ec/economia/ecuador-estados-unidos-memorando-mineria-tierras-raras-inversion-enami-138600/",
+    "fecha": "2026-12-06",
+    "url": "https://www.primicias.ec/economia/ecuador-nuevo-credito-fmi-rsf-resiliencia-condiciones-compromisos-138658/",
     "en_boletin": true,
     "en_ventana": true
    },
@@ -62,35 +62,35 @@
     "url": "https://www.primicias.ec/economia/peru-electricidad-ecuador-colombia-cortes-luz-138076/",
     "fuente": "Primicias"
    },
-   "oportunidades": "El memorando prevé compras nacionales y transferencia de tecnología, un punto de entrada para desarrollar proveedores industriales y una minería más limpia."
+   "oportunidades": "La licitación eléctrica exigida por el FMI y la interconexión de 500 kV con el Perú abren espacio para apoyar la eficiencia energética y el suministro confiable para la industria."
   },
   "068": {
    "nombre": "Bolivia",
    "principal": {
-    "texto": "Un dique de colas colapsó en Potosí y los residuos mineros llegaron al río Ollerías.",
-    "fuente": "Los Tiempos",
-    "fecha": "2026-12-03",
-    "url": "https://www.lostiempos.com/actualidad/economia/20261203/colapsa-dique-colas-potosi-residuos-mineros-contaminan-lugar",
+    "texto": "El BID aprobó un préstamo de US$ 250 millones para impulsar inversiones en minería y energía, sujeto a reformas para la participación privada.",
+    "fuente": "El Deber",
+    "fecha": "2026-12-04",
+    "url": "https://eldeber.com.bo/economia/bid-aprueba-prestamo-us-250-millones-impulsar-inversiones-mineria-energia-bolivia_1796400277",
     "en_boletin": true,
     "en_ventana": true
    },
    "financiamiento": {
-    "texto": "Cooperación para elaborar la política ferroviaria y el marco legal del sector.",
-    "institucion": "CAF (público)",
-    "monto": "US$ 150.000",
+    "texto": "Préstamo programático para impulsar inversiones en minería y energía, ligado a reformas regulatorias y de seguridad jurídica.",
+    "institucion": "BID (público)",
+    "monto": "US$ 250 millones",
     "fecha": "2026-12-04",
-    "url": "https://eldeber.com.bo/economia/caf-aporta-us-150-000-disenar-politica-ferroviaria-fijar-normas-sector_1796383492",
+    "url": "https://eldeber.com.bo/economia/bid-aprueba-prestamo-us-250-millones-impulsar-inversiones-mineria-energia-bolivia_1796400277",
     "fuente": "El Deber"
    },
-   "oportunidades": "El colapso del dique muestra la necesidad de asistencia en gestión de residuos y producción más limpia en la pequeña minería."
+   "oportunidades": "El préstamo del BID para minería y energía abre espacio para apoyar la agregación de valor en minerales y el suministro eléctrico para la industria."
   },
   "076": {
    "nombre": "Brasil",
    "principal": {
-    "texto": "Brasil reglamentó el Presiq, que da créditos financieros a la industria química a cambio de sostenibilidad, innovación y empleo.",
+    "texto": "La ferrovía Transoceánica, que uniría Bahía con el puerto peruano de Chancay, reduciría de 40 a 28 días el transporte de carga de Brasil a Asia.",
     "fuente": "Agência Brasil",
-    "fecha": "2026-12-03",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-novo-programa-de-incentivo-industria-quimica-sustentavel",
+    "fecha": "2026-12-05",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/do-peru-bahia-ferrovia-transoceanica-podera-fortalecer-exportacoes",
     "en_boletin": true,
     "en_ventana": true
    },
@@ -102,7 +102,7 @@
     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-anuncia-auxilio-ao-setor-aereo-com-credito-de-r-3-bilhoes",
     "fuente": "Agência Brasil"
    },
-   "oportunidades": "El Presiq es una referencia para diseñar incentivos industriales ligados a metas ambientales, de innovación y de empleo en los países andinos."
+   "oportunidades": "El corredor Transoceánico con el Perú abre espacio para cooperación en logística, cadenas de valor regionales y desarrollo industrial a lo largo de la ruta."
   },
   "152": {
    "nombre": "Chile",
@@ -112,7 +112,7 @@
     "fecha": "2026-12-04",
     "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/04/ocde-proyecta-que-la-economia-de-chile-se-contraera-06-en-2026.shtml",
     "en_boletin": false,
-    "en_ventana": true
+    "en_ventana": false
    },
    "financiamiento": {
     "texto": "Concesión a 35 años para suministrar agua reutilizada a mineras de Antofagasta.",
@@ -127,10 +127,10 @@
   "032": {
    "nombre": "Argentina",
    "principal": {
-    "texto": "YPF firmó un préstamo internacional por hasta US$ 1.700 millones, el mayor financiamiento corporativo de una empresa argentina.",
-    "fuente": "Bloomberg Línea",
-    "fecha": "2026-12-03",
-    "url": "https://www.bloomberglinea.com/latinoamerica/argentina/ypf-cierra-credito-internacional-record-por-us1700-millones/",
+    "texto": "Argentina concentra los dos mayores proyectos de GNL flotante del mundo y gana peso como exportador global de gas.",
+    "fuente": "Infobae",
+    "fecha": "2026-12-05",
+    "url": "https://www.infobae.com/economia/2026/12/05/argentina-empieza-a-ser-un-player-global-en-el-negocio-del-gas-detenta-los-dos-mayores-proyectos-de-gnl-flotantes-del-mundo/",
     "en_boletin": false,
     "en_ventana": true
    },
@@ -142,7 +142,7 @@
     "url": "https://www.bloomberglinea.com/latinoamerica/argentina/ypf-cierra-credito-internacional-record-por-us1700-millones/",
     "fuente": "Bloomberg Línea"
    },
-   "oportunidades": "El financiamiento a gran escala de la energía refuerza el interés de desarrollar pymes proveedoras con mayor capacidad técnica."
+   "oportunidades": "El auge del GNL abre espacio para promover proveedores industriales locales y el uso del gas en la transición energética de la industria."
   },
   "484": {
    "nombre": "México",
@@ -152,7 +152,7 @@
     "fecha": "2026-12-03",
     "url": "https://www.elfinanciero.com.mx/empresas/2026/12/03/exito-antes-de-salir-a-las-calles-olinia-ya-tiene-miles-de-pedidos-de-sus-minivehiculos-electricos/",
     "en_boletin": false,
-    "en_ventana": true
+    "en_ventana": false
    },
    "financiamiento": {
     "texto": "Emisión de capital para financiar redes eléctricas de transmisión, la mayor de México en ocho años según la CFE.",
@@ -172,7 +172,7 @@
     "fecha": "2026-12-03",
     "url": "https://www.bancaynegocios.com/venezuela-estima-en-17000-millones-de-dolares-las-necesidades-en-vivienda-tras-los-sismos/",
     "en_boletin": false,
-    "en_ventana": true
+    "en_ventana": false
    },
    "financiamiento": {
     "texto": "Techo indicativo para posibles préstamos al sector público venezolano durante el compromiso previsto de dos años.",
@@ -192,7 +192,7 @@
     "fecha": "2026-12-03",
     "url": "https://www.elespectador.com/economia/acuerdo-ue-mercosur-el-desafio-que-se-abre-para-colombia-en-europa/",
     "en_boletin": false,
-    "en_ventana": true
+    "en_ventana": false
    },
    "financiamiento": {
     "texto": "Nuevo servicio ferroviario de carga con siete locomotoras Wabtec y terminales de transferencia, para llevar cargas de Argentina, Brasil y Paraguay al puerto de Montevideo.",
@@ -212,7 +212,7 @@
     "fecha": "2026-12-03",
     "url": "https://www.ultimahora.com/ueno-bank-deja-agujero-de-casi-usd-2-000-millones-segun-ultimo-balance-de-bcp",
     "en_boletin": false,
-    "en_ventana": true
+    "en_ventana": false
    },
    "financiamiento": {
     "texto": "Préstamo de políticas de desarrollo para el crecimiento y el empleo impulsados por el sector privado.",
@@ -232,7 +232,7 @@
     "fecha": "2026-12-03",
     "url": "https://www.elsalvador.com/noticias/nacional/aerocable-mejicanos-estacion-zacamil/1307037/2026/",
     "en_boletin": false,
-    "en_ventana": true
+    "en_ventana": false
    },
    "financiamiento": {
     "texto": "Programa habitacional para unas 39.000 familias de ingresos bajos y medios entre 2027 y 2031.",
@@ -252,7 +252,7 @@
     "fecha": "2026-12-03",
     "url": "https://www.prensa.com/economia/canal-de-panama-reducira-a-49-pies-el-calado-de-los-buques-neopanamax-ante-la-falta-de-lluvias/",
     "en_boletin": false,
-    "en_ventana": true
+    "en_ventana": false
    },
    "financiamiento": {
     "texto": "No se registran operaciones de financiamiento en los últimos 30 días.",
@@ -272,7 +272,7 @@
     "fecha": "2026-12-03",
     "url": "https://www.bloomberglinea.com/latinoamerica/guatemala/guatemala-necesita-gastar-mas-para-alcanzar-el-grado-de-inversion-pese-a-su-resistencia-a-endeudarse/",
     "en_boletin": false,
-    "en_ventana": true
+    "en_ventana": false
    },
    "financiamiento": {
     "texto": "No se registran operaciones de financiamiento en los últimos 30 días.",
@@ -312,7 +312,7 @@
     "fecha": "2026-12-03",
     "url": "https://www.elheraldo.hn/economia/caficultura-hondurena-inicia-cosecha-con-caida-en-exportaciones-y-divisas-GL32828619",
     "en_boletin": false,
-    "en_ventana": true
+    "en_ventana": false
    },
    "financiamiento": {
     "texto": "Propuesta de financiamiento para mejorar la respuesta ante desastres y reducir riesgos para la seguridad alimentaria, incluido El Niño.",
@@ -332,7 +332,7 @@
     "fecha": "2026-12-03",
     "url": "https://www.elfinancierocr.com/economia-y-politica/san-jose-recibira-25-millones-del-bid-para/XJ7OG3JAFZCJHEEIWUUESK3PGM/story/",
     "en_boletin": false,
-    "en_ventana": true
+    "en_ventana": false
    },
    "financiamiento": {
     "texto": "Préstamo directo a la Municipalidad de San José para renovar el centro histórico y fortalecer sus finanzas.",

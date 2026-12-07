@@ -1,0 +1,348 @@
+{
+ "actualizado": "2026-12-07",
+ "ventana": "4 dic 07:01 → 7 dic 07:00 (ventana del N.º 48)",
+ "fuente": "Noticia del día por país (incluida o no en el boletín, solo fuentes de confianza) y financiamiento de los últimos 30 días",
+ "nota_oportunidades": "Las oportunidades son un análisis orientativo del Radar a partir de la noticia y el financiamiento del país; no constituyen una posición oficial de la ONUDI.",
+ "paises": {
+  "604": {
+   "nombre": "Perú",
+   "principal": {
+    "texto": "El Gobierno oficializó el Bono FEN de S/ 200 por El Niño para unos 2,69 millones de personas en zonas de emergencia, incluida Lima.",
+    "fuente": "Andina",
+    "fecha": "2026-12-06",
+    "url": "https://andina.pe/agencia/noticia-pcm-bono-fen-s-200-busca-proteger-economia-las-familias-mas-vulnerables-1102837.aspx",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Garantía parcial de créditos de liquidez para trabajadores pesqueros afectados por El Niño.",
+    "institucion": "PRODUCE (público)",
+    "monto": "Hasta S/ 61,5 millones",
+    "fecha": "2026-12-03",
+    "url": "https://www.gob.pe/institucion/produce/noticias/1484237-produce-destina-hasta-s-61-5-millones-para-facilitar-creditos-a-trabajadores-pesqueros-afectados-por-el-nino",
+    "fuente": "PRODUCE (gob.pe)"
+   },
+   "oportunidades": "La respuesta a El Niño, con bonos a hogares y a más de 55.000 pescadores artesanales, abre espacio para apoyar la resiliencia y la reactivación productiva de la pesca, la agroindustria y las mype."
+  },
+  "170": {
+   "nombre": "Colombia",
+   "principal": {
+    "texto": "El recaudo esperado de la Ley de Rescate bajaría de $76 a $55 billones tras los cambios aprobados en el primer debate.",
+    "fuente": "Portafolio",
+    "fecha": "2026-12-06",
+    "url": "https://www.portafolio.co/economia/reforma-tributaria-recaudo-esperado-bajaria-de-76-a-55-billones-tras-los-cambios-del-primer-debate-507778",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Colocación de bonos sociales para financiar formalización empresarial, empresarias, inclusión financiera y transformación digital.",
+    "institucion": "Bancóldex (público)",
+    "monto": "$150.000 millones (COP)",
+    "fecha": "2026-12-03",
+    "url": "https://www.portafolio.co/negocios/empresas/bancoldex-coloca-150-000-millones-en-bonos-sociales-y-es-la-primera-entidad-publica-en-hacerlo-por-lotes-sucesivos-507688",
+    "fuente": "Portafolio"
+   },
+   "oportunidades": "El ajuste fiscal y las nuevas reglas tributarias para empresas, junto con los bonos sociales de Bancóldex, abren espacio para acompañar a las mipymes industriales en su acceso a financiamiento y en la adaptación al nuevo régimen."
+  },
+  "218": {
+   "nombre": "Ecuador",
+   "principal": {
+    "texto": "El nuevo crédito del FMI obliga a Ecuador a lanzar una licitación competitiva para inversiones eléctricas con participación privada.",
+    "fuente": "Primicias",
+    "fecha": "2026-12-06",
+    "url": "https://www.primicias.ec/economia/ecuador-nuevo-credito-fmi-rsf-resiliencia-condiciones-compromisos-138658/",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Celec adjudicó la línea de 500 kV de interconexión con el Perú; el tramo ecuatoriano suma US$ 324,6 millones.",
+    "institucion": "Celec EP con dos organismos internacionales (público)",
+    "monto": "US$ 324,6 millones",
+    "fecha": "2026-11-27",
+    "url": "https://www.primicias.ec/economia/peru-electricidad-ecuador-colombia-cortes-luz-138076/",
+    "fuente": "Primicias"
+   },
+   "oportunidades": "La licitación eléctrica exigida por el FMI y la interconexión de 500 kV con el Perú abren espacio para apoyar la eficiencia energética y el suministro confiable para la industria."
+  },
+  "068": {
+   "nombre": "Bolivia",
+   "principal": {
+    "texto": "El BID aprobó un préstamo de US$ 250 millones para impulsar inversiones en minería y energía, sujeto a reformas para la participación privada.",
+    "fuente": "El Deber",
+    "fecha": "2026-12-04",
+    "url": "https://eldeber.com.bo/economia/bid-aprueba-prestamo-us-250-millones-impulsar-inversiones-mineria-energia-bolivia_1796400277",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Préstamo programático para impulsar inversiones en minería y energía, ligado a reformas regulatorias y de seguridad jurídica.",
+    "institucion": "BID (público)",
+    "monto": "US$ 250 millones",
+    "fecha": "2026-12-04",
+    "url": "https://eldeber.com.bo/economia/bid-aprueba-prestamo-us-250-millones-impulsar-inversiones-mineria-energia-bolivia_1796400277",
+    "fuente": "El Deber"
+   },
+   "oportunidades": "El préstamo del BID para minería y energía abre espacio para apoyar la agregación de valor en minerales y el suministro eléctrico para la industria."
+  },
+  "076": {
+   "nombre": "Brasil",
+   "principal": {
+    "texto": "La ferrovía Transoceánica, que uniría Bahía con el puerto peruano de Chancay, reduciría de 40 a 28 días el transporte de carga de Brasil a Asia.",
+    "fuente": "Agência Brasil",
+    "fecha": "2026-12-05",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/do-peru-bahia-ferrovia-transoceanica-podera-fortalecer-exportacoes",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Línea de capital de giro para aerolíneas afectadas por el precio del combustible.",
+    "institucion": "Banco do Brasil (público)",
+    "monto": "Hasta R$ 3.000 millones",
+    "fecha": "2026-12-03",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-anuncia-auxilio-ao-setor-aereo-com-credito-de-r-3-bilhoes",
+    "fuente": "Agência Brasil"
+   },
+   "oportunidades": "El corredor Transoceánico con el Perú abre espacio para cooperación en logística, cadenas de valor regionales y desarrollo industrial a lo largo de la ruta."
+  },
+  "152": {
+   "nombre": "Chile",
+   "principal": {
+    "texto": "La OCDE prevé que la economía de Chile se contraiga 0,6 % en 2026.",
+    "fuente": "BioBioChile",
+    "fecha": "2026-12-04",
+    "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/04/ocde-proyecta-que-la-economia-de-chile-se-contraera-06-en-2026.shtml",
+    "en_boletin": false,
+    "en_ventana": false
+   },
+   "financiamiento": {
+    "texto": "Concesión a 35 años para suministrar agua reutilizada a mineras de Antofagasta.",
+    "institucion": "Sacyr Agua (privado)",
+    "monto": "US$ 193 millones",
+    "fecha": "2026-12-03",
+    "url": "https://www.df.cl/regiones/antofagasta/empresas/sacyr-invertira-us-193-millones-para-suministrar-agua-a-la-industria",
+    "fuente": "Diario Financiero"
+   },
+   "oportunidades": "El reúso de agua y el reciclaje de residuos mineros en Antofagasta son experiencias de economía circular para compartir con los países andinos."
+  },
+  "032": {
+   "nombre": "Argentina",
+   "principal": {
+    "texto": "Argentina concentra los dos mayores proyectos de GNL flotante del mundo y gana peso como exportador global de gas.",
+    "fuente": "Infobae",
+    "fecha": "2026-12-05",
+    "url": "https://www.infobae.com/economia/2026/12/05/argentina-empieza-a-ser-un-player-global-en-el-negocio-del-gas-detenta-los-dos-mayores-proyectos-de-gnl-flotantes-del-mundo/",
+    "en_boletin": false,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Préstamo sindicado internacional para YPF con vencimiento final en 2032.",
+    "institucion": "12 bancos internacionales (privado)",
+    "monto": "Hasta US$ 1.700 millones",
+    "fecha": "2026-12-03",
+    "url": "https://www.bloomberglinea.com/latinoamerica/argentina/ypf-cierra-credito-internacional-record-por-us1700-millones/",
+    "fuente": "Bloomberg Línea"
+   },
+   "oportunidades": "El auge del GNL abre espacio para promover proveedores industriales locales y el uso del gas en la transición energética de la industria."
+  },
+  "484": {
+   "nombre": "México",
+   "principal": {
+    "texto": "El proyecto estatal de minivehículos eléctricos Olinia ya tiene comprometida una parte importante de su producción del primer año.",
+    "fuente": "El Financiero",
+    "fecha": "2026-12-03",
+    "url": "https://www.elfinanciero.com.mx/empresas/2026/12/03/exito-antes-de-salir-a-las-calles-olinia-ya-tiene-miles-de-pedidos-de-sus-minivehiculos-electricos/",
+    "en_boletin": false,
+    "en_ventana": false
+   },
+   "financiamiento": {
+    "texto": "Emisión de capital para financiar redes eléctricas de transmisión, la mayor de México en ocho años según la CFE.",
+    "institucion": "CFE Fibra E (público)",
+    "monto": "US$ 776 millones",
+    "fecha": "2026-11-18",
+    "url": "https://www.bloomberglinea.com/latinoamerica/mexico/cfe-fibra-e-realiza-nueva-emision-de-capital-por-us776-millones-para-financiar-redes-electricas-de-mexico/",
+    "fuente": "Bloomberg Línea"
+   },
+   "oportunidades": "Olinia es una referencia de electromovilidad con fabricación nacional; la inversión en redes eléctricas acompaña el desarrollo de proveedores locales."
+  },
+  "862": {
+   "nombre": "Venezuela",
+   "principal": {
+    "texto": "Venezuela necesita US$ 21.945 millones para recuperarse de los terremotos de junio, 77 % de ellos para vivienda, según un estudio apoyado por la ONU.",
+    "fuente": "Banca y Negocios",
+    "fecha": "2026-12-03",
+    "url": "https://www.bancaynegocios.com/venezuela-estima-en-17000-millones-de-dolares-las-necesidades-en-vivienda-tras-los-sismos/",
+    "en_boletin": false,
+    "en_ventana": false
+   },
+   "financiamiento": {
+    "texto": "Techo indicativo para posibles préstamos al sector público venezolano durante el compromiso previsto de dos años.",
+    "institucion": "BID (público)",
+    "monto": "Hasta US$ 6.000 millones (límite indicativo a dos años)",
+    "fecha": "2026-11-23",
+    "url": "https://www.larepublica.co/globoeconomia/bid-establece-un-limite-maximo-indicativo-de-us-6-000-millones-para-prestamos-a-venezuela-4531259",
+    "fuente": "La República"
+   },
+   "oportunidades": "La reconstrucción abre espacio para reactivar la industria de materiales de construcción con criterios de eficiencia y seguridad."
+  },
+  "858": {
+   "nombre": "Uruguay",
+   "principal": {
+    "texto": "Las exportaciones del Mercosur a la Unión Europea aumentaron 27 % entre mayo y septiembre, según datos de Eurostat.",
+    "fuente": "El Espectador",
+    "fecha": "2026-12-03",
+    "url": "https://www.elespectador.com/economia/acuerdo-ue-mercosur-el-desafio-que-se-abre-para-colombia-en-europa/",
+    "en_boletin": false,
+    "en_ventana": false
+   },
+   "financiamiento": {
+    "texto": "Nuevo servicio ferroviario de carga con siete locomotoras Wabtec y terminales de transferencia, para llevar cargas de Argentina, Brasil y Paraguay al puerto de Montevideo.",
+    "institucion": "Grupo RAS (privado)",
+    "monto": "US$ 102 millones",
+    "fecha": "2026-11-21",
+    "url": "https://www.larepublica.co/globoeconomia/se-inauguro-nuevo-servicio-ferroviario-de-carga-en-uruguay-con-millonaria-inversion-4530172",
+    "fuente": "La República"
+   },
+   "oportunidades": "El mayor comercio con Europa abre espacio para ayudar a las mipymes a cumplir normas de calidad y sostenibilidad, con apoyo de una mejor logística ferroviaria."
+  },
+  "600": {
+   "nombre": "Paraguay",
+   "principal": {
+    "texto": "El Banco Central informó que ueno bank deja un déficit equivalente a unos US$ 1.950 millones.",
+    "fuente": "Última Hora",
+    "fecha": "2026-12-03",
+    "url": "https://www.ultimahora.com/ueno-bank-deja-agujero-de-casi-usd-2-000-millones-segun-ultimo-balance-de-bcp",
+    "en_boletin": false,
+    "en_ventana": false
+   },
+   "financiamiento": {
+    "texto": "Préstamo de políticas de desarrollo para el crecimiento y el empleo impulsados por el sector privado.",
+    "institucion": "Banco Mundial (público)",
+    "monto": "Hasta US$ 150 millones (en trámite)",
+    "fecha": "2026-12-02",
+    "url": "https://www.ultimahora.com/senado-otorga-media-sancion-a-credito-de-usd-150-millones-del-banco-mundial",
+    "fuente": "Última Hora"
+   },
+   "oportunidades": "La crisis bancaria puede afectar el crédito productivo; conviene explorar apoyos de productividad para mipymes junto con el financiamiento previsto del Banco Mundial."
+  },
+  "222": {
+   "nombre": "El Salvador",
+   "principal": {
+    "texto": "El Aerocable de Mejicanos, en San Salvador, llega a 50 % de avance e instala su primera estación.",
+    "fuente": "elsalvador.com",
+    "fecha": "2026-12-03",
+    "url": "https://www.elsalvador.com/noticias/nacional/aerocable-mejicanos-estacion-zacamil/1307037/2026/",
+    "en_boletin": false,
+    "en_ventana": false
+   },
+   "financiamiento": {
+    "texto": "Programa habitacional para unas 39.000 familias de ingresos bajos y medios entre 2027 y 2031.",
+    "institucion": "Banco Mundial (público)",
+    "monto": "US$ 230 millones (primera etapa)",
+    "fecha": "2026-11-25",
+    "url": "https://www.infobae.com/el-salvador/2026/11/26/banco-mundial-aprobo-un-programa-habitacional-en-el-salvador-donde-el-deficit-afecta-al-68-de-los-hogares/",
+    "fuente": "Infobae"
+   },
+   "oportunidades": "Las obras de transporte y vivienda abren espacio para vincular proveedores locales de materiales y servicios industriales."
+  },
+  "591": {
+   "nombre": "Panamá",
+   "principal": {
+    "texto": "El Canal de Panamá reducirá a 49 pies el calado de los buques neopanamax desde el 27 de diciembre por las menores lluvias.",
+    "fuente": "La Prensa",
+    "fecha": "2026-12-03",
+    "url": "https://www.prensa.com/economia/canal-de-panama-reducira-a-49-pies-el-calado-de-los-buques-neopanamax-ante-la-falta-de-lluvias/",
+    "en_boletin": false,
+    "en_ventana": false
+   },
+   "financiamiento": {
+    "texto": "No se registran operaciones de financiamiento en los últimos 30 días.",
+    "institucion": null,
+    "monto": null,
+    "fecha": null,
+    "url": null,
+    "fuente": null
+   },
+   "oportunidades": "La restricción del Canal refuerza la importancia de la gestión del agua y la eficiencia logística para las industrias exportadoras de la región."
+  },
+  "320": {
+   "nombre": "Guatemala",
+   "principal": {
+    "texto": "Guatemala necesita más inversión pública para alcanzar el grado de inversión, pese a la resistencia del Congreso a endeudarse.",
+    "fuente": "Bloomberg Línea",
+    "fecha": "2026-12-03",
+    "url": "https://www.bloomberglinea.com/latinoamerica/guatemala/guatemala-necesita-gastar-mas-para-alcanzar-el-grado-de-inversion-pese-a-su-resistencia-a-endeudarse/",
+    "en_boletin": false,
+    "en_ventana": false
+   },
+   "financiamiento": {
+    "texto": "No se registran operaciones de financiamiento en los últimos 30 días.",
+    "institucion": null,
+    "monto": null,
+    "fecha": null,
+    "url": null,
+    "fuente": null
+   },
+   "oportunidades": "Si aumenta la inversión pública en infraestructura, habría espacio para fortalecer a proveedores industriales locales."
+  },
+  "558": {
+   "nombre": "Nicaragua",
+   "principal": {
+    "texto": "El encargado de Negocios de EE. UU. afirmó que ese mercado, destino de 38 % de las exportaciones nicaragüenses, no tiene reemplazo.",
+    "fuente": "Infobae",
+    "fecha": "2026-11-23",
+    "url": "https://www.infobae.com/nicaragua/2026/11/23/encargado-de-negocios-de-estados-unidos-afirma-que-ese-mercado-no-tiene-reemplazo-para-nicaragua/",
+    "en_boletin": false,
+    "en_ventana": false
+   },
+   "financiamiento": {
+    "texto": "No se registran operaciones de financiamiento en los últimos 30 días.",
+    "institucion": null,
+    "monto": null,
+    "fecha": null,
+    "url": null,
+    "fuente": null
+   },
+   "oportunidades": "Con alta dependencia del mercado de EE. UU., la diversificación de exportaciones de zonas francas es un tema de cooperación técnica."
+  },
+  "340": {
+   "nombre": "Honduras",
+   "principal": {
+    "texto": "La caficultura hondureña inicia la cosecha con caída en exportaciones y divisas.",
+    "fuente": "El Heraldo (Honduras)",
+    "fecha": "2026-12-03",
+    "url": "https://www.elheraldo.hn/economia/caficultura-hondurena-inicia-cosecha-con-caida-en-exportaciones-y-divisas-GL32828619",
+    "en_boletin": false,
+    "en_ventana": false
+   },
+   "financiamiento": {
+    "texto": "Propuesta de financiamiento para mejorar la respuesta ante desastres y reducir riesgos para la seguridad alimentaria, incluido El Niño.",
+    "institucion": "Banco Mundial (público)",
+    "monto": "US$ 80 millones (unos 2.100 millones de lempiras)",
+    "fecha": "2026-11-23",
+    "url": "https://www.infobae.com/honduras/2026/11/23/honduras-banco-mundial-anuncia-financiamiento-por-80-millones-de-dolares/",
+    "fuente": "Infobae"
+   },
+   "oportunidades": "La caída de las exportaciones de café refuerza el interés de apoyar calidad, transformación local y resiliencia climática en la cadena."
+  },
+  "188": {
+   "nombre": "Costa Rica",
+   "principal": {
+    "texto": "El BID aprobó un préstamo de US$ 25 millones a la Municipalidad de San José para renovar su centro histórico.",
+    "fuente": "El Financiero (Costa Rica)",
+    "fecha": "2026-12-03",
+    "url": "https://www.elfinancierocr.com/economia-y-politica/san-jose-recibira-25-millones-del-bid-para/XJ7OG3JAFZCJHEEIWUUESK3PGM/story/",
+    "en_boletin": false,
+    "en_ventana": false
+   },
+   "financiamiento": {
+    "texto": "Préstamo directo a la Municipalidad de San José para renovar el centro histórico y fortalecer sus finanzas.",
+    "institucion": "BID (público)",
+    "monto": "US$ 25 millones",
+    "fecha": "2026-12-03",
+    "url": "https://www.elfinancierocr.com/economia-y-politica/san-jose-recibira-25-millones-del-bid-para/XJ7OG3JAFZCJHEEIWUUESK3PGM/story/",
+    "fuente": "El Financiero (Costa Rica)"
+   },
+   "oportunidades": "El crédito directo a un municipio permite explorar criterios de construcción eficiente y participación de mipymes locales."
+  }
+ }
+}
