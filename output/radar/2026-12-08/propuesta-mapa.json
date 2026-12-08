@@ -1,0 +1,147 @@
+{
+ "generado": "2026-12-08",
+ "estado": "aplicada",
+ "nota": "Cambios del N.º 49: noticia principal de Perú, Colombia, Ecuador, Bolivia, Brasil, Argentina y Venezuela (barrido final); financiamiento de Perú. Los otros 10 países conservan su última noticia (en_ventana false).",
+ "paises": {
+  "604": {
+   "nombre": "Perú",
+   "principal": {
+    "texto": "El presidente del BCRP advirtió que El Niño será «fuertísimo» y podría restar cerca de 2 % al PBI entre 2026 y 2027, aunque descartó una recesión.",
+    "fuente": "El Comercio",
+    "fecha": "2026-12-07",
+    "url": "https://elcomercio.pe/economia/peru/julio-velarde-advierte-sobre-un-fenomeno-de-el-nino-fuertisimo-cuanto-podria-afectar-a-la-economia-peruana-bcr-fen-noticia/",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Garantías adjudicadas en las primeras subastas del Fondo Crecer para créditos a mype de zonas en emergencia por El Niño, a través de 11 entidades financieras.",
+    "institucion": "Fondo Crecer / PRODUCE y MEF (público)",
+    "monto": "S/ 520,7 millones",
+    "fecha": "2026-12-07",
+    "url": "https://www.gob.pe/institucion/produce/noticias/1485434-fondo-crecer-adjudica-s-520-7-millones-en-garantias-para-financiar-a-mype-de-zonas-en-emergencia-por-el-nino",
+    "fuente": "PRODUCE (gob.pe)"
+   },
+   "oportunidades": "Con El Niño como principal riesgo macroeconómico y S/ 520,7 millones en garantías ya adjudicadas para mype, hay espacio para acompañar la reactivación productiva y la gestión de riesgos climáticos de las micro y pequeñas empresas en las regiones afectadas."
+  },
+  "170": {
+   "nombre": "Colombia",
+   "principal": {
+    "texto": "La inflación anual subió a 6,62 % en noviembre, la más alta del año, y fija el piso para negociar el salario mínimo de 2027.",
+    "fuente": "Portafolio",
+    "fecha": "2026-12-07",
+    "url": "https://www.portafolio.co/economia/finanzas/inflacion-anual-en-colombia-llego-a-6-62-estos-son-los-sectores-que-mas-presionaron-el-costo-de-vida-507903",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Colocación de bonos sociales para financiar formalización empresarial, empresarias, inclusión financiera y transformación digital.",
+    "institucion": "Bancóldex (público)",
+    "monto": "$150.000 millones (COP)",
+    "fecha": "2026-12-03",
+    "url": "https://www.portafolio.co/negocios/empresas/bancoldex-coloca-150-000-millones-en-bonos-sociales-y-es-la-primera-entidad-publica-en-hacerlo-por-lotes-sucesivos-507688",
+    "fuente": "Portafolio"
+   },
+   "oportunidades": "La inflación al alza y el debate del salario mínimo presionan los costos de las empresas; junto con el apoyo de Bancóldex, abre espacio para programas de productividad y eficiencia en mipymes industriales."
+  },
+  "218": {
+   "nombre": "Ecuador",
+   "principal": {
+    "texto": "El Gobierno busca de nuevo inversión para Sacha, su mayor campo petrolero, con un contrato de servicios con financiamiento de una empresa emiratí.",
+    "fuente": "Primicias",
+    "fecha": "2026-12-08",
+    "url": "https://www.primicias.ec/economia/nuevo-intento-campo-petrolero-sacha-inversion-privada-emiratos-fallido-intento-137759/",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Celec adjudicó la línea de 500 kV de interconexión con el Perú; el tramo ecuatoriano suma US$ 324,6 millones.",
+    "institucion": "Celec EP con dos organismos internacionales (público)",
+    "monto": "US$ 324,6 millones",
+    "fecha": "2026-11-27",
+    "url": "https://www.primicias.ec/economia/peru-electricidad-ecuador-colombia-cortes-luz-138076/",
+    "fuente": "Primicias"
+   },
+   "oportunidades": "El nuevo esquema para atraer capital a Sacha y el financiamiento eléctrico en curso sugieren espacio para apoyar la eficiencia energética y el encadenamiento de proveedores locales en el sector energético."
+  },
+  "068": {
+   "nombre": "Bolivia",
+   "principal": {
+    "texto": "La Cámara Nacional de Industrias prevé que la manufactura boliviana caiga hasta 2 % en 2026 por combustibles, bloqueos, contrabando e inseguridad jurídica.",
+    "fuente": "Los Tiempos",
+    "fecha": "2026-12-07",
+    "url": "https://www.lostiempos.com/actualidad/economia/20261207/industria-boliviana-decrece-este-ano",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Préstamo programático para impulsar inversiones en minería y energía, ligado a reformas regulatorias y de seguridad jurídica.",
+    "institucion": "BID (público)",
+    "monto": "US$ 250 millones",
+    "fecha": "2026-12-04",
+    "url": "https://eldeber.com.bo/economia/bid-aprueba-prestamo-us-250-millones-impulsar-inversiones-mineria-energia-bolivia_1796400277",
+    "fuente": "El Deber"
+   },
+   "oportunidades": "La caída prevista de la manufactura y el crédito del BID para minería y energía muestran la necesidad de mejorar la competitividad industrial y de agregar valor a los recursos con un entorno regulatorio más estable."
+  },
+  "076": {
+   "nombre": "Brasil",
+   "principal": {
+    "texto": "El ministro de Industria afirmó que la Nova Indústria Brasil será una política de Estado, con respaldo de la Confederación Nacional de la Industria.",
+    "fuente": "Agência Brasil",
+    "fecha": "2026-12-07",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-industria-brasil-sera-politica-de-estado-diz-ministro",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Línea de capital de giro para aerolíneas afectadas por el precio del combustible.",
+    "institucion": "Banco do Brasil (público)",
+    "monto": "Hasta R$ 3.000 millones",
+    "fecha": "2026-12-03",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-anuncia-auxilio-ao-setor-aereo-com-credito-de-r-3-bilhoes",
+    "fuente": "Agência Brasil"
+   },
+   "oportunidades": "La apuesta por la Nova Indústria Brasil como política de Estado es una referencia de benchmarking para la continuidad de las políticas industriales andinas y para la cooperación Sur-Sur."
+  },
+  "032": {
+   "nombre": "Argentina",
+   "principal": {
+    "texto": "La Unión Europea eligió como proyectos estratégicos de materias primas el de litio Tolillar y el de cobre Los Azules, que podrán acceder a financiación europea.",
+    "fuente": "Infobae (EFE)",
+    "fecha": "2026-12-08",
+    "url": "https://www.infobae.com/america/agencias/2026/12/08/la-ue-elige-19-nuevos-proyectos-estrategicos-de-materias-primas-dos-de-ellos-en-argentina/",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Préstamo sindicado internacional para YPF con vencimiento final en 2032.",
+    "institucion": "12 bancos internacionales (privado)",
+    "monto": "Hasta US$ 1.700 millones",
+    "fecha": "2026-12-03",
+    "url": "https://www.bloomberglinea.com/latinoamerica/argentina/ypf-cierra-credito-internacional-record-por-us1700-millones/",
+    "fuente": "Bloomberg Línea"
+   },
+   "oportunidades": "La selección europea de proyectos de litio y cobre y el crédito sindicado a YPF muestran capital disponible para recursos; hay espacio para promover procesamiento local, proveedores y estándares ambientales en esas cadenas."
+  },
+  "862": {
+   "nombre": "Venezuela",
+   "principal": {
+    "texto": "El Gobierno y la oposición acordaron que el Banco Central disponga del oro retenido en el Banco de Inglaterra para la reconstrucción tras el terremoto de junio.",
+    "fuente": "Infobae",
+    "fecha": "2026-12-08",
+    "url": "https://www.infobae.com/venezuela/2026/12/08/el-gobierno-y-la-oposicion-venezolana-aprobaron-que-el-banco-central-disponga-del-oro-retenido-en-inglaterra/",
+    "en_boletin": false,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Techo indicativo para posibles préstamos al sector público venezolano durante el compromiso previsto de dos años.",
+    "institucion": "BID (público)",
+    "monto": "Hasta US$ 6.000 millones (límite indicativo a dos años)",
+    "fecha": "2026-11-23",
+    "url": "https://www.larepublica.co/globoeconomia/bid-establece-un-limite-maximo-indicativo-de-us-6-000-millones-para-prestamos-a-venezuela-4531259",
+    "fuente": "La República"
+   },
+   "oportunidades": "El posible uso de las reservas de oro para la reconstrucción y el techo de préstamos del BID abren espacio para apoyar la recuperación de capacidades productivas e infraestructura industrial afectadas por el terremoto."
+  }
+ }
+}

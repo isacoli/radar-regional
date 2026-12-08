@@ -1,0 +1,45 @@
+{
+ "generado": "2026-12-08",
+ "estado": "aplicada",
+ "nota": "Operaciones nuevas detectadas en la ventana del N.º 49.",
+ "operaciones": [
+  {
+   "fecha": "2026-12-07",
+   "pais": "Perú",
+   "iso": "PE",
+   "institucion": "Fondo Crecer (PRODUCE / MEF)",
+   "tipo_institucion": "Gobierno nacional",
+   "publico_privado": "Público",
+   "monto_usd_millones": null,
+   "monto_original": "S/ 520,7 millones",
+   "sector": "MiPymes y financiamiento productivo",
+   "descripcion": "Garantías adjudicadas en las primeras subastas del Fondo Crecer para créditos a mype de zonas en emergencia por El Niño, a través de 11 entidades financieras y con tasas desde 15,40 %.",
+   "fuente": "PRODUCE (gob.pe)",
+   "url": "https://www.gob.pe/institucion/produce/noticias/1485434-fondo-crecer-adjudica-s-520-7-millones-en-garantias-para-financiar-a-mype-de-zonas-en-emergencia-por-el-nino",
+   "nota": "Adjudicación dentro de las garantías de hasta S/ 2.000 millones registradas el 31 oct; ambas sin monto en US$, por lo que no se duplica el total. La fuente no da conversión a US$.",
+   "instrumento": "Línea de crédito o contingente",
+   "estado": "Firmado o adjudicado",
+   "relevancia_onudi": "Alta",
+   "lectura": "Muestra que las garantías anunciadas por El Niño ya llegan a las entidades que prestan a las mype, clave para sostener la producción en las regiones afectadas."
+  },
+  {
+   "fecha": "2026-12-07",
+   "pais": "Perú",
+   "iso": "PE",
+   "institucion": "Minsur (Grupo Breca)",
+   "tipo_institucion": "Empresa privada",
+   "publico_privado": "Privado",
+   "monto_usd_millones": 42.62,
+   "monto_original": "Hasta US$ 42,62 millones",
+   "sector": "Hidrocarburos y minería",
+   "descripcion": "Acuerdo con Latin Metals para entrar al proyecto de cobre Lacsha, en Lima, con opción de quedarse con el 100 %; Latin Metals recibiría hasta US$ 42,62 millones.",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/economia/empresas/minsur-del-grupo-breca-va-por-proyecto-de-cobre-en-lima-pagaria-hasta-us-4262-millones-noticia/",
+   "nota": "Monto máximo sujeto a las condiciones del acuerdo; no es desembolso inmediato.",
+   "instrumento": "Adquisición",
+   "estado": "Firmado o adjudicado",
+   "relevancia_onudi": "Media",
+   "lectura": "Refuerza la cartera de cobre peruana en manos de un grupo nacional, base para discutir proveedores y valor agregado local en la minería."
+  }
+ ]
+}

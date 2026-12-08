@@ -1,36 +1,36 @@
 {
- "actualizado": "2026-12-07",
- "ventana": "4 dic 07:01 → 7 dic 07:00 (ventana del N.º 48)",
+ "actualizado": "2026-12-08",
+ "ventana": "7 dic 07:01 → 8 dic 07:00 (ventana del N.º 49)",
  "fuente": "Noticia del día por país (incluida o no en el boletín, solo fuentes de confianza) y financiamiento de los últimos 30 días",
  "nota_oportunidades": "Las oportunidades son un análisis orientativo del Radar a partir de la noticia y el financiamiento del país; no constituyen una posición oficial de la ONUDI.",
  "paises": {
   "604": {
    "nombre": "Perú",
    "principal": {
-    "texto": "El Gobierno oficializó el Bono FEN de S/ 200 por El Niño para unos 2,69 millones de personas en zonas de emergencia, incluida Lima.",
-    "fuente": "Andina",
-    "fecha": "2026-12-06",
-    "url": "https://andina.pe/agencia/noticia-pcm-bono-fen-s-200-busca-proteger-economia-las-familias-mas-vulnerables-1102837.aspx",
+    "texto": "El presidente del BCRP advirtió que El Niño será «fuertísimo» y podría restar cerca de 2 % al PBI entre 2026 y 2027, aunque descartó una recesión.",
+    "fuente": "El Comercio",
+    "fecha": "2026-12-07",
+    "url": "https://elcomercio.pe/economia/peru/julio-velarde-advierte-sobre-un-fenomeno-de-el-nino-fuertisimo-cuanto-podria-afectar-a-la-economia-peruana-bcr-fen-noticia/",
     "en_boletin": true,
     "en_ventana": true
    },
    "financiamiento": {
-    "texto": "Garantía parcial de créditos de liquidez para trabajadores pesqueros afectados por El Niño.",
-    "institucion": "PRODUCE (público)",
-    "monto": "Hasta S/ 61,5 millones",
-    "fecha": "2026-12-03",
-    "url": "https://www.gob.pe/institucion/produce/noticias/1484237-produce-destina-hasta-s-61-5-millones-para-facilitar-creditos-a-trabajadores-pesqueros-afectados-por-el-nino",
+    "texto": "Garantías adjudicadas en las primeras subastas del Fondo Crecer para créditos a mype de zonas en emergencia por El Niño, a través de 11 entidades financieras.",
+    "institucion": "Fondo Crecer / PRODUCE y MEF (público)",
+    "monto": "S/ 520,7 millones",
+    "fecha": "2026-12-07",
+    "url": "https://www.gob.pe/institucion/produce/noticias/1485434-fondo-crecer-adjudica-s-520-7-millones-en-garantias-para-financiar-a-mype-de-zonas-en-emergencia-por-el-nino",
     "fuente": "PRODUCE (gob.pe)"
    },
-   "oportunidades": "La respuesta a El Niño, con bonos a hogares y a más de 55.000 pescadores artesanales, abre espacio para apoyar la resiliencia y la reactivación productiva de la pesca, la agroindustria y las mype."
+   "oportunidades": "Con El Niño como principal riesgo macroeconómico y S/ 520,7 millones en garantías ya adjudicadas para mype, hay espacio para acompañar la reactivación productiva y la gestión de riesgos climáticos de las micro y pequeñas empresas en las regiones afectadas."
   },
   "170": {
    "nombre": "Colombia",
    "principal": {
-    "texto": "El recaudo esperado de la Ley de Rescate bajaría de $76 a $55 billones tras los cambios aprobados en el primer debate.",
+    "texto": "La inflación anual subió a 6,62 % en noviembre, la más alta del año, y fija el piso para negociar el salario mínimo de 2027.",
     "fuente": "Portafolio",
-    "fecha": "2026-12-06",
-    "url": "https://www.portafolio.co/economia/reforma-tributaria-recaudo-esperado-bajaria-de-76-a-55-billones-tras-los-cambios-del-primer-debate-507778",
+    "fecha": "2026-12-07",
+    "url": "https://www.portafolio.co/economia/finanzas/inflacion-anual-en-colombia-llego-a-6-62-estos-son-los-sectores-que-mas-presionaron-el-costo-de-vida-507903",
     "en_boletin": true,
     "en_ventana": true
    },
@@ -42,15 +42,15 @@
     "url": "https://www.portafolio.co/negocios/empresas/bancoldex-coloca-150-000-millones-en-bonos-sociales-y-es-la-primera-entidad-publica-en-hacerlo-por-lotes-sucesivos-507688",
     "fuente": "Portafolio"
    },
-   "oportunidades": "El ajuste fiscal y las nuevas reglas tributarias para empresas, junto con los bonos sociales de Bancóldex, abren espacio para acompañar a las mipymes industriales en su acceso a financiamiento y en la adaptación al nuevo régimen."
+   "oportunidades": "La inflación al alza y el debate del salario mínimo presionan los costos de las empresas; junto con el apoyo de Bancóldex, abre espacio para programas de productividad y eficiencia en mipymes industriales."
   },
   "218": {
    "nombre": "Ecuador",
    "principal": {
-    "texto": "El nuevo crédito del FMI obliga a Ecuador a lanzar una licitación competitiva para inversiones eléctricas con participación privada.",
+    "texto": "El Gobierno busca de nuevo inversión para Sacha, su mayor campo petrolero, con un contrato de servicios con financiamiento de una empresa emiratí.",
     "fuente": "Primicias",
-    "fecha": "2026-12-06",
-    "url": "https://www.primicias.ec/economia/ecuador-nuevo-credito-fmi-rsf-resiliencia-condiciones-compromisos-138658/",
+    "fecha": "2026-12-08",
+    "url": "https://www.primicias.ec/economia/nuevo-intento-campo-petrolero-sacha-inversion-privada-emiratos-fallido-intento-137759/",
     "en_boletin": true,
     "en_ventana": true
    },
@@ -62,15 +62,15 @@
     "url": "https://www.primicias.ec/economia/peru-electricidad-ecuador-colombia-cortes-luz-138076/",
     "fuente": "Primicias"
    },
-   "oportunidades": "La licitación eléctrica exigida por el FMI y la interconexión de 500 kV con el Perú abren espacio para apoyar la eficiencia energética y el suministro confiable para la industria."
+   "oportunidades": "El nuevo esquema para atraer capital a Sacha y el financiamiento eléctrico en curso sugieren espacio para apoyar la eficiencia energética y el encadenamiento de proveedores locales en el sector energético."
   },
   "068": {
    "nombre": "Bolivia",
    "principal": {
-    "texto": "El BID aprobó un préstamo de US$ 250 millones para impulsar inversiones en minería y energía, sujeto a reformas para la participación privada.",
-    "fuente": "El Deber",
-    "fecha": "2026-12-04",
-    "url": "https://eldeber.com.bo/economia/bid-aprueba-prestamo-us-250-millones-impulsar-inversiones-mineria-energia-bolivia_1796400277",
+    "texto": "La Cámara Nacional de Industrias prevé que la manufactura boliviana caiga hasta 2 % en 2026 por combustibles, bloqueos, contrabando e inseguridad jurídica.",
+    "fuente": "Los Tiempos",
+    "fecha": "2026-12-07",
+    "url": "https://www.lostiempos.com/actualidad/economia/20261207/industria-boliviana-decrece-este-ano",
     "en_boletin": true,
     "en_ventana": true
    },
@@ -82,15 +82,15 @@
     "url": "https://eldeber.com.bo/economia/bid-aprueba-prestamo-us-250-millones-impulsar-inversiones-mineria-energia-bolivia_1796400277",
     "fuente": "El Deber"
    },
-   "oportunidades": "El préstamo del BID para minería y energía abre espacio para apoyar la agregación de valor en minerales y el suministro eléctrico para la industria."
+   "oportunidades": "La caída prevista de la manufactura y el crédito del BID para minería y energía muestran la necesidad de mejorar la competitividad industrial y de agregar valor a los recursos con un entorno regulatorio más estable."
   },
   "076": {
    "nombre": "Brasil",
    "principal": {
-    "texto": "La ferrovía Transoceánica, que uniría Bahía con el puerto peruano de Chancay, reduciría de 40 a 28 días el transporte de carga de Brasil a Asia.",
+    "texto": "El ministro de Industria afirmó que la Nova Indústria Brasil será una política de Estado, con respaldo de la Confederación Nacional de la Industria.",
     "fuente": "Agência Brasil",
-    "fecha": "2026-12-05",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/do-peru-bahia-ferrovia-transoceanica-podera-fortalecer-exportacoes",
+    "fecha": "2026-12-07",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-industria-brasil-sera-politica-de-estado-diz-ministro",
     "en_boletin": true,
     "en_ventana": true
    },
@@ -102,7 +102,7 @@
     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-anuncia-auxilio-ao-setor-aereo-com-credito-de-r-3-bilhoes",
     "fuente": "Agência Brasil"
    },
-   "oportunidades": "El corredor Transoceánico con el Perú abre espacio para cooperación en logística, cadenas de valor regionales y desarrollo industrial a lo largo de la ruta."
+   "oportunidades": "La apuesta por la Nova Indústria Brasil como política de Estado es una referencia de benchmarking para la continuidad de las políticas industriales andinas y para la cooperación Sur-Sur."
   },
   "152": {
    "nombre": "Chile",
@@ -127,11 +127,11 @@
   "032": {
    "nombre": "Argentina",
    "principal": {
-    "texto": "Argentina concentra los dos mayores proyectos de GNL flotante del mundo y gana peso como exportador global de gas.",
-    "fuente": "Infobae",
-    "fecha": "2026-12-05",
-    "url": "https://www.infobae.com/economia/2026/12/05/argentina-empieza-a-ser-un-player-global-en-el-negocio-del-gas-detenta-los-dos-mayores-proyectos-de-gnl-flotantes-del-mundo/",
-    "en_boletin": false,
+    "texto": "La Unión Europea eligió como proyectos estratégicos de materias primas el de litio Tolillar y el de cobre Los Azules, que podrán acceder a financiación europea.",
+    "fuente": "Infobae (EFE)",
+    "fecha": "2026-12-08",
+    "url": "https://www.infobae.com/america/agencias/2026/12/08/la-ue-elige-19-nuevos-proyectos-estrategicos-de-materias-primas-dos-de-ellos-en-argentina/",
+    "en_boletin": true,
     "en_ventana": true
    },
    "financiamiento": {
@@ -142,7 +142,7 @@
     "url": "https://www.bloomberglinea.com/latinoamerica/argentina/ypf-cierra-credito-internacional-record-por-us1700-millones/",
     "fuente": "Bloomberg Línea"
    },
-   "oportunidades": "El auge del GNL abre espacio para promover proveedores industriales locales y el uso del gas en la transición energética de la industria."
+   "oportunidades": "La selección europea de proyectos de litio y cobre y el crédito sindicado a YPF muestran capital disponible para recursos; hay espacio para promover procesamiento local, proveedores y estándares ambientales en esas cadenas."
   },
   "484": {
    "nombre": "México",
@@ -167,12 +167,12 @@
   "862": {
    "nombre": "Venezuela",
    "principal": {
-    "texto": "Venezuela necesita US$ 21.945 millones para recuperarse de los terremotos de junio, 77 % de ellos para vivienda, según un estudio apoyado por la ONU.",
-    "fuente": "Banca y Negocios",
-    "fecha": "2026-12-03",
-    "url": "https://www.bancaynegocios.com/venezuela-estima-en-17000-millones-de-dolares-las-necesidades-en-vivienda-tras-los-sismos/",
+    "texto": "El Gobierno y la oposición acordaron que el Banco Central disponga del oro retenido en el Banco de Inglaterra para la reconstrucción tras el terremoto de junio.",
+    "fuente": "Infobae",
+    "fecha": "2026-12-08",
+    "url": "https://www.infobae.com/venezuela/2026/12/08/el-gobierno-y-la-oposicion-venezolana-aprobaron-que-el-banco-central-disponga-del-oro-retenido-en-inglaterra/",
     "en_boletin": false,
-    "en_ventana": false
+    "en_ventana": true
    },
    "financiamiento": {
     "texto": "Techo indicativo para posibles préstamos al sector público venezolano durante el compromiso previsto de dos años.",
@@ -182,7 +182,7 @@
     "url": "https://www.larepublica.co/globoeconomia/bid-establece-un-limite-maximo-indicativo-de-us-6-000-millones-para-prestamos-a-venezuela-4531259",
     "fuente": "La República"
    },
-   "oportunidades": "La reconstrucción abre espacio para reactivar la industria de materiales de construcción con criterios de eficiencia y seguridad."
+   "oportunidades": "El posible uso de las reservas de oro para la reconstrucción y el techo de préstamos del BID abren espacio para apoyar la recuperación de capacidades productivas e infraestructura industrial afectadas por el terremoto."
   },
   "858": {
    "nombre": "Uruguay",
