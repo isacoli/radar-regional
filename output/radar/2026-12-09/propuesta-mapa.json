@@ -1,0 +1,147 @@
+{
+ "generado": "2026-12-09",
+ "estado": "aplicada",
+ "nota": "Cambios del N.º 50: noticia principal de Perú, Colombia, Ecuador, Bolivia, Brasil, Honduras y Venezuela; financiamiento de Perú, Colombia y Ecuador. Los otros 10 países conservan su última noticia (en_ventana false).",
+ "paises": {
+  "604": {
+   "nombre": "Perú",
+   "principal": {
+    "texto": "El Gobierno aprobó un préstamo de hasta US$ 100 millones del BID para el programa de innovación y modernización tecnológica que ejecutará ProInnóvate.",
+    "fuente": "PRODUCE (gob.pe)",
+    "fecha": "2026-12-08",
+    "url": "https://www.gob.pe/institucion/produce/noticias/1485755-produce-contara-con-financiamiento-de-us-100-millones-del-bid-para-impulsar-la-innovacion-empresarial",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Préstamo del BID para el Programa de Innovación, Modernización Tecnológica y Emprendimiento II, a cargo de PRODUCE mediante ProInnóvate (DS 285-2026-EF).",
+    "institucion": "BID (multilateral)",
+    "monto": "Hasta US$ 100 millones",
+    "fecha": "2026-12-08",
+    "url": "https://www.gob.pe/institucion/produce/noticias/1485755-produce-contara-con-financiamiento-de-us-100-millones-del-bid-para-impulsar-la-innovacion-empresarial",
+    "fuente": "PRODUCE (gob.pe)"
+   },
+   "oportunidades": "El nuevo préstamo del BID para innovación empresarial abre espacio para acompañar a ProInnóvate con asistencia técnica en modernización tecnológica, calidad y adopción digital de las mipymes, en un año marcado por El Niño."
+  },
+  "170": {
+   "nombre": "Colombia",
+   "principal": {
+    "texto": "El Comité Autónomo de la Regla Fiscal advirtió que la Ley de Rescate aprobada en primer debate no basta para estabilizar la deuda pública.",
+    "fuente": "La República",
+    "fecha": "2026-12-08",
+    "url": "https://www.larepublica.co/economia/carf-advierte-que-la-ley-de-rescate-es-insuficiente-para-estabilizar-la-deuda-publica-4542960",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "La USTDA abrió una convocatoria para contratar el estudio técnico de un centro de datos de hiperescala en el Atlántico.",
+    "institucion": "USTDA, Estados Unidos (cooperación bilateral)",
+    "monto": "US$ 1 millón",
+    "fecha": "2026-12-08",
+    "url": "https://www.portafolio.co/negocios/inversion/atlantico-busca-atraer-inversion-para-construir-un-centro-de-datos-de-hiperescala-con-recursos-de-ee-uu-507938",
+    "fuente": "Portafolio"
+   },
+   "oportunidades": "Con un ajuste fiscal que el Carf ve insuficiente y recursos públicos limitados, la cooperación técnica y los estudios financiados por socios, como el del centro de datos del Atlántico, pueden ayudar a preparar proyectos de infraestructura digital e industrial con inversión privada."
+  },
+  "218": {
+   "nombre": "Ecuador",
+   "principal": {
+    "texto": "BanEcuador dispone de US$ 200 millones en créditos al 3 % y 4 % para las actividades afectadas por El Niño, mientras se tramita la ley de alivio financiero.",
+    "fuente": "El Universo",
+    "fecha": "2026-12-08",
+    "url": "https://eluniverso.com/politica/asamblea-nacional/valentina-centeno-explica-la-ley-de-alivio-financiero-en-manabi-nota/",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Créditos de BanEcuador con tasas preferenciales de 3 % y 4 % para enfrentar la emergencia por El Niño.",
+    "institucion": "BanEcuador (banca de desarrollo nacional, público)",
+    "monto": "US$ 200 millones",
+    "fecha": "2026-12-08",
+    "url": "https://eluniverso.com/politica/asamblea-nacional/valentina-centeno-explica-la-ley-de-alivio-financiero-en-manabi-nota/",
+    "fuente": "El Universo"
+   },
+   "oportunidades": "Los créditos de emergencia de BanEcuador podrían complementarse con apoyo técnico para que las mipymes productivas afectadas por El Niño recuperen su capacidad y reduzcan su exposición a riesgos climáticos."
+  },
+  "068": {
+   "nombre": "Bolivia",
+   "principal": {
+    "texto": "El Gobierno y los choferes acordaron un nuevo decreto que bajará el diésel a Bs 17,90 por litro, con precio todavía variable.",
+    "fuente": "Los Tiempos",
+    "fecha": "2026-12-08",
+    "url": "https://www.lostiempos.com/actualidad/economia/20261208/gobierno-choferes-acuerdan-elaborar-nuevo-decreto-bajar-diesel-bs-1790",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Préstamo programático para impulsar inversiones en minería y energía, ligado a reformas regulatorias y de seguridad jurídica.",
+    "institucion": "BID (público)",
+    "monto": "US$ 250 millones",
+    "fecha": "2026-12-04",
+    "url": "https://eldeber.com.bo/economia/bid-aprueba-prestamo-us-250-millones-impulsar-inversiones-mineria-energia-bolivia_1796400277",
+    "fuente": "El Deber"
+   },
+   "oportunidades": "El acuerdo sobre el diésel alivia un conflicto que frenaba la producción; junto al préstamo del BID de US$ 250 millones para minería y energía, abre espacio para apoyar la eficiencia energética y la reconversión a gas natural en la industria y el transporte de carga."
+  },
+  "076": {
+   "nombre": "Brasil",
+   "principal": {
+    "texto": "El Gobierno concluyó el Portal Único de Comercio Exterior, que integra 18 organismos y promete ahorrar R$ 40.000 millones al año en trámites.",
+    "fuente": "Agência Brasil",
+    "fecha": "2026-12-08",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-conclui-portal-unico-para-simplificar-comercio-exterior",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Línea de capital de giro para aerolíneas afectadas por el precio del combustible.",
+    "institucion": "Banco do Brasil (público)",
+    "monto": "Hasta R$ 3.000 millones",
+    "fecha": "2026-12-03",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-anuncia-auxilio-ao-setor-aereo-com-credito-de-r-3-bilhoes",
+    "fuente": "Agência Brasil"
+   },
+   "oportunidades": "La ventanilla única de comercio exterior de Brasil es un referente para que los países andinos simplifiquen trámites a exportadores; puede inspirar intercambio de experiencias en facilitación del comercio para mipymes."
+  },
+  "340": {
+   "nombre": "Honduras",
+   "principal": {
+    "texto": "Los datos de trazabilidad que exige la UE al café libre de deforestación están permitiendo a pequeños caficultores acceder a crédito.",
+    "fuente": "Bloomberg Línea",
+    "fecha": "2026-12-09",
+    "url": "https://www.bloomberglinea.com/2026/12/09/los-datos-que-exige-europa-para-frenar-la-deforestacion-abren-credito-a-pequenos-cafetaleros-en-honduras/",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Propuesta de financiamiento para mejorar la respuesta ante desastres y reducir riesgos para la seguridad alimentaria, incluido El Niño.",
+    "institucion": "Banco Mundial (público)",
+    "monto": "US$ 80 millones (unos 2.100 millones de lempiras)",
+    "fecha": "2026-11-23",
+    "url": "https://www.infobae.com/honduras/2026/11/23/honduras-banco-mundial-anuncia-financiamiento-por-80-millones-de-dolares/",
+    "fuente": "Infobae"
+   },
+   "oportunidades": "El caso hondureño muestra cómo la trazabilidad exigida por la UE puede convertirse en historial crediticio; es una experiencia replicable para cadenas de café y cacao andinas."
+  },
+  "862": {
+   "nombre": "Venezuela",
+   "principal": {
+    "texto": "Lord Daniel Hannan ve oportunidades de inversión británica en Venezuela, pero advierte sobre la falta de seguridad jurídica.",
+    "fuente": "Bloomberg Línea",
+    "fecha": "2026-12-09",
+    "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/lord-daniel-hannan-ve-oportunidades-de-inversion-en-venezuela-pero-advierte-sobre-falta-de-seguridad-juridica/",
+    "en_boletin": false,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Techo indicativo para posibles préstamos al sector público venezolano durante el compromiso previsto de dos años.",
+    "institucion": "BID (público)",
+    "monto": "Hasta US$ 6.000 millones (límite indicativo a dos años)",
+    "fecha": "2026-11-23",
+    "url": "https://www.larepublica.co/globoeconomia/bid-establece-un-limite-maximo-indicativo-de-us-6-000-millones-para-prestamos-a-venezuela-4531259",
+    "fuente": "La República"
+   },
+   "oportunidades": "El interés de inversores extranjeros, condicionado a la seguridad jurídica, sugiere que el apoyo a marcos regulatorios y a la reactivación productiva puede ser clave para atraer capital a Venezuela."
+  }
+ }
+}
