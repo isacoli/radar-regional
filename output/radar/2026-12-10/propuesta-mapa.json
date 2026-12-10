@@ -1,0 +1,147 @@
+{
+ "generado": "2026-12-10",
+ "estado": "aplicada",
+ "nota": "Cambios del N.º 51: noticia principal de Perú, Colombia, Ecuador, Bolivia, Brasil, México y Argentina; financiamiento de Perú, Colombia y Ecuador. Los otros 10 países conservan su última noticia (en_ventana false).",
+ "paises": {
+  "604": {
+   "nombre": "Perú",
+   "principal": {
+    "texto": "Mineros informales bloquean vías en Arequipa, Ayacucho y La Libertad para exigir que se amplíe el Reinfo, mientras el Senado debate la Ley MAPE.",
+    "fuente": "Gestión",
+    "fecha": "2026-12-09",
+    "url": "https://gestion.pe/peru/politica/mineros-artesanales-bloquean-vias-en-tres-regiones-y-exigen-ampliar-el-plazo-del-reinfo-noticia/",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Subvenciones no reembolsables del programa Turismo Emprende para 81 negocios turísticos (personas con negocio y mype) de 17 regiones.",
+    "institucion": "Mincetur (Gobierno del Perú, público)",
+    "monto": "S/ 7,89 millones",
+    "fecha": "2026-12-09",
+    "url": "https://www.gob.pe/institucion/mincetur/noticias/1485840-mincetur-destina-mas-de-s-7-8-millones-para-impulsar-a-81-negocios-turisticos-de-17-regiones-del-pais",
+    "fuente": "Mincetur (gob.pe)"
+   },
+   "oportunidades": "El conflicto por el cierre del Reinfo muestra la urgencia de rutas de formalización viables para la pequeña minería; junto a las subvenciones de Turismo Emprende, abre espacio para apoyar a las mype regionales con asistencia técnica en calidad, gestión ambiental y acceso a mercados."
+  },
+  "170": {
+   "nombre": "Colombia",
+   "principal": {
+    "texto": "El Gobierno mantuvo el subsidio al diésel y el descuento del SOAT para motos, lo que restaría hasta $10 billones anuales a la Ley de Rescate desde 2029.",
+    "fuente": "La República",
+    "fecha": "2026-12-09",
+    "url": "https://www.larepublica.co/economia/gobierno-mantendra-subsidios-al-galon-del-diesel-y-al-soat-para-motos-4543280",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Parex Resources anunció inversiones en Colombia en los próximos años, tras debutar en la Bolsa de Valores de Colombia.",
+    "institucion": "Parex Resources (inversión privada, Canadá)",
+    "monto": "US$ 2.500 millones",
+    "fecha": "2026-12-10",
+    "url": "https://www.larepublica.co/finanzas/entrevista-con-imad-mohsen-ceo-de-parex-resources-sobre-su-inversion-en-colombia-4543200",
+    "fuente": "La República"
+   },
+   "oportunidades": "Con un ajuste fiscal más estrecho por el subsidio al diésel y nueva inversión privada en hidrocarburos, hay espacio para promover eficiencia energética y combustibles más limpios en la industria y el transporte de carga, reduciendo la dependencia de subsidios."
+  },
+  "218": {
+   "nombre": "Ecuador",
+   "principal": {
+    "texto": "Lundin Gold aprobó US$ 300 millones entre 2027 y 2029 para ampliar la planta de Fruta del Norte y abrir un segundo frente de minado.",
+    "fuente": "El Universo",
+    "fecha": "2026-12-09",
+    "url": "https://eluniverso.com/economia/industrias/fruta-del-norte-lundin-gold-inversion-expansion-300-millones-ecuador-2026-nota/",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Inversión aprobada por el directorio de Lundin Gold para ampliar el procesamiento de Fruta del Norte y desarrollar Fruta del Norte Sur, más US$ 94 millones de exploración en 2027.",
+    "institucion": "Lundin Gold (inversión privada, Canadá)",
+    "monto": "US$ 300 millones",
+    "fecha": "2026-12-09",
+    "url": "https://eluniverso.com/economia/industrias/fruta-del-norte-lundin-gold-inversion-expansion-300-millones-ecuador-2026-nota/",
+    "fuente": "El Universo"
+   },
+   "oportunidades": "La ampliación de Fruta del Norte puede generar demanda de proveedores locales; hay espacio para apoyar encadenamientos productivos, capacidades de mipymes proveedoras y estándares ambientales en torno a la minería a gran escala."
+  },
+  "068": {
+   "nombre": "Bolivia",
+   "principal": {
+    "texto": "La ANH fijó el diésel en Bs 17,83 por litro desde el 10 de diciembre, tras el acuerdo con los choferes para cambiar la fórmula del precio.",
+    "fuente": "Los Tiempos",
+    "fecha": "2026-12-10",
+    "url": "https://www.lostiempos.com/actualidad/economia/20261210/baja-precio-del-diesel-bs-1783-litro-bolivia",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Préstamo programático para impulsar inversiones en minería y energía, ligado a reformas regulatorias y de seguridad jurídica.",
+    "institucion": "BID (público)",
+    "monto": "US$ 250 millones",
+    "fecha": "2026-12-04",
+    "url": "https://eldeber.com.bo/economia/bid-aprueba-prestamo-us-250-millones-impulsar-inversiones-mineria-energia-bolivia_1796400277",
+    "fuente": "El Deber"
+   },
+   "oportunidades": "La baja del diésel alivia a productores golpeados por el encarecimiento del combustible; junto al préstamo del BID de US$ 250 millones para minería y energía, abre espacio para apoyar eficiencia energética y reconversión a fuentes más limpias en la industria y el transporte de carga."
+  },
+  "076": {
+   "nombre": "Brasil",
+   "principal": {
+    "texto": "El empleo industrial cayó 0,5 % en octubre y llegó a su nivel más bajo en dos años, según la CNI.",
+    "fuente": "Agência Brasil",
+    "fecha": "2026-12-09",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/emprego-na-industria-cai-05-e-atinge-menor-nivel-em-dois-anos",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Línea de capital de giro para aerolíneas afectadas por el precio del combustible.",
+    "institucion": "Banco do Brasil (público)",
+    "monto": "Hasta R$ 3.000 millones",
+    "fecha": "2026-12-03",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-anuncia-auxilio-ao-setor-aereo-com-credito-de-r-3-bilhoes",
+    "fuente": "Agência Brasil"
+   },
+   "oportunidades": "El deterioro del empleo industrial brasileño y la línea de capital de giro del Banco do Brasil muestran presión sobre la industria; es una referencia para que los países andinos vigilen la competitividad manufacturera y el acceso a financiamiento de corto plazo."
+  },
+  "484": {
+   "nombre": "México",
+   "principal": {
+    "texto": "La inflación de México subió a 3,88 % anual en noviembre, su mayor nivel desde mayo, por servicios y alzas en frutas y verduras, según el Inegi.",
+    "fuente": "La República",
+    "fecha": "2026-12-09",
+    "url": "https://www.larepublica.co/globoeconomia/inflacion-mexicana-alcanzo-3-88-en-noviembre-por-servicios-frutas-y-verduras-4543287",
+    "en_boletin": false,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Emisión de capital para financiar redes eléctricas de transmisión, la mayor de México en ocho años según la CFE.",
+    "institucion": "CFE Fibra E (público)",
+    "monto": "US$ 776 millones",
+    "fecha": "2026-11-18",
+    "url": "https://www.bloomberglinea.com/latinoamerica/mexico/cfe-fibra-e-realiza-nueva-emision-de-capital-por-us776-millones-para-financiar-redes-electricas-de-mexico/",
+    "fuente": "Bloomberg Línea"
+   },
+   "oportunidades": "Con la inflación de nuevo al alza y la CFE financiando redes de transmisión, la experiencia mexicana en ampliar infraestructura eléctrica para la industria puede servir de referencia a los países andinos que enfrentan déficit energético."
+  },
+  "032": {
+   "nombre": "Argentina",
+   "principal": {
+    "texto": "Milei presentó su reforma del Banco Central, con la que la entidad ya no podrá financiar al sector público.",
+    "fuente": "El País",
+    "fecha": "2026-12-10",
+    "url": "https://elpais.com/argentina/2026-12-10/milei-presenta-su-reforma-del-banco-central-al-grito-de-los-kukas-no-paran-de-llorar.html",
+    "en_boletin": false,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Préstamo sindicado internacional para YPF con vencimiento final en 2032.",
+    "institucion": "12 bancos internacionales (privado)",
+    "monto": "Hasta US$ 1.700 millones",
+    "fecha": "2026-12-03",
+    "url": "https://www.bloomberglinea.com/latinoamerica/argentina/ypf-cierra-credito-internacional-record-por-us1700-millones/",
+    "fuente": "Bloomberg Línea"
+   },
+   "oportunidades": "La reforma del Banco Central y el crédito sindicado récord de YPF reflejan un giro hacia el financiamiento privado e internacional; su efecto en la inversión energética e industrial es un caso a seguir para la región."
+  }
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "generado": "2026-12-10",
+ "estado": "aplicada",
+ "operaciones": [
+  {
+   "fecha": "2026-12-09",
+   "pais": "Perú",
+   "iso": "PE",
+   "institucion": "Mincetur (Gobierno del Perú)",
+   "tipo_institucion": "Gobierno nacional",
+   "publico_privado": "Público",
+   "monto_usd_millones": null,
+   "monto_original": "S/ 7.888.731",
+   "sector": "MiPymes y financiamiento productivo",
+   "descripcion": "Subvenciones no reembolsables del programa Turismo Emprende (Concurso Público 2026-II, RM 443-2026-MINCETUR) para 81 negocios turísticos de 17 regiones: equipos tecnológicos, capacitación y mejora de establecimientos.",
+   "fuente": "Mincetur (gob.pe)",
+   "url": "https://www.gob.pe/institucion/mincetur/noticias/1485840-mincetur-destina-mas-de-s-7-8-millones-para-impulsar-a-81-negocios-turisticos-de-17-regiones-del-pais",
+   "nota": "Sin conversión a US$ en la fuente.",
+   "instrumento": "Donación / no reembolsable",
+   "estado": "Aprobado",
+   "relevancia_onudi": "Alta",
+   "lectura": "Apoyo directo a la modernización de mype turísticas regionales, que puede complementarse con asistencia técnica en calidad e innovación."
+  },
+  {
+   "fecha": "2026-12-10",
+   "pais": "Colombia",
+   "iso": "CO",
+   "institucion": "Parex Resources",
+   "tipo_institucion": "Inversión privada",
+   "publico_privado": "Privado",
+   "monto_usd_millones": 2500,
+   "monto_original": "US$ 2.500 millones",
+   "sector": "Hidrocarburos y minería",
+   "descripcion": "El CEO de Parex Resources, petrolera canadiense con todas sus operaciones en Colombia, anunció inversiones por US$ 2.500 millones en el país en los próximos años, tras su ingreso a la Bolsa de Valores de Colombia (dual listing).",
+   "fuente": "La República",
+   "url": "https://www.larepublica.co/finanzas/entrevista-con-imad-mohsen-ceo-de-parex-resources-sobre-su-inversion-en-colombia-4543200",
+   "nota": "Compromiso anunciado en entrevista; no es un desembolso.",
+   "instrumento": "Inversión privada",
+   "estado": "Anunciado",
+   "relevancia_onudi": "Media",
+   "lectura": "Sostiene la producción de hidrocarburos en un momento de déficit de gas y presión fiscal; su efecto industrial depende de los encadenamientos con proveedores locales."
+  },
+  {
+   "fecha": "2026-12-09",
+   "pais": "Ecuador",
+   "iso": "EC",
+   "institucion": "Lundin Gold",
+   "tipo_institucion": "Inversión privada",
+   "publico_privado": "Privado",
+   "monto_usd_millones": 300,
+   "monto_original": "US$ 300 millones (2027–2029)",
+   "sector": "Hidrocarburos y minería",
+   "descripcion": "El directorio de Lundin Gold aprobó US$ 300 millones para ampliar a 7.000 toneladas diarias el procesamiento de la mina Fruta del Norte (Zamora Chinchipe) y desarrollar Fruta del Norte Sur; además destinará US$ 94 millones a exploración en 2027.",
+   "fuente": "El Universo",
+   "url": "https://eluniverso.com/economia/industrias/fruta-del-norte-lundin-gold-inversion-expansion-300-millones-ecuador-2026-nota/",
+   "nota": "Los US$ 94 millones de exploración no se suman al monto.",
+   "instrumento": "Inversión privada",
+   "estado": "Aprobado",
+   "relevancia_onudi": "Media",
+   "lectura": "Amplía la mayor mina de oro del Ecuador y puede impulsar proveedores locales y empleo en el sur amazónico, con exigencias ambientales altas."
+  }
+ ]
+}
