@@ -1,0 +1,147 @@
+{
+ "generado": "2026-12-11",
+ "estado": "aplicada",
+ "nota": "Cambios del N.º 52: noticia principal de Perú, Colombia, Ecuador, Bolivia, Venezuela, Brasil y Argentina; financiamiento de Perú y Bolivia. Los otros 10 países conservan su última noticia (en_ventana false).",
+ "paises": {
+  "604": {
+   "nombre": "Perú",
+   "principal": {
+    "texto": "El BCRP mantuvo su tasa de referencia en 4,50 % pese al repunte de la inflación por el petróleo y El Niño; la inflación de noviembre fue de 1,08 % mensual.",
+    "fuente": "Andina",
+    "fecha": "2026-12-10",
+    "url": "https://andina.pe/agencia/noticia-banco-central-reserva-del-peru-mantiene-tasa-referencia-450-1103349.aspx",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Programa del BID con PRODUCE para la innovación y productividad de más de 12.500 mypes y 5.000 emprendimientos innovadores.",
+    "institucion": "BID y PRODUCE (público)",
+    "monto": "US$ 122 millones",
+    "fecha": "2026-12-10",
+    "url": "https://www.gob.pe/institucion/produce/noticias/1486516-produce-y-el-bid-destinan-us-122-millones-para-impulsar-la-innovacion-de-mypes-y-emprendimientos-nacionales",
+    "fuente": "PRODUCE (gob.pe)"
+   },
+   "oportunidades": "El programa PRODUCE–BID de US$ 122 millones para la innovación de mypes abre espacio para aportar asistencia técnica en productividad, calidad y adopción tecnológica, en un contexto de inflación al alza por El Niño que presiona a las pequeñas empresas."
+  },
+  "170": {
+   "nombre": "Colombia",
+   "principal": {
+    "texto": "Empresarios proponen subir 6,77 % el salario mínimo de 2027 y las centrales obreras piden 16 %, al abrir la negociación tripartita.",
+    "fuente": "La República",
+    "fecha": "2026-12-10",
+    "url": "https://www.larepublica.co/economia/gremios-propusieron-un-aumento-de-6-77-para-el-salario-minimo-en-2027-4544144",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Parex Resources anunció inversiones en Colombia en los próximos años, tras debutar en la Bolsa de Valores de Colombia.",
+    "institucion": "Parex Resources (inversión privada, Canadá)",
+    "monto": "US$ 2.500 millones",
+    "fecha": "2026-12-10",
+    "url": "https://www.larepublica.co/finanzas/entrevista-con-imad-mohsen-ceo-de-parex-resources-sobre-su-inversion-en-colombia-4543200",
+    "fuente": "La República"
+   },
+   "oportunidades": "La negociación del salario mínimo pone en primer plano la productividad de las empresas; junto a la financiación reciente, abre espacio para apoyar programas de productividad y competitividad de mipymes que ayuden a absorber mayores costos laborales."
+  },
+  "068": {
+   "nombre": "Bolivia",
+   "principal": {
+    "texto": "Bolivia y el Grupo BID firmaron un acuerdo estratégico 2026–2030 con hasta US$ 5.720 millones para infraestructura, sector privado y protección social.",
+    "fuente": "Los Tiempos",
+    "fecha": "2026-12-10",
+    "url": "https://www.lostiempos.com/actualidad/economia/20261210/bolivia-grupo-bid-sellan-acuerdo-2026-2030-us-5720-millones",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Acuerdo estratégico 2026–2030 con el Grupo BID: paquete de hasta US$ 5.720 millones para infraestructura, sector privado y protección social.",
+    "institucion": "Grupo BID (público)",
+    "monto": "Hasta US$ 5.720 millones",
+    "fecha": "2026-12-10",
+    "url": "https://www.lostiempos.com/actualidad/economia/20261210/bolivia-grupo-bid-sellan-acuerdo-2026-2030-us-5720-millones",
+    "fuente": "Los Tiempos"
+   },
+   "oportunidades": "El componente de apoyo al sector privado del acuerdo con el BID, junto a la Ley de Inversiones aprobada en Diputados, abre espacio para cooperación técnica en desarrollo de proveedores, productividad industrial y atracción de inversión."
+  },
+  "218": {
+   "nombre": "Ecuador",
+   "principal": {
+    "texto": "El Biess colocó un récord de US$ 5.184 millones en créditos entre enero y el 8 de diciembre de 2026.",
+    "fuente": "El Universo",
+    "fecha": "2026-12-10",
+    "url": "https://eluniverso.com/economia/finanzas/biess-record-colocacion-creditos-5184-millones-ecuador-2026-nota/",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Inversión aprobada por el directorio de Lundin Gold para ampliar el procesamiento de Fruta del Norte y desarrollar Fruta del Norte Sur, más US$ 94 millones de exploración en 2027.",
+    "institucion": "Lundin Gold (inversión privada, Canadá)",
+    "monto": "US$ 300 millones",
+    "fecha": "2026-12-09",
+    "url": "https://eluniverso.com/economia/industrias/fruta-del-norte-lundin-gold-inversion-expansion-300-millones-ecuador-2026-nota/",
+    "fuente": "El Universo"
+   },
+   "oportunidades": "La ampliación de Fruta del Norte puede generar demanda de proveedores locales; hay espacio para apoyar encadenamientos productivos, capacidades de mipymes proveedoras y estándares ambientales en torno a la minería a gran escala."
+  },
+  "862": {
+   "nombre": "Venezuela",
+   "principal": {
+    "texto": "La Asamblea Nacional aprobó en primera discusión un presupuesto 2027 de unos US$ 27.680 millones, 38,8 % más que en 2026.",
+    "fuente": "Bloomberg Línea",
+    "fecha": "2026-12-10",
+    "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/venezuela-aprueba-en-primera-discusion-presupuesto-de-us27680-millones-para-2027-39-mas-que-en-2026/",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Techo indicativo para posibles préstamos al sector público venezolano durante el compromiso previsto de dos años.",
+    "institucion": "BID (público)",
+    "monto": "Hasta US$ 6.000 millones (límite indicativo a dos años)",
+    "fecha": "2026-11-23",
+    "url": "https://www.larepublica.co/globoeconomia/bid-establece-un-limite-maximo-indicativo-de-us-6-000-millones-para-prestamos-a-venezuela-4531259",
+    "fuente": "La República"
+   },
+   "oportunidades": "El interés de inversores extranjeros, condicionado a la seguridad jurídica, sugiere que el apoyo a marcos regulatorios y a la reactivación productiva puede ser clave para atraer capital a Venezuela."
+  },
+  "032": {
+   "nombre": "Argentina",
+   "principal": {
+    "texto": "Tecpetrol pondrá en marcha en marzo de 2027 el primer módulo de su proyecto de US$ 6.400 millones en Vaca Muerta, que ya involucra a 800 pymes.",
+    "fuente": "Bloomberg Línea",
+    "fecha": "2026-12-10",
+    "url": "https://www.bloomberglinea.com/latinoamerica/argentina/vaca-muerta-comienza-en-marzo-el-proyecto-de-tecpetrol-de-us6400-millones-segun-su-ceo/",
+    "en_boletin": false,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Préstamo sindicado internacional para YPF con vencimiento final en 2032.",
+    "institucion": "12 bancos internacionales (privado)",
+    "monto": "Hasta US$ 1.700 millones",
+    "fecha": "2026-12-03",
+    "url": "https://www.bloomberglinea.com/latinoamerica/argentina/ypf-cierra-credito-internacional-record-por-us1700-millones/",
+    "fuente": "Bloomberg Línea"
+   },
+   "oportunidades": "La reforma del Banco Central y el crédito sindicado récord de YPF reflejan un giro hacia el financiamiento privado e internacional; su efecto en la inversión energética e industrial es un caso a seguir para la región."
+  },
+  "076": {
+   "nombre": "Brasil",
+   "principal": {
+    "texto": "El Gobierno prorrogó hasta fin de año la exoneración de impuestos a la gasolina y el etanol, con un costo estimado de R$ 2.440 millones.",
+    "fuente": "Agência Brasil",
+    "fecha": "2026-12-10",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-de-gasolina-e-etanol-e-prorrogada-ate-fim-do-ano",
+    "en_boletin": false,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Línea de capital de giro para aerolíneas afectadas por el precio del combustible.",
+    "institucion": "Banco do Brasil (público)",
+    "monto": "Hasta R$ 3.000 millones",
+    "fecha": "2026-12-03",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-anuncia-auxilio-ao-setor-aereo-com-credito-de-r-3-bilhoes",
+    "fuente": "Agência Brasil"
+   },
+   "oportunidades": "El deterioro del empleo industrial brasileño y la línea de capital de giro del Banco do Brasil muestran presión sobre la industria; es una referencia para que los países andinos vigilen la competitividad manufacturera y el acceso a financiamiento de corto plazo."
+  }
+ }
+}

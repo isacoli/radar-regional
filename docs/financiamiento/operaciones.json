@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-10",
- "periodo": "26 sep – 10 dic 2026",
+ "actualizado": "2026-12-11",
+ "periodo": "26 sep – 11 dic 2026",
  "periodo_desde": "2026-09-26",
- "periodo_hasta": "2026-12-10",
+ "periodo_hasta": "2026-12-11",
  "nota": "Operaciones aprobadas, firmadas o anunciadas (préstamos, donaciones e inversiones). Los montos son los informados por las fuentes; las inversiones privadas son compromisos anunciados, no desembolsos. El histórico se conserva desde el 26 de septiembre de 2026.",
  "operaciones": [
   {
@@ -3766,6 +3766,44 @@
    "estado": "Aprobado",
    "relevancia_onudi": "Media",
    "lectura": "Amplía la mayor mina de oro del Ecuador y puede impulsar proveedores locales y empleo en el sur amazónico, con exigencias ambientales altas."
+  },
+  {
+   "fecha": "2026-12-10",
+   "pais": "Bolivia",
+   "iso": "BO",
+   "institucion": "Grupo BID",
+   "tipo_institucion": "Multilateral",
+   "publico_privado": "Público",
+   "monto_usd_millones": 5720,
+   "monto_original": "Hasta $us 5.720 millones",
+   "sector": "Transporte e infraestructura",
+   "descripcion": "Acuerdo Estratégico 2026–2030 entre Bolivia y el Grupo BID: marco de cooperación con un paquete de financiamiento de hasta US$ 5.720 millones para infraestructura, sector privado y protección social (integración, servicios básicos, educación y salud).",
+   "fuente": "Los Tiempos",
+   "url": "https://www.lostiempos.com/actualidad/economia/20261210/bolivia-grupo-bid-sellan-acuerdo-2026-2030-us-5720-millones",
+   "nota": "Marco plurianual (monto máximo); puede incluir el préstamo de US$ 250 millones aprobado el 4 de diciembre, ya registrado.",
+   "instrumento": "Línea de crédito o contingente",
+   "estado": "Firmado o adjudicado",
+   "relevancia_onudi": "Media",
+   "lectura": "Es el mayor marco de financiamiento multilateral para Bolivia en años y su componente de sector privado puede apalancar proyectos productivos e industriales."
+  },
+  {
+   "fecha": "2026-12-10",
+   "pais": "Perú",
+   "iso": "PE",
+   "institucion": "BID / PRODUCE",
+   "tipo_institucion": "Multilateral",
+   "publico_privado": "Público",
+   "monto_usd_millones": 122,
+   "monto_original": "US$ 122 millones",
+   "sector": "MiPymes y financiamiento productivo",
+   "descripcion": "PRODUCE y el BID destinan US$ 122 millones para impulsar la innovación y productividad de más de 12.500 mypes y 5.000 emprendimientos innovadores.",
+   "fuente": "PRODUCE (gob.pe)",
+   "url": "https://www.gob.pe/institucion/produce/noticias/1486516-produce-y-el-bid-destinan-us-122-millones-para-impulsar-la-innovacion-de-mypes-y-emprendimientos-nacionales",
+   "nota": "",
+   "instrumento": "Préstamo",
+   "estado": "Anunciado",
+   "relevancia_onudi": "Alta",
+   "lectura": "Financia directamente la innovación de mypes, un ámbito central para la cooperación técnica de la ONUDI en el Perú."
   }
  ]
 }
