@@ -1,56 +1,56 @@
 {
- "actualizado": "2026-12-11",
- "ventana": "10 dic 07:01 → 11 dic 07:00 (ventana del N.º 52)",
+ "actualizado": "2026-12-14",
+ "ventana": "11 dic 07:01 → 14 dic 07:00 (ventana del N.º 53)",
  "fuente": "Noticia del día por país (incluida o no en el boletín, solo fuentes de confianza) y financiamiento de los últimos 30 días",
  "nota_oportunidades": "Las oportunidades son un análisis orientativo del Radar a partir de la noticia y el financiamiento del país; no constituyen una posición oficial de la ONUDI.",
  "paises": {
   "604": {
    "nombre": "Perú",
    "principal": {
-    "texto": "El BCRP mantuvo su tasa de referencia en 4,50 % pese al repunte de la inflación por el petróleo y El Niño; la inflación de noviembre fue de 1,08 % mensual.",
-    "fuente": "Andina",
-    "fecha": "2026-12-10",
-    "url": "https://andina.pe/agencia/noticia-banco-central-reserva-del-peru-mantiene-tasa-referencia-450-1103349.aspx",
+    "texto": "El pleno del Senado aprobó la Ley MAPE y fijó el cierre definitivo del Reinfo para el 31 de diciembre de 2026, con 40 votos a favor.",
+    "fuente": "Gestión",
+    "fecha": "2026-12-12",
+    "url": "https://gestion.pe/peru/politica/senado-aprobo-la-ley-mape-y-fijo-el-cierre-definitivo-del-reinfo-noticia/",
     "en_boletin": true,
     "en_ventana": true
    },
    "financiamiento": {
-    "texto": "Programa del BID con PRODUCE para la innovación y productividad de más de 12.500 mypes y 5.000 emprendimientos innovadores.",
-    "institucion": "BID y PRODUCE (público)",
-    "monto": "US$ 122 millones",
-    "fecha": "2026-12-10",
-    "url": "https://www.gob.pe/institucion/produce/noticias/1486516-produce-y-el-bid-destinan-us-122-millones-para-impulsar-la-innovacion-de-mypes-y-emprendimientos-nacionales",
-    "fuente": "PRODUCE (gob.pe)"
+    "texto": "CAF aprobó financiamiento para ampliar el saneamiento en Chancay y mejorar la conectividad turística en Cusco y Apurímac.",
+    "institucion": "CAF (público)",
+    "monto": "Hasta US$ 450,22 millones",
+    "fecha": "2026-12-12",
+    "url": "https://elcomercio.pe/economia/caf-aprobo-hasta-us45022-millones-para-saneamiento-en-chancay-y-conectividad-turistica-en-cusco-y-apurimac-noticia/",
+    "fuente": "El Comercio"
    },
-   "oportunidades": "El programa PRODUCE–BID de US$ 122 millones para la innovación de mypes abre espacio para aportar asistencia técnica en productividad, calidad y adopción tecnológica, en un contexto de inflación al alza por El Niño que presiona a las pequeñas empresas."
+   "oportunidades": "El cierre del Reinfo con la Ley MAPE abre espacio para apoyar la formalización de la pequeña minería con tecnologías más limpias y trazabilidad; el financiamiento de CAF para Chancay puede complementarse con servicios a la industria del entorno del puerto."
   },
   "170": {
    "nombre": "Colombia",
    "principal": {
-    "texto": "Empresarios proponen subir 6,77 % el salario mínimo de 2027 y las centrales obreras piden 16 %, al abrir la negociación tripartita.",
-    "fuente": "La República",
-    "fecha": "2026-12-10",
-    "url": "https://www.larepublica.co/economia/gremios-propusieron-un-aumento-de-6-77-para-el-salario-minimo-en-2027-4544144",
+    "texto": "Gremios y centrales retoman la negociación del salario mínimo de 2027 con cifras separadas por casi 10 puntos, a un día del primer plazo legal.",
+    "fuente": "El Tiempo",
+    "fecha": "2026-12-13",
+    "url": "https://www.eltiempo.com/economia/salario-minimo-2027-centrales-y-gremios-vuelven-a-la-mesa-con-cifras-separadas-por-casi-un-10-a-un-dia-del-primer-plazo-legal-para-un-acuerdo-3609069",
     "en_boletin": true,
     "en_ventana": true
    },
    "financiamiento": {
-    "texto": "Parex Resources anunció inversiones en Colombia en los próximos años, tras debutar en la Bolsa de Valores de Colombia.",
-    "institucion": "Parex Resources (inversión privada, Canadá)",
-    "monto": "US$ 2.500 millones",
-    "fecha": "2026-12-10",
-    "url": "https://www.larepublica.co/finanzas/entrevista-con-imad-mohsen-ceo-de-parex-resources-sobre-su-inversion-en-colombia-4543200",
-    "fuente": "La República"
+    "texto": "CoreX Holding anunció inversiones en proyectos portuarios, de energía y logística en Barranquilla y Cartagena en los próximos diez años.",
+    "institucion": "CoreX Holding (inversión privada)",
+    "monto": "Hasta US$ 5.000 millones",
+    "fecha": "2026-12-13",
+    "url": "https://www.portafolio.co/negocios/comercio/corex-holding-anuncia-inversiones-de-hasta-us-5-000-millones-para-proyectos-portuarios-energia-y-logistica-508211",
+    "fuente": "Portafolio"
    },
-   "oportunidades": "La negociación del salario mínimo pone en primer plano la productividad de las empresas; junto a la financiación reciente, abre espacio para apoyar programas de productividad y competitividad de mipymes que ayuden a absorber mayores costos laborales."
+   "oportunidades": "La discusión del salario mínimo pone el foco en la productividad de las empresas; las inversiones anunciadas en puertos, energía y logística del Caribe abren espacio para apoyar a proveedores locales y a las mipymes de esas cadenas."
   },
   "218": {
    "nombre": "Ecuador",
    "principal": {
-    "texto": "El Biess colocó un récord de US$ 5.184 millones en créditos entre enero y el 8 de diciembre de 2026.",
+    "texto": "La comisión económica de la Asamblea aprobó el informe para primer debate de la ley de alivio financiero por El Niño, con diferimiento de cuotas de hasta seis meses.",
     "fuente": "El Universo",
-    "fecha": "2026-12-10",
-    "url": "https://eluniverso.com/economia/finanzas/biess-record-colocacion-creditos-5184-millones-ecuador-2026-nota/",
+    "fecha": "2026-12-13",
+    "url": "https://eluniverso.com/economia/finanzas/aprobacion-informe-primer-debate-ley-organica-de-alivio-financiero-para-las-personas-afectadas-por-el-fenomeno-el-nino-comision-especializada-permanente-de-desarrollo-economico-productivo-y-de-la-microempresa-de-la-asamblea-nacional-ecuador-2026-nota/",
     "en_boletin": true,
     "en_ventana": true
    },
@@ -62,36 +62,36 @@
     "url": "https://eluniverso.com/economia/industrias/fruta-del-norte-lundin-gold-inversion-expansion-300-millones-ecuador-2026-nota/",
     "fuente": "El Universo"
    },
-   "oportunidades": "La ampliación de Fruta del Norte puede generar demanda de proveedores locales; hay espacio para apoyar encadenamientos productivos, capacidades de mipymes proveedoras y estándares ambientales en torno a la minería a gran escala."
+   "oportunidades": "La ley de alivio por El Niño y el crecimiento de 26 % en la venta de carros ensamblados en el país abren espacio para apoyar la resiliencia y la productividad de la industria nacional, incluida la de autopartes."
   },
   "068": {
    "nombre": "Bolivia",
    "principal": {
-    "texto": "Bolivia y el Grupo BID firmaron un acuerdo estratégico 2026–2030 con hasta US$ 5.720 millones para infraestructura, sector privado y protección social.",
+    "texto": "Diputados aprobó cuatro créditos externos del BID, el Banco Mundial y la CAF por hasta US$ 1.345 millones y los envió al Senado.",
     "fuente": "Los Tiempos",
-    "fecha": "2026-12-10",
-    "url": "https://www.lostiempos.com/actualidad/economia/20261210/bolivia-grupo-bid-sellan-acuerdo-2026-2030-us-5720-millones",
+    "fecha": "2026-12-13",
+    "url": "https://www.lostiempos.com/actualidad/economia/20261213/diputados-aprueba-cuatro-creditos-us-1345-millones-envia-al-senado",
     "en_boletin": true,
     "en_ventana": true
    },
    "financiamiento": {
-    "texto": "Acuerdo estratégico 2026–2030 con el Grupo BID: paquete de hasta US$ 5.720 millones para infraestructura, sector privado y protección social.",
-    "institucion": "Grupo BID (público)",
-    "monto": "Hasta US$ 5.720 millones",
-    "fecha": "2026-12-10",
-    "url": "https://www.lostiempos.com/actualidad/economia/20261210/bolivia-grupo-bid-sellan-acuerdo-2026-2030-us-5720-millones",
+    "texto": "Cuatro créditos del BID, el Banco Mundial y la CAF aprobados por Diputados (pendientes en el Senado): tres para estabilidad económica y sostenibilidad fiscal y uno para la carretera Santa Bárbara–Caranavi.",
+    "institucion": "BID, Banco Mundial y CAF (público)",
+    "monto": "Hasta US$ 1.345 millones",
+    "fecha": "2026-12-13",
+    "url": "https://www.lostiempos.com/actualidad/economia/20261213/diputados-aprueba-cuatro-creditos-us-1345-millones-envia-al-senado",
     "fuente": "Los Tiempos"
    },
-   "oportunidades": "El componente de apoyo al sector privado del acuerdo con el BID, junto a la Ley de Inversiones aprobada en Diputados, abre espacio para cooperación técnica en desarrollo de proveedores, productividad industrial y atracción de inversión."
+   "oportunidades": "Los créditos en trámite y la Ley de Inversiones, celebrada por los industriales, abren espacio para cooperación técnica en atracción de inversión productiva y desarrollo de proveedores, si se consolida la estabilidad que pide el sector."
   },
   "076": {
    "nombre": "Brasil",
    "principal": {
-    "texto": "El Gobierno prorrogó hasta fin de año la exoneración de impuestos a la gasolina y el etanol, con un costo estimado de R$ 2.440 millones.",
+    "texto": "Maricá (Río de Janeiro) tendrá la primera fábrica de tractores para la agricultura familiar, con capacidad para 3.000 máquinas al año desde 2028.",
     "fuente": "Agência Brasil",
-    "fecha": "2026-12-10",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-de-gasolina-e-etanol-e-prorrogada-ate-fim-do-ano",
-    "en_boletin": false,
+    "fecha": "2026-12-12",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/primeira-fabrica-de-tratores-da-agricultura-familiar-ficara-em-marica",
+    "en_boletin": true,
     "en_ventana": true
    },
    "financiamiento": {
@@ -127,10 +127,10 @@
   "032": {
    "nombre": "Argentina",
    "principal": {
-    "texto": "Tecpetrol pondrá en marcha en marzo de 2027 el primer módulo de su proyecto de US$ 6.400 millones en Vaca Muerta, que ya involucra a 800 pymes.",
+    "texto": "El Gobierno extendió hasta 2047 la licencia de Metrogas, lo que concreta una operación de US$ 780 millones con YPF.",
     "fuente": "Bloomberg Línea",
-    "fecha": "2026-12-10",
-    "url": "https://www.bloomberglinea.com/latinoamerica/argentina/vaca-muerta-comienza-en-marzo-el-proyecto-de-tecpetrol-de-us6400-millones-segun-su-ceo/",
+    "fecha": "2026-12-11",
+    "url": "https://www.bloomberglinea.com/latinoamerica/argentina/edenor-y-metrogas-una-decision-de-milei-concreta-una-operacion-de-us780-millones-con-ypf/",
     "en_boletin": false,
     "en_ventana": true
    },
@@ -167,10 +167,10 @@
   "862": {
    "nombre": "Venezuela",
    "principal": {
-    "texto": "La Asamblea Nacional aprobó en primera discusión un presupuesto 2027 de unos US$ 27.680 millones, 38,8 % más que en 2026.",
+    "texto": "Venezuela saldó sus atrasos con el BID mediante un pago indirecto del Tesoro de Estados Unidos, lo que le abre la puerta a nuevos créditos.",
     "fuente": "Bloomberg Línea",
-    "fecha": "2026-12-10",
-    "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/venezuela-aprueba-en-primera-discusion-presupuesto-de-us27680-millones-para-2027-39-mas-que-en-2026/",
+    "fecha": "2026-12-11",
+    "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/el-tesoro-de-estados-unidos-ayuda-a-venezuela-a-saldar-su-deuda-con-el-bid/",
     "en_boletin": true,
     "en_ventana": true
    },
@@ -182,7 +182,7 @@
     "url": "https://www.larepublica.co/globoeconomia/bid-establece-un-limite-maximo-indicativo-de-us-6-000-millones-para-prestamos-a-venezuela-4531259",
     "fuente": "La República"
    },
-   "oportunidades": "El interés de inversores extranjeros, condicionado a la seguridad jurídica, sugiere que el apoyo a marcos regulatorios y a la reactivación productiva puede ser clave para atraer capital a Venezuela."
+   "oportunidades": "La normalización de la relación con el BID puede reabrir financiamiento multilateral para recuperar la base productiva; la cooperación fronteriza con Colombia (gas y comercio) es un posible ámbito de trabajo regional."
   },
   "858": {
    "nombre": "Uruguay",

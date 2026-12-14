@@ -1,0 +1,147 @@
+{
+ "generado": "2026-12-14",
+ "estado": "aplicada",
+ "nota": "Cambios del N.º 53: noticia principal de Perú, Colombia, Ecuador, Bolivia, Venezuela, Brasil y Argentina; financiamiento de Perú, Colombia y Bolivia. Los otros 10 países conservan su última noticia (en_ventana false).",
+ "paises": {
+  "604": {
+   "nombre": "Perú",
+   "principal": {
+    "texto": "El pleno del Senado aprobó la Ley MAPE y fijó el cierre definitivo del Reinfo para el 31 de diciembre de 2026, con 40 votos a favor.",
+    "fuente": "Gestión",
+    "fecha": "2026-12-12",
+    "url": "https://gestion.pe/peru/politica/senado-aprobo-la-ley-mape-y-fijo-el-cierre-definitivo-del-reinfo-noticia/",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "CAF aprobó financiamiento para ampliar el saneamiento en Chancay y mejorar la conectividad turística en Cusco y Apurímac.",
+    "institucion": "CAF (público)",
+    "monto": "Hasta US$ 450,22 millones",
+    "fecha": "2026-12-12",
+    "url": "https://elcomercio.pe/economia/caf-aprobo-hasta-us45022-millones-para-saneamiento-en-chancay-y-conectividad-turistica-en-cusco-y-apurimac-noticia/",
+    "fuente": "El Comercio"
+   },
+   "oportunidades": "El cierre del Reinfo con la Ley MAPE abre espacio para apoyar la formalización de la pequeña minería con tecnologías más limpias y trazabilidad; el financiamiento de CAF para Chancay puede complementarse con servicios a la industria del entorno del puerto."
+  },
+  "170": {
+   "nombre": "Colombia",
+   "principal": {
+    "texto": "Gremios y centrales retoman la negociación del salario mínimo de 2027 con cifras separadas por casi 10 puntos, a un día del primer plazo legal.",
+    "fuente": "El Tiempo",
+    "fecha": "2026-12-13",
+    "url": "https://www.eltiempo.com/economia/salario-minimo-2027-centrales-y-gremios-vuelven-a-la-mesa-con-cifras-separadas-por-casi-un-10-a-un-dia-del-primer-plazo-legal-para-un-acuerdo-3609069",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "CoreX Holding anunció inversiones en proyectos portuarios, de energía y logística en Barranquilla y Cartagena en los próximos diez años.",
+    "institucion": "CoreX Holding (inversión privada)",
+    "monto": "Hasta US$ 5.000 millones",
+    "fecha": "2026-12-13",
+    "url": "https://www.portafolio.co/negocios/comercio/corex-holding-anuncia-inversiones-de-hasta-us-5-000-millones-para-proyectos-portuarios-energia-y-logistica-508211",
+    "fuente": "Portafolio"
+   },
+   "oportunidades": "La discusión del salario mínimo pone el foco en la productividad de las empresas; las inversiones anunciadas en puertos, energía y logística del Caribe abren espacio para apoyar a proveedores locales y a las mipymes de esas cadenas."
+  },
+  "218": {
+   "nombre": "Ecuador",
+   "principal": {
+    "texto": "La comisión económica de la Asamblea aprobó el informe para primer debate de la ley de alivio financiero por El Niño, con diferimiento de cuotas de hasta seis meses.",
+    "fuente": "El Universo",
+    "fecha": "2026-12-13",
+    "url": "https://eluniverso.com/economia/finanzas/aprobacion-informe-primer-debate-ley-organica-de-alivio-financiero-para-las-personas-afectadas-por-el-fenomeno-el-nino-comision-especializada-permanente-de-desarrollo-economico-productivo-y-de-la-microempresa-de-la-asamblea-nacional-ecuador-2026-nota/",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Inversión aprobada por el directorio de Lundin Gold para ampliar el procesamiento de Fruta del Norte y desarrollar Fruta del Norte Sur, más US$ 94 millones de exploración en 2027.",
+    "institucion": "Lundin Gold (inversión privada, Canadá)",
+    "monto": "US$ 300 millones",
+    "fecha": "2026-12-09",
+    "url": "https://eluniverso.com/economia/industrias/fruta-del-norte-lundin-gold-inversion-expansion-300-millones-ecuador-2026-nota/",
+    "fuente": "El Universo"
+   },
+   "oportunidades": "La ley de alivio por El Niño y el crecimiento de 26 % en la venta de carros ensamblados en el país abren espacio para apoyar la resiliencia y la productividad de la industria nacional, incluida la de autopartes."
+  },
+  "068": {
+   "nombre": "Bolivia",
+   "principal": {
+    "texto": "Diputados aprobó cuatro créditos externos del BID, el Banco Mundial y la CAF por hasta US$ 1.345 millones y los envió al Senado.",
+    "fuente": "Los Tiempos",
+    "fecha": "2026-12-13",
+    "url": "https://www.lostiempos.com/actualidad/economia/20261213/diputados-aprueba-cuatro-creditos-us-1345-millones-envia-al-senado",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Cuatro créditos del BID, el Banco Mundial y la CAF aprobados por Diputados (pendientes en el Senado): tres para estabilidad económica y sostenibilidad fiscal y uno para la carretera Santa Bárbara–Caranavi.",
+    "institucion": "BID, Banco Mundial y CAF (público)",
+    "monto": "Hasta US$ 1.345 millones",
+    "fecha": "2026-12-13",
+    "url": "https://www.lostiempos.com/actualidad/economia/20261213/diputados-aprueba-cuatro-creditos-us-1345-millones-envia-al-senado",
+    "fuente": "Los Tiempos"
+   },
+   "oportunidades": "Los créditos en trámite y la Ley de Inversiones, celebrada por los industriales, abren espacio para cooperación técnica en atracción de inversión productiva y desarrollo de proveedores, si se consolida la estabilidad que pide el sector."
+  },
+  "862": {
+   "nombre": "Venezuela",
+   "principal": {
+    "texto": "Venezuela saldó sus atrasos con el BID mediante un pago indirecto del Tesoro de Estados Unidos, lo que le abre la puerta a nuevos créditos.",
+    "fuente": "Bloomberg Línea",
+    "fecha": "2026-12-11",
+    "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/el-tesoro-de-estados-unidos-ayuda-a-venezuela-a-saldar-su-deuda-con-el-bid/",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Techo indicativo para posibles préstamos al sector público venezolano durante el compromiso previsto de dos años.",
+    "institucion": "BID (público)",
+    "monto": "Hasta US$ 6.000 millones (límite indicativo a dos años)",
+    "fecha": "2026-11-23",
+    "url": "https://www.larepublica.co/globoeconomia/bid-establece-un-limite-maximo-indicativo-de-us-6-000-millones-para-prestamos-a-venezuela-4531259",
+    "fuente": "La República"
+   },
+   "oportunidades": "La normalización de la relación con el BID puede reabrir financiamiento multilateral para recuperar la base productiva; la cooperación fronteriza con Colombia (gas y comercio) es un posible ámbito de trabajo regional."
+  },
+  "076": {
+   "nombre": "Brasil",
+   "principal": {
+    "texto": "Maricá (Río de Janeiro) tendrá la primera fábrica de tractores para la agricultura familiar, con capacidad para 3.000 máquinas al año desde 2028.",
+    "fuente": "Agência Brasil",
+    "fecha": "2026-12-12",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/primeira-fabrica-de-tratores-da-agricultura-familiar-ficara-em-marica",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Línea de capital de giro para aerolíneas afectadas por el precio del combustible.",
+    "institucion": "Banco do Brasil (público)",
+    "monto": "Hasta R$ 3.000 millones",
+    "fecha": "2026-12-03",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-anuncia-auxilio-ao-setor-aereo-com-credito-de-r-3-bilhoes",
+    "fuente": "Agência Brasil"
+   },
+   "oportunidades": "El deterioro del empleo industrial brasileño y la línea de capital de giro del Banco do Brasil muestran presión sobre la industria; es una referencia para que los países andinos vigilen la competitividad manufacturera y el acceso a financiamiento de corto plazo."
+  },
+  "032": {
+   "nombre": "Argentina",
+   "principal": {
+    "texto": "El Gobierno extendió hasta 2047 la licencia de Metrogas, lo que concreta una operación de US$ 780 millones con YPF.",
+    "fuente": "Bloomberg Línea",
+    "fecha": "2026-12-11",
+    "url": "https://www.bloomberglinea.com/latinoamerica/argentina/edenor-y-metrogas-una-decision-de-milei-concreta-una-operacion-de-us780-millones-con-ypf/",
+    "en_boletin": false,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Préstamo sindicado internacional para YPF con vencimiento final en 2032.",
+    "institucion": "12 bancos internacionales (privado)",
+    "monto": "Hasta US$ 1.700 millones",
+    "fecha": "2026-12-03",
+    "url": "https://www.bloomberglinea.com/latinoamerica/argentina/ypf-cierra-credito-internacional-record-por-us1700-millones/",
+    "fuente": "Bloomberg Línea"
+   },
+   "oportunidades": "La reforma del Banco Central y el crédito sindicado récord de YPF reflejan un giro hacia el financiamiento privado e internacional; su efecto en la inversión energética e industrial es un caso a seguir para la región."
+  }
+ }
+}
