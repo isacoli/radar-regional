@@ -1,16 +1,16 @@
 {
- "actualizado": "2026-12-14",
- "ventana": "11 dic 07:01 → 14 dic 07:00 (ventana del N.º 53)",
+ "actualizado": "2026-12-15",
+ "ventana": "14 dic 07:01 → 15 dic 07:00 (ventana del N.º 54)",
  "fuente": "Noticia del día por país (incluida o no en el boletín, solo fuentes de confianza) y financiamiento de los últimos 30 días",
  "nota_oportunidades": "Las oportunidades son un análisis orientativo del Radar a partir de la noticia y el financiamiento del país; no constituyen una posición oficial de la ONUDI.",
  "paises": {
   "604": {
    "nombre": "Perú",
    "principal": {
-    "texto": "El pleno del Senado aprobó la Ley MAPE y fijó el cierre definitivo del Reinfo para el 31 de diciembre de 2026, con 40 votos a favor.",
-    "fuente": "Gestión",
-    "fecha": "2026-12-12",
-    "url": "https://gestion.pe/peru/politica/senado-aprobo-la-ley-mape-y-fijo-el-cierre-definitivo-del-reinfo-noticia/",
+    "texto": "El Minem simplificará requisitos para formalizar en 12 meses a 31.000 mineros inscritos en el Reinfo.",
+    "fuente": "Minem (gob.pe)",
+    "fecha": "2026-12-14",
+    "url": "https://www.gob.pe/institucion/minem/noticias/1487861-proceso-simplificado-del-minem-permitira-formalizar-en-12-meses-a-31-000-mineros-inscritos-en-el-reinfo",
     "en_boletin": true,
     "en_ventana": true
    },
@@ -22,35 +22,35 @@
     "url": "https://elcomercio.pe/economia/caf-aprobo-hasta-us45022-millones-para-saneamiento-en-chancay-y-conectividad-turistica-en-cusco-y-apurimac-noticia/",
     "fuente": "El Comercio"
    },
-   "oportunidades": "El cierre del Reinfo con la Ley MAPE abre espacio para apoyar la formalización de la pequeña minería con tecnologías más limpias y trazabilidad; el financiamiento de CAF para Chancay puede complementarse con servicios a la industria del entorno del puerto."
+   "oportunidades": "Formalizar a 31.000 mineros en 12 meses exige tecnologías más limpias, trazabilidad y asistencia técnica; el financiamiento de CAF para Chancay puede complementarse con servicios a la industria del entorno del puerto."
   },
   "170": {
    "nombre": "Colombia",
    "principal": {
-    "texto": "Gremios y centrales retoman la negociación del salario mínimo de 2027 con cifras separadas por casi 10 puntos, a un día del primer plazo legal.",
-    "fuente": "El Tiempo",
-    "fecha": "2026-12-13",
-    "url": "https://www.eltiempo.com/economia/salario-minimo-2027-centrales-y-gremios-vuelven-a-la-mesa-con-cifras-separadas-por-casi-un-10-a-un-dia-del-primer-plazo-legal-para-un-acuerdo-3609069",
+    "texto": "La ponencia de la Ley de Rescate para las plenarias crea una contribución a cargo del sector eléctrico desde julio de 2027.",
+    "fuente": "La República",
+    "fecha": "2026-12-14",
+    "url": "https://www.larepublica.co/economia/nueva-ponencia-de-la-ley-de-rescate-propone-nuevos-impuestos-al-sistema-electrico-4546919",
     "en_boletin": true,
     "en_ventana": true
    },
    "financiamiento": {
-    "texto": "CoreX Holding anunció inversiones en proyectos portuarios, de energía y logística en Barranquilla y Cartagena en los próximos diez años.",
-    "institucion": "CoreX Holding (inversión privada)",
-    "monto": "Hasta US$ 5.000 millones",
-    "fecha": "2026-12-13",
-    "url": "https://www.portafolio.co/negocios/comercio/corex-holding-anuncia-inversiones-de-hasta-us-5-000-millones-para-proyectos-portuarios-energia-y-logistica-508211",
-    "fuente": "Portafolio"
+    "texto": "MinCIT e iNNpulsa darán consultoría gratuita a 212 empresas afectadas por el terremoto, con la Ruta Milagro.",
+    "institucion": "MinCIT e iNNpulsa (público)",
+    "monto": "$ 3.000 millones (COP)",
+    "fecha": "2026-12-14",
+    "url": "https://www.mincit.gov.co/prensa/noticias/industria/ruta-milagro-apoya-recuperacion-empresas-del-sismo",
+    "fuente": "MinCIT"
    },
-   "oportunidades": "La discusión del salario mínimo pone el foco en la productividad de las empresas; las inversiones anunciadas en puertos, energía y logística del Caribe abren espacio para apoyar a proveedores locales y a las mipymes de esas cadenas."
+   "oportunidades": "El apoyo a 212 empresas afectadas por el sismo abre espacio para aportar metodologías de productividad y eficiencia energética; la nueva carga al sector eléctrico refuerza el interés por el ahorro de energía en la industria."
   },
   "218": {
    "nombre": "Ecuador",
    "principal": {
-    "texto": "La comisión económica de la Asamblea aprobó el informe para primer debate de la ley de alivio financiero por El Niño, con diferimiento de cuotas de hasta seis meses.",
-    "fuente": "El Universo",
-    "fecha": "2026-12-13",
-    "url": "https://eluniverso.com/economia/finanzas/aprobacion-informe-primer-debate-ley-organica-de-alivio-financiero-para-las-personas-afectadas-por-el-fenomeno-el-nino-comision-especializada-permanente-de-desarrollo-economico-productivo-y-de-la-microempresa-de-la-asamblea-nacional-ecuador-2026-nota/",
+    "texto": "Las exportaciones crecieron 11,5 % hasta octubre, con las mineras al alza, pero el superávit comercial cayó 35 %.",
+    "fuente": "Primicias",
+    "fecha": "2026-12-14",
+    "url": "https://www.primicias.ec/economia/mineria-exportaciones-ecuador-crecimiento-mejor-banano-camaron-139364/",
     "en_boletin": true,
     "en_ventana": true
    },
@@ -62,15 +62,15 @@
     "url": "https://eluniverso.com/economia/industrias/fruta-del-norte-lundin-gold-inversion-expansion-300-millones-ecuador-2026-nota/",
     "fuente": "El Universo"
    },
-   "oportunidades": "La ley de alivio por El Niño y el crecimiento de 26 % en la venta de carros ensamblados en el país abren espacio para apoyar la resiliencia y la productividad de la industria nacional, incluida la de autopartes."
+   "oportunidades": "El peso creciente de la minería en las exportaciones abre espacio para proveedores locales y valor agregado; la inversión de Lundin Gold puede vincularse con el desarrollo de esos proveedores."
   },
   "068": {
    "nombre": "Bolivia",
    "principal": {
-    "texto": "Diputados aprobó cuatro créditos externos del BID, el Banco Mundial y la CAF por hasta US$ 1.345 millones y los envió al Senado.",
-    "fuente": "Los Tiempos",
-    "fecha": "2026-12-13",
-    "url": "https://www.lostiempos.com/actualidad/economia/20261213/diputados-aprueba-cuatro-creditos-us-1345-millones-envia-al-senado",
+    "texto": "La cumbre de Urupabol en Tarija convocó un encuentro empresarial con Paraguay y Uruguay en Santa Cruz, en marzo de 2027.",
+    "fuente": "El Deber",
+    "fecha": "2026-12-14",
+    "url": "https://eldeber.com.bo/economia/urupabol-santa-cruz-sera-sede-encuentro-empresarial-marzo-2027_1797283703",
     "en_boletin": true,
     "en_ventana": true
    },
@@ -82,37 +82,37 @@
     "url": "https://www.lostiempos.com/actualidad/economia/20261213/diputados-aprueba-cuatro-creditos-us-1345-millones-envia-al-senado",
     "fuente": "Los Tiempos"
    },
-   "oportunidades": "Los créditos en trámite y la Ley de Inversiones, celebrada por los industriales, abren espacio para cooperación técnica en atracción de inversión productiva y desarrollo de proveedores, si se consolida la estabilidad que pide el sector."
+   "oportunidades": "El encuentro empresarial de Urupabol en marzo es una ocasión para vincular a las pymes bolivianas con cadenas regionales; los créditos en trámite pueden dar mayor estabilidad a ese esfuerzo."
   },
   "076": {
    "nombre": "Brasil",
    "principal": {
-    "texto": "Maricá (Río de Janeiro) tendrá la primera fábrica de tractores para la agricultura familiar, con capacidad para 3.000 máquinas al año desde 2028.",
-    "fuente": "Agência Brasil",
-    "fecha": "2026-12-12",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/primeira-fabrica-de-tratores-da-agricultura-familiar-ficara-em-marica",
+    "texto": "El Gobierno lanzó en Recife el Instituto Nacional de Inteligencia Artificial, con una inversión inicial de R$ 120,65 millones.",
+    "fuente": "Folha de S.Paulo",
+    "fecha": "2026-12-14",
+    "url": "https://c-level.folha.uol.com.br/ia/2026/12/governo-investe-r-1206-milhoes-em-centro-de-pesquisa-em-ia-no-recife.shtml",
     "en_boletin": true,
     "en_ventana": true
    },
    "financiamiento": {
-    "texto": "Línea de capital de giro para aerolíneas afectadas por el precio del combustible.",
-    "institucion": "Banco do Brasil (público)",
-    "monto": "Hasta R$ 3.000 millones",
-    "fecha": "2026-12-03",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-anuncia-auxilio-ao-setor-aereo-com-credito-de-r-3-bilhoes",
-    "fuente": "Agência Brasil"
+    "texto": "Inversión pública inicial del Instituto Nacional de Inteligencia Artificial, en Recife.",
+    "institucion": "FNDCT / Finep (público)",
+    "monto": "R$ 120,65 millones",
+    "fecha": "2026-12-14",
+    "url": "https://c-level.folha.uol.com.br/ia/2026/12/governo-investe-r-1206-milhoes-em-centro-de-pesquisa-em-ia-no-recife.shtml",
+    "fuente": "Folha de S.Paulo"
    },
-   "oportunidades": "El deterioro del empleo industrial brasileño y la línea de capital de giro del Banco do Brasil muestran presión sobre la industria; es una referencia para que los países andinos vigilen la competitividad manufacturera y el acceso a financiamiento de corto plazo."
+   "oportunidades": "El instituto de inteligencia artificial de Recife es un referente para llevar investigación aplicada a regiones fuera de los grandes centros, con posible intercambio con polos tecnológicos andinos."
   },
   "152": {
    "nombre": "Chile",
    "principal": {
-    "texto": "La OCDE prevé que la economía de Chile se contraiga 0,6 % en 2026.",
-    "fuente": "BioBioChile",
-    "fecha": "2026-12-04",
-    "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/04/ocde-proyecta-que-la-economia-de-chile-se-contraera-06-en-2026.shtml",
+    "texto": "El Instituto de Finanzas Internacionales prevé que la economía de Chile se contraiga 0,5 % en 2026, el peor resultado regional.",
+    "fuente": "Diario Financiero",
+    "fecha": "2026-12-14",
+    "url": "https://www.df.cl/economia-y-politica/macro/la-banca-extranjera-preve-una-fuerte-caida-del-pib-en-chile-este-ano-pero",
     "en_boletin": false,
-    "en_ventana": false
+    "en_ventana": true
    },
    "financiamiento": {
     "texto": "Concesión a 35 años para suministrar agua reutilizada a mineras de Antofagasta.",
@@ -122,37 +122,37 @@
     "url": "https://www.df.cl/regiones/antofagasta/empresas/sacyr-invertira-us-193-millones-para-suministrar-agua-a-la-industria",
     "fuente": "Diario Financiero"
    },
-   "oportunidades": "El reúso de agua y el reciclaje de residuos mineros en Antofagasta son experiencias de economía circular para compartir con los países andinos."
+   "oportunidades": "Con la economía a la baja, la eficiencia de recursos gana importancia; el proyecto de agua financiado por Sacyr ofrece lecciones de reúso para la minería y la industria andinas."
   },
   "032": {
    "nombre": "Argentina",
    "principal": {
-    "texto": "El Gobierno extendió hasta 2047 la licencia de Metrogas, lo que concreta una operación de US$ 780 millones con YPF.",
+    "texto": "Rio Tinto duplicará hasta cerca de 34 % su participación en la dueña del proyecto de cobre Los Azules.",
     "fuente": "Bloomberg Línea",
-    "fecha": "2026-12-11",
-    "url": "https://www.bloomberglinea.com/latinoamerica/argentina/edenor-y-metrogas-una-decision-de-milei-concreta-una-operacion-de-us780-millones-con-ypf/",
-    "en_boletin": false,
+    "fecha": "2026-12-14",
+    "url": "https://www.bloomberglinea.com/latinoamerica/argentina/rio-tinto-duplica-apuesta-por-el-cobre-argentino-en-un-proyecto-estrategico-para-la-union-europea/",
+    "en_boletin": true,
     "en_ventana": true
    },
    "financiamiento": {
-    "texto": "Préstamo sindicado internacional para YPF con vencimiento final en 2032.",
-    "institucion": "12 bancos internacionales (privado)",
-    "monto": "Hasta US$ 1.700 millones",
-    "fecha": "2026-12-03",
-    "url": "https://www.bloomberglinea.com/latinoamerica/argentina/ypf-cierra-credito-internacional-record-por-us1700-millones/",
-    "fuente": "Bloomberg Línea"
+    "texto": "El EXIM Bank de EE. UU. financiaría un centro de datos de inteligencia artificial en la Patagonia.",
+    "institucion": "EXIM Bank (público, EE. UU.)",
+    "monto": "US$ 3.500 millones (anunciado)",
+    "fecha": "2026-12-15",
+    "url": "https://www.infobae.com/economia/2026/12/15/tras-el-acuerdo-argentina-eeuu-el-gobierno-de-trump-financiara-con-usd-3500-millones-un-proyecto-de-ia-en-la-patagonia/",
+    "fuente": "Infobae"
    },
-   "oportunidades": "La reforma del Banco Central y el crédito sindicado récord de YPF reflejan un giro hacia el financiamiento privado e internacional; su efecto en la inversión energética e industrial es un caso a seguir para la región."
+   "oportunidades": "La apuesta por el cobre de Los Azules y el centro de datos de la Patagonia abren temas de intercambio sobre proveedores mineros, valor agregado y energía para la industria digital."
   },
   "484": {
    "nombre": "México",
    "principal": {
-    "texto": "La inflación de México subió a 3,88 % anual en noviembre, su mayor nivel desde mayo, por servicios y alzas en frutas y verduras, según el Inegi.",
-    "fuente": "La República",
-    "fecha": "2026-12-09",
-    "url": "https://www.larepublica.co/globoeconomia/inflacion-mexicana-alcanzo-3-88-en-noviembre-por-servicios-frutas-y-verduras-4543287",
+    "texto": "México y Japón acordaron crear la Comisión México-Japón 2050 y reforzar la cooperación en cadenas de suministro y energía.",
+    "fuente": "Bloomberg Línea",
+    "fecha": "2026-12-14",
+    "url": "https://www.bloomberglinea.com/latinoamerica/mexico/sheinbaum-y-takaichi-se-reunen-en-g20-y-acuerdan-crear-la-comision-mexico-japon-2050/",
     "en_boletin": false,
-    "en_ventana": false
+    "en_ventana": true
    },
    "financiamiento": {
     "texto": "Emisión de capital para financiar redes eléctricas de transmisión, la mayor de México en ocho años según la CFE.",
@@ -162,16 +162,16 @@
     "url": "https://www.bloomberglinea.com/latinoamerica/mexico/cfe-fibra-e-realiza-nueva-emision-de-capital-por-us776-millones-para-financiar-redes-electricas-de-mexico/",
     "fuente": "Bloomberg Línea"
    },
-   "oportunidades": "Con la inflación de nuevo al alza y la CFE financiando redes de transmisión, la experiencia mexicana en ampliar infraestructura eléctrica para la industria puede servir de referencia a los países andinos que enfrentan déficit energético."
+   "oportunidades": "La agenda con Japón en cadenas de suministro y la inversión en redes eléctricas pueden dar lecciones sobre cómo integrar a proveedores locales en industrias estratégicas."
   },
   "862": {
    "nombre": "Venezuela",
    "principal": {
-    "texto": "Venezuela saldó sus atrasos con el BID mediante un pago indirecto del Tesoro de Estados Unidos, lo que le abre la puerta a nuevos créditos.",
+    "texto": "El proyecto de presupuesto de 2027, de unos US$ 27.680 millones, depende de fuentes extraordinarias y de nuevo endeudamiento.",
     "fuente": "Bloomberg Línea",
-    "fecha": "2026-12-11",
-    "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/el-tesoro-de-estados-unidos-ayuda-a-venezuela-a-saldar-su-deuda-con-el-bid/",
-    "en_boletin": true,
+    "fecha": "2026-12-14",
+    "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/el-presupuesto-venezolano-de-2027-anticipa-una-economia-que-necesita-mas-financiamiento/",
+    "en_boletin": false,
     "en_ventana": true
    },
    "financiamiento": {
@@ -182,17 +182,17 @@
     "url": "https://www.larepublica.co/globoeconomia/bid-establece-un-limite-maximo-indicativo-de-us-6-000-millones-para-prestamos-a-venezuela-4531259",
     "fuente": "La República"
    },
-   "oportunidades": "La normalización de la relación con el BID puede reabrir financiamiento multilateral para recuperar la base productiva; la cooperación fronteriza con Colombia (gas y comercio) es un posible ámbito de trabajo regional."
+   "oportunidades": "Un presupuesto dependiente de financiamiento extraordinario eleva la importancia de los recursos del BID; la recuperación de capacidades productivas sería un tema natural de cooperación técnica."
   },
   "858": {
    "nombre": "Uruguay",
    "principal": {
-    "texto": "Las exportaciones del Mercosur a la Unión Europea aumentaron 27 % entre mayo y septiembre, según datos de Eurostat.",
-    "fuente": "El Espectador",
-    "fecha": "2026-12-03",
-    "url": "https://www.elespectador.com/economia/acuerdo-ue-mercosur-el-desafio-que-se-abre-para-colombia-en-europa/",
-    "en_boletin": false,
-    "en_ventana": false
+    "texto": "El presidente Orsi participó en la cumbre de Urupabol, que convocó un encuentro empresarial de los tres países en marzo de 2027.",
+    "fuente": "El Deber",
+    "fecha": "2026-12-14",
+    "url": "https://eldeber.com.bo/economia/urupabol-santa-cruz-sera-sede-encuentro-empresarial-marzo-2027_1797283703",
+    "en_boletin": true,
+    "en_ventana": true
    },
    "financiamiento": {
     "texto": "Nuevo servicio ferroviario de carga con siete locomotoras Wabtec y terminales de transferencia, para llevar cargas de Argentina, Brasil y Paraguay al puerto de Montevideo.",
@@ -202,17 +202,17 @@
     "url": "https://www.larepublica.co/globoeconomia/se-inauguro-nuevo-servicio-ferroviario-de-carga-en-uruguay-con-millonaria-inversion-4530172",
     "fuente": "La República"
    },
-   "oportunidades": "El mayor comercio con Europa abre espacio para ayudar a las mipymes a cumplir normas de calidad y sostenibilidad, con apoyo de una mejor logística ferroviaria."
+   "oportunidades": "El encuentro empresarial de Urupabol permite explorar cadenas de valor con Bolivia y Paraguay; la inversión privada reciente puede vincularse con proveedores regionales."
   },
   "600": {
    "nombre": "Paraguay",
    "principal": {
-    "texto": "El Banco Central informó que ueno bank deja un déficit equivalente a unos US$ 1.950 millones.",
-    "fuente": "Última Hora",
-    "fecha": "2026-12-03",
-    "url": "https://www.ultimahora.com/ueno-bank-deja-agujero-de-casi-usd-2-000-millones-segun-ultimo-balance-de-bcp",
-    "en_boletin": false,
-    "en_ventana": false
+    "texto": "Paraguay pidió que el encuentro empresarial de Urupabol, en marzo de 2027, se traduzca en inversiones concretas para las pymes.",
+    "fuente": "El Deber",
+    "fecha": "2026-12-14",
+    "url": "https://eldeber.com.bo/economia/urupabol-santa-cruz-sera-sede-encuentro-empresarial-marzo-2027_1797283703",
+    "en_boletin": true,
+    "en_ventana": true
    },
    "financiamiento": {
     "texto": "Préstamo de políticas de desarrollo para el crecimiento y el empleo impulsados por el sector privado.",
@@ -222,15 +222,15 @@
     "url": "https://www.ultimahora.com/senado-otorga-media-sancion-a-credito-de-usd-150-millones-del-banco-mundial",
     "fuente": "Última Hora"
    },
-   "oportunidades": "La crisis bancaria puede afectar el crédito productivo; conviene explorar apoyos de productividad para mipymes junto con el financiamiento previsto del Banco Mundial."
+   "oportunidades": "La prioridad de Paraguay en las pymes dentro de Urupabol coincide con el apoyo a su productividad y calidad, que puede complementar el financiamiento del Banco Mundial en trámite."
   },
   "222": {
    "nombre": "El Salvador",
    "principal": {
-    "texto": "El Aerocable de Mejicanos, en San Salvador, llega a 50 % de avance e instala su primera estación.",
-    "fuente": "elsalvador.com",
-    "fecha": "2026-12-03",
-    "url": "https://www.elsalvador.com/noticias/nacional/aerocable-mejicanos-estacion-zacamil/1307037/2026/",
+    "texto": "La economía cerraría 2026 con un crecimiento de 4,5 %, frente al 3,9 % de 2025, según la ministra de Economía.",
+    "fuente": "Infobae",
+    "fecha": "2026-12-11",
+    "url": "https://www.infobae.com/el-salvador/2026/12/11/el-salvador-superara-su-crecimiento-de-2025-con-apoyo-de-obras-remesas-y-exportaciones-afirma-ministra-de-economia/",
     "en_boletin": false,
     "en_ventana": false
    },
@@ -242,37 +242,37 @@
     "url": "https://www.infobae.com/el-salvador/2026/11/26/banco-mundial-aprobo-un-programa-habitacional-en-el-salvador-donde-el-deficit-afecta-al-68-de-los-hogares/",
     "fuente": "Infobae"
    },
-   "oportunidades": "Las obras de transporte y vivienda abren espacio para vincular proveedores locales de materiales y servicios industriales."
+   "oportunidades": "El crecimiento previsto y el financiamiento del Banco Mundial abren espacio para fortalecer la productividad de fábricas y talleres y su vínculo con las obras en marcha."
   },
   "591": {
    "nombre": "Panamá",
    "principal": {
-    "texto": "El Canal de Panamá reducirá a 49 pies el calado de los buques neopanamax desde el 27 de diciembre por las menores lluvias.",
-    "fuente": "La Prensa",
-    "fecha": "2026-12-03",
-    "url": "https://www.prensa.com/economia/canal-de-panama-reducira-a-49-pies-el-calado-de-los-buques-neopanamax-ante-la-falta-de-lluvias/",
+    "texto": "El Canal de Panamá replanteará la precalificación del proyecto de gasoducto mientras avanza con sus desarrollos portuarios.",
+    "fuente": "La Estrella de Panamá",
+    "fecha": "2026-12-15",
+    "url": "https://www.laestrella.com.pa/economia/canal-de-panama-reformulara-proceso-del-gasoducto-mientras-avanza-con-proyectos-portuarios-AK28007474",
     "en_boletin": false,
-    "en_ventana": false
+    "en_ventana": true
    },
    "financiamiento": {
-    "texto": "No se registran operaciones de financiamiento en los últimos 30 días.",
-    "institucion": null,
-    "monto": null,
-    "fecha": null,
-    "url": null,
-    "fuente": null
+    "texto": "El Gobierno autorizó contratar un préstamo para la segunda fase del programa de transición energética.",
+    "institucion": "BID (público)",
+    "monto": "Hasta US$ 300 millones (en trámite)",
+    "fecha": "2026-12-14",
+    "url": "https://www.laestrella.com.pa/economia/gobierno-autoriza-nuevos-prestamos-por-hasta-392-millones-a-dos-semanas-de-cerrar-2026-BI28021000",
+    "fuente": "La Estrella de Panamá"
    },
-   "oportunidades": "La restricción del Canal refuerza la importancia de la gestión del agua y la eficiencia logística para las industrias exportadoras de la región."
+   "oportunidades": "El préstamo para la transición energética y los proyectos logísticos del Canal abren espacio para la eficiencia energética industrial y el desarrollo de proveedores."
   },
   "320": {
    "nombre": "Guatemala",
    "principal": {
-    "texto": "Guatemala necesita más inversión pública para alcanzar el grado de inversión, pese a la resistencia del Congreso a endeudarse.",
-    "fuente": "Bloomberg Línea",
-    "fecha": "2026-12-03",
-    "url": "https://www.bloomberglinea.com/latinoamerica/guatemala/guatemala-necesita-gastar-mas-para-alcanzar-el-grado-de-inversion-pese-a-su-resistencia-a-endeudarse/",
+    "texto": "El Corredor Verde, ruta de unos 7 kilómetros entre San Cristóbal y Cejusa, podría operar entre julio y agosto de 2027.",
+    "fuente": "Prensa Libre",
+    "fecha": "2026-12-14",
+    "url": "https://www.prensalibre.com/economia/corredor-verde-apunta-a-abrir-en-2027-que-falta-para-habilitar-la-ruta-y-anunciar-el-peaje/",
     "en_boletin": false,
-    "en_ventana": false
+    "en_ventana": true
    },
    "financiamiento": {
     "texto": "No se registran operaciones de financiamiento en los últimos 30 días.",
@@ -282,17 +282,17 @@
     "url": null,
     "fuente": null
    },
-   "oportunidades": "Si aumenta la inversión pública en infraestructura, habría espacio para fortalecer a proveedores industriales locales."
+   "oportunidades": "La mejora de la conectividad vial metropolitana puede reducir costos logísticos; sin financiamiento reciente registrado, conviene seguir cómo se contratan las obras y sus proveedores."
   },
   "558": {
    "nombre": "Nicaragua",
    "principal": {
-    "texto": "El encargado de Negocios de EE. UU. afirmó que ese mercado, destino de 38 % de las exportaciones nicaragüenses, no tiene reemplazo.",
-    "fuente": "Infobae",
-    "fecha": "2026-11-23",
-    "url": "https://www.infobae.com/nicaragua/2026/11/23/encargado-de-negocios-de-estados-unidos-afirma-que-ese-mercado-no-tiene-reemplazo-para-nicaragua/",
+    "texto": "Colombia rompió relaciones diplomáticas con Nicaragua y dio 24 horas al personal consular para salir del país.",
+    "fuente": "La República (Colombia)",
+    "fecha": "2026-12-14",
+    "url": "https://www.larepublica.co/economia/ruptura-de-relaciones-de-colombia-con-cuba-y-nicaragua-4547023",
     "en_boletin": false,
-    "en_ventana": false
+    "en_ventana": true
    },
    "financiamiento": {
     "texto": "No se registran operaciones de financiamiento en los últimos 30 días.",
@@ -302,17 +302,17 @@
     "url": null,
     "fuente": null
    },
-   "oportunidades": "Con alta dependencia del mercado de EE. UU., la diversificación de exportaciones de zonas francas es un tema de cooperación técnica."
+   "oportunidades": "Sin financiamiento reciente registrado y con mayor aislamiento diplomático, las opciones se limitan a seguir la diversificación de mercados de las empresas exportadoras."
   },
   "340": {
    "nombre": "Honduras",
    "principal": {
-    "texto": "Los datos de trazabilidad que exige la UE al café libre de deforestación están permitiendo a pequeños caficultores acceder a crédito.",
-    "fuente": "Bloomberg Línea",
-    "fecha": "2026-12-09",
-    "url": "https://www.bloomberglinea.com/2026/12/09/los-datos-que-exige-europa-para-frenar-la-deforestacion-abren-credito-a-pequenos-cafetaleros-en-honduras/",
-    "en_boletin": true,
-    "en_ventana": false
+    "texto": "La inversión extranjera directa superará los US$ 1.450 millones en 2026, un récord, según datos preliminares oficiales.",
+    "fuente": "El Heraldo (Honduras)",
+    "fecha": "2026-12-14",
+    "url": "https://www.elheraldo.hn/economia/honduras-superara-este-ano-1450-millones-en-inversion-extranjera-HK32921350",
+    "en_boletin": false,
+    "en_ventana": true
    },
    "financiamiento": {
     "texto": "Propuesta de financiamiento para mejorar la respuesta ante desastres y reducir riesgos para la seguridad alimentaria, incluido El Niño.",
@@ -322,17 +322,17 @@
     "url": "https://www.infobae.com/honduras/2026/11/23/honduras-banco-mundial-anuncia-financiamiento-por-80-millones-de-dolares/",
     "fuente": "Infobae"
    },
-   "oportunidades": "El caso hondureño muestra cómo la trazabilidad exigida por la UE puede convertirse en historial crediticio; es una experiencia replicable para cadenas de café y cacao andinas."
+   "oportunidades": "El récord de inversión extranjera abre espacio para vincularla con proveedores locales; el financiamiento del Banco Mundial puede complementar ese esfuerzo."
   },
   "188": {
    "nombre": "Costa Rica",
    "principal": {
-    "texto": "El BID aprobó un préstamo de US$ 25 millones a la Municipalidad de San José para renovar su centro histórico.",
+    "texto": "Del Monte cerrará 11 fincas bananeras, lo que afecta a cerca de 3.000 trabajadores, por costos, enfermedades y tipo de cambio.",
     "fuente": "El Financiero (Costa Rica)",
-    "fecha": "2026-12-03",
-    "url": "https://www.elfinancierocr.com/economia-y-politica/san-jose-recibira-25-millones-del-bid-para/XJ7OG3JAFZCJHEEIWUUESK3PGM/story/",
+    "fecha": "2026-12-14",
+    "url": "https://www.elfinancierocr.com/economia-y-politica/del-monte-anuncia-cierre-de-fincas-y-miles-de/6VS5545PMFEOXEXDLSZB6I3GBA/story/",
     "en_boletin": false,
-    "en_ventana": false
+    "en_ventana": true
    },
    "financiamiento": {
     "texto": "Préstamo directo a la Municipalidad de San José para renovar el centro histórico y fortalecer sus finanzas.",
@@ -342,7 +342,7 @@
     "url": "https://www.elfinancierocr.com/economia-y-politica/san-jose-recibira-25-millones-del-bid-para/XJ7OG3JAFZCJHEEIWUUESK3PGM/story/",
     "fuente": "El Financiero (Costa Rica)"
    },
-   "oportunidades": "El crédito directo a un municipio permite explorar criterios de construcción eficiente y participación de mipymes locales."
+   "oportunidades": "El cierre de fincas bananeras plantea la necesidad de reconversión productiva y empleo en las zonas afectadas; el crédito del BID a San José muestra una vía de financiamiento municipal."
   }
  }
 }
