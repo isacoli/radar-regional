@@ -1,0 +1,347 @@
+{
+ "generado": "2026-12-16",
+ "estado": "aplicada",
+ "nota": "Cambios del N.º 55: noticia principal y oportunidades de los 17 países; financiamiento de Perú, Ecuador, Bolivia, Brasil, Chile, Argentina, Paraguay y Honduras.",
+ "paises": {
+  "604": {
+   "nombre": "Perú",
+   "principal": {
+    "texto": "La economía creció solo 1,58 % en octubre, su peor resultado del año, con una caída de 2,75 % en la manufactura.",
+    "fuente": "Gestión",
+    "fecha": "2026-12-15",
+    "url": "https://gestion.pe/economia/economia-peruana-crecio-158-en-octubre-profundiza-desaceleracion-con-cuatro-sectores-en-rojo-noticia/",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Asistencia técnica de Suiza para acelerar la adhesión del Perú a la OCDE, hasta noviembre de 2030.",
+    "institucion": "SECO, cooperación suiza (público)",
+    "monto": "3 millones de francos suizos (más de US$ 3 millones)",
+    "fecha": "2026-12-15",
+    "url": "https://gestion.pe/economia/ingreso-del-peru-a-la-ocde-suiza-aportara-mas-de-us-3-millones-para-impulsarlo-noticia/",
+    "fuente": "Gestión"
+   },
+   "oportunidades": "La caída de la manufactura y los planes de PRODUCE para simplificar trámites abren espacio para la asistencia en productividad industrial; el apoyo suizo a la adhesión a la OCDE refuerza esa agenda."
+  },
+  "170": {
+   "nombre": "Colombia",
+   "principal": {
+    "texto": "Gobierno, empresarios y trabajadores acordaron subir 10,1 % el salario mínimo de 2027, la primera concertación en tres años.",
+    "fuente": "La República",
+    "fecha": "2026-12-15",
+    "url": "https://www.larepublica.co/economia/salario-minimo-en-colombia-subira-un-10-10-para-2027-y-llegara-a-1-927-746-4547429",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "MinCIT e iNNpulsa darán consultoría gratuita a 212 empresas afectadas por el terremoto, con la Ruta Milagro.",
+    "institucion": "MinCIT e iNNpulsa (público)",
+    "monto": "$ 3.000 millones (COP)",
+    "fecha": "2026-12-14",
+    "url": "https://www.mincit.gov.co/prensa/noticias/industria/ruta-milagro-apoya-recuperacion-empresas-del-sismo",
+    "fuente": "MinCIT"
+   },
+   "oportunidades": "El alza del salario mínimo aumenta el interés por elevar la productividad de las mipymes; la consultoría gratuita de la Ruta Milagro puede complementarse con eficiencia energética y calidad."
+  },
+  "218": {
+   "nombre": "Ecuador",
+   "principal": {
+    "texto": "La industria Enkador inauguró una microrred solar y térmica de US$ 14 millones para autoabastecerse y vender excedentes a la red.",
+    "fuente": "Primicias",
+    "fecha": "2026-12-15",
+    "url": "https://www.primicias.ec/economia/empresas/nueva-planta-hibrida-energia-solar-termoelectrica-sangolqui-139526/",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Microrred industrial de 13,23 MW en Sangolquí, con parte de los recursos del Banco del Pacífico.",
+    "institucion": "Enkador (inversión privada)",
+    "monto": "US$ 14 millones",
+    "fecha": "2026-12-15",
+    "url": "https://www.primicias.ec/economia/empresas/nueva-planta-hibrida-energia-solar-termoelectrica-sangolqui-139526/",
+    "fuente": "Primicias"
+   },
+   "oportunidades": "La microrred de Enkador, que además recicla PET, sirve como caso demostrativo de energía limpia y economía circular para otros grandes consumidores obligados a generar su propia electricidad."
+  },
+  "068": {
+   "nombre": "Bolivia",
+   "principal": {
+    "texto": "El BID aprobó US$ 400 millones para asegurar el acceso al gas licuado de los hogares vulnerables, con un bono por familia.",
+    "fuente": "Los Tiempos",
+    "fecha": "2026-12-15",
+    "url": "https://www.lostiempos.com/actualidad/economia/20261215/bid-aprueba-us-400-millones-asegurar-acceso-hogares-vulnerables-al-glp",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Préstamo para asegurar el consumo básico de gas licuado de los hogares vulnerables.",
+    "institucion": "BID (público)",
+    "monto": "US$ 400 millones",
+    "fecha": "2026-12-15",
+    "url": "https://www.lostiempos.com/actualidad/economia/20261215/bid-aprueba-us-400-millones-asegurar-acceso-hogares-vulnerables-al-glp",
+    "fuente": "Los Tiempos"
+   },
+   "oportunidades": "El registro de consumidores que financia el BID puede mejorar la focalización de la energía; en paralelo cabe explorar la eficiencia en usos productivos, sobre todo en pequeñas empresas."
+  },
+  "076": {
+   "nombre": "Brasil",
+   "principal": {
+    "texto": "La Confederación Nacional de la Industria prevé que la manufactura brasileña caiga 1,7 % en 2027, su segundo retroceso anual seguido.",
+    "fuente": "G1",
+    "fecha": "2026-12-15",
+    "url": "https://g1.globo.com/economia/noticia/2026/12/15/cni-estima-queda-de-17percent-na-industria-de-transformacao-em-2027-o-segundo-tombo-seguido.ghtml",
+    "en_boletin": false,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Contratos de 40 proyectos productivos sostenibles en la Amazonia.",
+    "institucion": "Fondo Amazonia / BNDES (público)",
+    "monto": "R$ 96,6 millones",
+    "fecha": "2026-12-15",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fundo-amazonia-destina-r-96-milhoes-para-projetos-sustentaveis",
+    "fuente": "Agência Brasil"
+   },
+   "oportunidades": "El débil panorama manufacturero da valor al intercambio sobre productividad; los proyectos del Fondo Amazonia en cacao, café y açaí son un referente de valor agregado para la Amazonia andina."
+  },
+  "152": {
+   "nombre": "Chile",
+   "principal": {
+    "texto": "El Banco Central subió su tasa de interés a 4,75 %, el primer aumento desde 2022, pese a la contracción prevista de la economía.",
+    "fuente": "La República",
+    "fecha": "2026-12-15",
+    "url": "https://www.larepublica.co/globoeconomia/chile-sube-inesperadamente-la-tasa-de-interes-clave-en-su-primer-aumento-desde-2022-4547752",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Precalificación internacional para construir el embalse Nueva La Punilla.",
+    "institucion": "Ministerio de Obras Públicas (público)",
+    "monto": "US$ 430 millones",
+    "fecha": "2026-12-15",
+    "url": "http://www.df.cl/regiones/nuble/mop-abre-precalificacion-internacional-por-us-430-millones-para-construir",
+    "fuente": "Diario Financiero"
+   },
+   "oportunidades": "Con crédito más caro, ganan interés las mejoras de eficiencia de rápido retorno; el embalse Nueva La Punilla plantea temas de uso eficiente del agua en la agroindustria."
+  },
+  "032": {
+   "nombre": "Argentina",
+   "principal": {
+    "texto": "Canadá bloqueó por seguridad nacional la venta a una empresa china del proyecto de litio Arizaro, en Salta, por US$ 175 millones.",
+    "fuente": "Bloomberg Línea",
+    "fecha": "2026-12-15",
+    "url": "https://www.bloomberglinea.com/latinoamerica/argentina/canada-bloquea-la-venta-de-un-proyecto-de-litio-argentino-a-china-por-us175-millones/",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Desembolso tras la tercera revisión del acuerdo con el Fondo.",
+    "institucion": "FMI (público)",
+    "monto": "Unos US$ 900 millones",
+    "fecha": "2026-12-15",
+    "url": "https://www.eleconomista.com.mx/economia/fmi-aprueba-desembolso-900-millones-dolares-argentina-pese-incumplir-objetivo-fiscal-20261215-849192.html",
+    "fuente": "El Economista"
+   },
+   "oportunidades": "El bloqueo de Arizaro muestra el peso de la geopolítica en el litio y el interés de intercambiar experiencias sobre valor agregado; el desembolso del FMI apoya la estabilidad que requieren esas inversiones."
+  },
+  "484": {
+   "nombre": "México",
+   "principal": {
+    "texto": "Estados Unidos prevé nuevos aranceles a México por exceso de capacidad productiva y un acuerdo para reducir los de los autos.",
+    "fuente": "El Economista",
+    "fecha": "2026-12-16",
+    "url": "https://www.eleconomista.com.mx/empresas/eu-ve-pacto-autos-acero-amago-arancelario-sigue-20261216-849261.html",
+    "en_boletin": false,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Emisión de capital para financiar redes eléctricas de transmisión, la mayor de México en ocho años según la CFE.",
+    "institucion": "CFE Fibra E (público)",
+    "monto": "US$ 776 millones",
+    "fecha": "2026-11-18",
+    "url": "https://www.bloomberglinea.com/latinoamerica/mexico/cfe-fibra-e-realiza-nueva-emision-de-capital-por-us776-millones-para-financiar-redes-electricas-de-mexico/",
+    "fuente": "Bloomberg Línea"
+   },
+   "oportunidades": "La presión arancelaria refuerza la necesidad de integrar proveedores locales y elevar el contenido regional; las redes eléctricas financiadas por la CFE son un insumo para esa industria."
+  },
+  "862": {
+   "nombre": "Venezuela",
+   "principal": {
+    "texto": "La Asamblea Nacional aprobó el presupuesto de 2027, equivalente a US$ 27.680 millones, con 80 % para inversión social.",
+    "fuente": "El Nacional",
+    "fecha": "2026-12-15",
+    "url": "https://www.elnacional.com/2026/12/presupuesto-de-2027-destina-80-a-inversion-social/",
+    "en_boletin": false,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Techo indicativo para posibles préstamos al sector público venezolano durante el compromiso previsto de dos años.",
+    "institucion": "BID (público)",
+    "monto": "Hasta US$ 6.000 millones (límite indicativo a dos años)",
+    "fecha": "2026-11-23",
+    "url": "https://www.larepublica.co/globoeconomia/bid-establece-un-limite-maximo-indicativo-de-us-6-000-millones-para-prestamos-a-venezuela-4531259",
+    "fuente": "La República"
+   },
+   "oportunidades": "El presupuesto prevé recuperar servicios de electricidad y agua; junto con los posibles recursos del BID, la rehabilitación de capacidades productivas sería un tema de cooperación técnica."
+  },
+  "858": {
+   "nombre": "Uruguay",
+   "principal": {
+    "texto": "El Gobierno acordó con HIF Global las condiciones de su planta de hidrógeno verde en Paysandú, con decisión final de inversión en 2028.",
+    "fuente": "Montevideo Portal",
+    "fecha": "2026-12-15",
+    "url": "https://www.montevideo.com.uy/auc.aspx?985712",
+    "en_boletin": false,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Nuevo servicio ferroviario de carga con siete locomotoras Wabtec y terminales de transferencia, para llevar cargas de Argentina, Brasil y Paraguay al puerto de Montevideo.",
+    "institucion": "Grupo RAS (privado)",
+    "monto": "US$ 102 millones",
+    "fecha": "2026-11-21",
+    "url": "https://www.larepublica.co/globoeconomia/se-inauguro-nuevo-servicio-ferroviario-de-carga-en-uruguay-con-millonaria-inversion-4530172",
+    "fuente": "La República"
+   },
+   "oportunidades": "El proyecto de hidrógeno verde de Paysandú ofrece lecciones sobre acuerdos con inversionistas y desarrollo de la industria química, útiles para los países andinos con planes similares."
+  },
+  "600": {
+   "nombre": "Paraguay",
+   "principal": {
+    "texto": "Diputados sancionó un préstamo del Banco Mundial de hasta US$ 150 millones para obras públicas y reformas que favorecen a las mipymes.",
+    "fuente": "La Nación (Paraguay)",
+    "fecha": "2026-12-15",
+    "url": "http://www.lanacion.com.py/negocios/2026/12/15/diputados-aprueban-prestamo-de-usd-150-millones-para-financiar-obras-publicas/",
+    "en_boletin": false,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Préstamo para el crecimiento y el empleo impulsados por el sector privado, sancionado por Diputados.",
+    "institucion": "Banco Mundial (público)",
+    "monto": "Hasta US$ 150 millones",
+    "fecha": "2026-12-15",
+    "url": "http://www.lanacion.com.py/negocios/2026/12/15/diputados-aprueban-prestamo-de-usd-150-millones-para-financiar-obras-publicas/",
+    "fuente": "La Nación (Paraguay)"
+   },
+   "oportunidades": "Las reformas ligadas al préstamo buscan más competitividad y oportunidades para las mipymes, un punto de encuentro con programas de calidad y desarrollo de proveedores."
+  },
+  "222": {
+   "nombre": "El Salvador",
+   "principal": {
+    "texto": "Las exportaciones de bienes tecnológicos sumaron US$ 29,9 millones hasta octubre, un 54,5 % más que en 2025, impulsadas por componentes electrónicos.",
+    "fuente": "Diario El Salvador",
+    "fecha": "2026-12-16",
+    "url": "https://diarioelsalvador.com/dedinero/exportaciones-de-bienes-tecnologicos-crecen-54-5-hasta-octubre/887570/",
+    "en_boletin": false,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Programa habitacional para unas 39.000 familias de ingresos bajos y medios entre 2027 y 2031.",
+    "institucion": "Banco Mundial (público)",
+    "monto": "US$ 230 millones (primera etapa)",
+    "fecha": "2026-11-25",
+    "url": "https://www.infobae.com/el-salvador/2026/11/26/banco-mundial-aprobo-un-programa-habitacional-en-el-salvador-donde-el-deficit-afecta-al-68-de-los-hogares/",
+    "fuente": "Infobae"
+   },
+   "oportunidades": "El alza de las exportaciones de componentes electrónicos, aún pequeñas, abre espacio para formar técnicos y certificar la calidad de los proveedores."
+  },
+  "591": {
+   "nombre": "Panamá",
+   "principal": {
+    "texto": "El empleo formal en la empresa privada llegó a 939.420 trabajadores, la cifra más alta registrada, aunque predominan los salarios bajos.",
+    "fuente": "La Prensa (Panamá)",
+    "fecha": "2026-12-16",
+    "url": "https://www.prensa.com/economia/panama-crea-empleos-pero-los-jovenes-y-mayores-de-50-anos-se-quedan-rezagados/",
+    "en_boletin": false,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "El Gobierno autorizó contratar un préstamo para la segunda fase del programa de transición energética.",
+    "institucion": "BID (público)",
+    "monto": "Hasta US$ 300 millones (en trámite)",
+    "fecha": "2026-12-14",
+    "url": "https://www.laestrella.com.pa/economia/gobierno-autoriza-nuevos-prestamos-por-hasta-392-millones-a-dos-semanas-de-cerrar-2026-BI28021000",
+    "fuente": "La Estrella de Panamá"
+   },
+   "oportunidades": "El récord de empleo con salarios bajos apunta a la necesidad de elevar la productividad; el préstamo para la transición energética puede sumar formación en competencias verdes."
+  },
+  "320": {
+   "nombre": "Guatemala",
+   "principal": {
+    "texto": "El país mejoró 8,7 % su calificación en el Índice Internacional de Derechos de Propiedad, pero sigue entre los de bajo desempeño.",
+    "fuente": "Prensa Libre",
+    "fecha": "2026-12-16",
+    "url": "https://www.prensalibre.com/economia/guatemala-mejora-en-derechos-de-propiedad-pero-debe-superar-cinco-desafios-para-atraer-inversiones/",
+    "en_boletin": false,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "No se registran operaciones de financiamiento en los últimos 30 días.",
+    "institucion": null,
+    "monto": null,
+    "fecha": null,
+    "url": null,
+    "fuente": null
+   },
+   "oportunidades": "La mejora en derechos de propiedad puede aprovecharse con apoyo a la propiedad intelectual y la calidad en las pymes; no hay financiamiento reciente registrado que la acompañe."
+  },
+  "558": {
+   "nombre": "Nicaragua",
+   "principal": {
+    "texto": "Nicaragua respondió a Colombia que romper relaciones no la libera de cumplir los fallos internacionales sobre su disputa marítima.",
+    "fuente": "Infobae",
+    "fecha": "2026-12-15",
+    "url": "https://www.infobae.com/nicaragua/2026/12/15/regimen-de-nicaragua-responde-a-la-ruptura-diplomatica-anunciada-por-colombia/",
+    "en_boletin": false,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "No se registran operaciones de financiamiento en los últimos 30 días.",
+    "institucion": null,
+    "monto": null,
+    "fecha": null,
+    "url": null,
+    "fuente": null
+   },
+   "oportunidades": "La tensión diplomática con Colombia y la falta de financiamiento reciente limitan la cooperación; por ahora, la opción es seguir la evolución del comercio y las zonas francas."
+  },
+  "340": {
+   "nombre": "Honduras",
+   "principal": {
+    "texto": "El subsecretario de Estado de EE. UU., Christopher Landau, visita Honduras para hablar de inversión y oportunidades comerciales con el presidente Asfura.",
+    "fuente": "Infobae",
+    "fecha": "2026-12-15",
+    "url": "https://www.infobae.com/honduras/2026/12/16/christopher-landau-se-reunira-con-nasry-asfura-y-tomas-zambrano-en-honduras-para-impulsar-inversiones-de-eeuu/",
+    "en_boletin": false,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Estrategia de País 2027–2031, con financiamiento para el sector público y privado.",
+    "institucion": "Grupo BID (público)",
+    "monto": "US$ 2.407 millones (estimado 2027–2031)",
+    "fecha": "2026-12-15",
+    "url": "https://www.infobae.com/honduras/2026/12/15/el-bid-aprueba-estrategia-de-cooperacion-para-honduras-por-mas-de-2400-millones-de-dolares/",
+    "fuente": "Infobae"
+   },
+   "oportunidades": "La nueva estrategia del BID incluye inversión privada, emprendimiento e innovación, una base para vincular a las pymes hondureñas con los inversionistas que busca el Gobierno."
+  },
+  "188": {
+   "nombre": "Costa Rica",
+   "principal": {
+    "texto": "La industria alimentaria que abastece al mercado local acumula diez meses de contracción en 2026 y pide reformas de competitividad.",
+    "fuente": "La Nación (Costa Rica)",
+    "fecha": "2026-12-15",
+    "url": "https://www.nacion.com/economia/industria-alimentaria-acumula-diez-meses-de/7CPANMVA7NEYDKI6KKBE5DDTPU/story/",
+    "en_boletin": false,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Préstamo directo a la Municipalidad de San José para renovar el centro histórico y fortalecer sus finanzas.",
+    "institucion": "BID (público)",
+    "monto": "US$ 25 millones",
+    "fecha": "2026-12-03",
+    "url": "https://www.elfinancierocr.com/economia-y-politica/san-jose-recibira-25-millones-del-bid-para/XJ7OG3JAFZCJHEEIWUUESK3PGM/story/",
+    "fuente": "El Financiero (Costa Rica)"
+   },
+   "oportunidades": "El contraste entre la industria alimentaria local, en caída, y la de zonas francas, en alza, invita a cerrar brechas de productividad y enlazar a las pymes con los exportadores."
+  }
+ }
+}
