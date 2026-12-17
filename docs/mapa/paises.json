@@ -1,56 +1,56 @@
 {
- "actualizado": "2026-12-16",
- "ventana": "15 dic 07:01 → 16 dic 07:00 (ventana del N.º 55)",
+ "actualizado": "2026-12-17",
+ "ventana": "16 dic 07:01 → 17 dic 07:00 (ventana del N.º 56)",
  "fuente": "Noticia del día por país (incluida o no en el boletín, solo fuentes de confianza) y financiamiento de los últimos 30 días",
  "nota_oportunidades": "Las oportunidades son un análisis orientativo del Radar a partir de la noticia y el financiamiento del país; no constituyen una posición oficial de la ONUDI.",
  "paises": {
   "604": {
    "nombre": "Perú",
    "principal": {
-    "texto": "La economía creció solo 1,58 % en octubre, su peor resultado del año, con una caída de 2,75 % en la manufactura.",
-    "fuente": "Gestión",
-    "fecha": "2026-12-15",
-    "url": "https://gestion.pe/economia/economia-peruana-crecio-158-en-octubre-profundiza-desaceleracion-con-cuatro-sectores-en-rojo-noticia/",
+    "texto": "PRODUCE financiará 35 iniciativas de economía circular en la industria textil, del cuero y de la madera, con más de S/ 1 millón.",
+    "fuente": "PRODUCE (gob.pe)",
+    "fecha": "2026-12-16",
+    "url": "https://www.gob.pe/institucion/produce/noticias/1489060-produce-destina-mas-de-s-1-millon-a-35-iniciativas-para-impulsar-la-economia-circular-en-la-industria-manufacturera",
     "en_boletin": true,
     "en_ventana": true
    },
    "financiamiento": {
-    "texto": "Asistencia técnica de Suiza para acelerar la adhesión del Perú a la OCDE, hasta noviembre de 2030.",
-    "institucion": "SECO, cooperación suiza (público)",
-    "monto": "3 millones de francos suizos (más de US$ 3 millones)",
-    "fecha": "2026-12-15",
-    "url": "https://gestion.pe/economia/ingreso-del-peru-a-la-ocde-suiza-aportara-mas-de-us-3-millones-para-impulsarlo-noticia/",
+    "texto": "Contratos de financiamiento para capital de trabajo, inventarios de combustibles y continuidad operativa; el desembolso está sujeto a condiciones previas.",
+    "institucion": "Petroperú, con ProInversión (público)",
+    "monto": "US$ 2.000 millones",
+    "fecha": "2026-12-16",
+    "url": "https://gestion.pe/economia/petroperu-se-concreta-acuerdo-para-recibir-financiamiento-hasta-por-us-2000-millones-para-que-se-usaran-noticia/",
     "fuente": "Gestión"
    },
-   "oportunidades": "La caída de la manufactura y los planes de PRODUCE para simplificar trámites abren espacio para la asistencia en productividad industrial; el apoyo suizo a la adhesión a la OCDE refuerza esa agenda."
+   "oportunidades": "El concurso de economía circular y la meta de 1.000 empresas en producción más limpia abren espacio para la asistencia técnica a pymes manufactureras y la medición de resultados; la liquidez de Petroperú sostiene el suministro energético."
   },
   "170": {
    "nombre": "Colombia",
    "principal": {
-    "texto": "Gobierno, empresarios y trabajadores acordaron subir 10,1 % el salario mínimo de 2027, la primera concertación en tres años.",
-    "fuente": "La República",
-    "fecha": "2026-12-15",
-    "url": "https://www.larepublica.co/economia/salario-minimo-en-colombia-subira-un-10-10-para-2027-y-llegara-a-1-927-746-4547429",
+    "texto": "Colombia y Estados Unidos cerraron un acuerdo: exportaciones por US$ 2.099,5 millones dejarán de pagar el arancel adicional de 12,5 %.",
+    "fuente": "MinCIT",
+    "fecha": "2026-12-16",
+    "url": "https://www.mincit.gov.co/prensa/noticias/comercio/acuerdo-arancel-cero-colombia-y-estados-unidos",
     "en_boletin": true,
     "en_ventana": true
    },
    "financiamiento": {
-    "texto": "MinCIT e iNNpulsa darán consultoría gratuita a 212 empresas afectadas por el terremoto, con la Ruta Milagro.",
-    "institucion": "MinCIT e iNNpulsa (público)",
-    "monto": "$ 3.000 millones (COP)",
-    "fecha": "2026-12-14",
-    "url": "https://www.mincit.gov.co/prensa/noticias/industria/ruta-milagro-apoya-recuperacion-empresas-del-sismo",
-    "fuente": "MinCIT"
+    "texto": "Operación para financiar empresas tecnológicas de alto crecimiento; la IFC aporta hasta US$ 30 millones y prevé movilizar otros US$ 70 millones.",
+    "institucion": "IFC (Grupo Banco Mundial) y BBVA Spark",
+    "monto": "Hasta US$ 100 millones",
+    "fecha": "2026-12-17",
+    "url": "https://www.larepublica.co/finanzas/entrevista-con-carolina-cardenas-representante-de-ifc-en-colombia-4548750",
+    "fuente": "La República"
    },
-   "oportunidades": "El alza del salario mínimo aumenta el interés por elevar la productividad de las mipymes; la consultoría gratuita de la Ruta Milagro puede complementarse con eficiencia energética y calidad."
+   "oportunidades": "El mejor acceso a Estados Unidos para confecciones, palma y madera trabajada da valor al apoyo en calidad, trazabilidad y productividad; el interés de la IFC en las pymes puede complementarlo."
   },
   "218": {
    "nombre": "Ecuador",
    "principal": {
-    "texto": "La industria Enkador inauguró una microrred solar y térmica de US$ 14 millones para autoabastecerse y vender excedentes a la red.",
+    "texto": "La Corte Constitucional halló incompatibles diez disposiciones del acuerdo comercial con Estados Unidos y pidió modificarlas antes de ratificarlo.",
     "fuente": "Primicias",
-    "fecha": "2026-12-15",
-    "url": "https://www.primicias.ec/economia/empresas/nueva-planta-hibrida-energia-solar-termoelectrica-sangolqui-139526/",
+    "fecha": "2026-12-16",
+    "url": "https://www.primicias.ec/economia/acuerdo-comercial-reciproco-ecuador-estados-unidos-aclaracion-dictamen-corte-139641/",
     "en_boletin": true,
     "en_ventana": true
    },
@@ -62,15 +62,15 @@
     "url": "https://www.primicias.ec/economia/empresas/nueva-planta-hibrida-energia-solar-termoelectrica-sangolqui-139526/",
     "fuente": "Primicias"
    },
-   "oportunidades": "La microrred de Enkador, que además recicla PET, sirve como caso demostrativo de energía limpia y economía circular para otros grandes consumidores obligados a generar su propia electricidad."
+   "oportunidades": "La revisión del acuerdo con Estados Unidos mantiene vigente la necesidad de reforzar normas técnicas y calidad; la microrred de Enkador sigue como referencia de energía limpia para la industria."
   },
   "068": {
    "nombre": "Bolivia",
    "principal": {
-    "texto": "El BID aprobó US$ 400 millones para asegurar el acceso al gas licuado de los hogares vulnerables, con un bono por familia.",
-    "fuente": "Los Tiempos",
-    "fecha": "2026-12-15",
-    "url": "https://www.lostiempos.com/actualidad/economia/20261215/bid-aprueba-us-400-millones-asegurar-acceso-hogares-vulnerables-al-glp",
+    "texto": "El Senado sancionó la Ley de Inversiones, que crea la agencia Proinversión Bolivia y una ventanilla digital de trámites.",
+    "fuente": "El Deber",
+    "fecha": "2026-12-16",
+    "url": "https://eldeber.com.bo/pais/ley-inversiones-supera-ultimo-tramite-legislativo-pasa-ejecutivo-promulgacion_1797473825",
     "en_boletin": true,
     "en_ventana": true
    },
@@ -82,16 +82,16 @@
     "url": "https://www.lostiempos.com/actualidad/economia/20261215/bid-aprueba-us-400-millones-asegurar-acceso-hogares-vulnerables-al-glp",
     "fuente": "Los Tiempos"
    },
-   "oportunidades": "El registro de consumidores que financia el BID puede mejorar la focalización de la energía; en paralelo cabe explorar la eficiencia en usos productivos, sobre todo en pequeñas empresas."
+   "oportunidades": "La nueva agencia de inversiones y la ley de financiamiento climático, ambas por promulgar, podrían abrir espacio para asistencia en promoción de inversiones y proyectos industriales sostenibles."
   },
   "076": {
    "nombre": "Brasil",
    "principal": {
-    "texto": "La Confederación Nacional de la Industria prevé que la manufactura brasileña caiga 1,7 % en 2027, su segundo retroceso anual seguido.",
-    "fuente": "G1",
-    "fecha": "2026-12-15",
-    "url": "https://g1.globo.com/economia/noticia/2026/12/15/cni-estima-queda-de-17percent-na-industria-de-transformacao-em-2027-o-segundo-tombo-seguido.ghtml",
-    "en_boletin": false,
+    "texto": "El Senado aprobó la Política Nacional de Economía Circular, aplicable a la industria, y la envió a sanción presidencial.",
+    "fuente": "Folha de S.Paulo",
+    "fecha": "2026-12-16",
+    "url": "https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/senado-aprova-politica-nacional-para-estimular-economia-circular-no-pais.shtml",
+    "en_boletin": true,
     "en_ventana": true
    },
    "financiamiento": {
@@ -102,16 +102,16 @@
     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fundo-amazonia-destina-r-96-milhoes-para-projetos-sustentaveis",
     "fuente": "Agência Brasil"
    },
-   "oportunidades": "El débil panorama manufacturero da valor al intercambio sobre productividad; los proyectos del Fondo Amazonia en cacao, café y açaí son un referente de valor agregado para la Amazonia andina."
+   "oportunidades": "La política de economía circular es un referente regulatorio para los países andinos; los proyectos productivos del Fondo Amazonia suman experiencias de valor agregado sostenible."
   },
   "152": {
    "nombre": "Chile",
    "principal": {
-    "texto": "El Banco Central subió su tasa de interés a 4,75 %, el primer aumento desde 2022, pese a la contracción prevista de la economía.",
-    "fuente": "La República",
-    "fecha": "2026-12-15",
-    "url": "https://www.larepublica.co/globoeconomia/chile-sube-inesperadamente-la-tasa-de-interes-clave-en-su-primer-aumento-desde-2022-4547752",
-    "en_boletin": true,
+    "texto": "El Gobierno confirmó que la Superintendencia del Medio Ambiente formulará cargos a Anglo American por la contingencia ambiental en la mina Los Bronces.",
+    "fuente": "Diario Financiero",
+    "fecha": "2026-12-16",
+    "url": "http://www.df.cl/empresas/mineria/gobierno-confirma-que-sma-formulara-cargos-contra-anglo-american-y-minera",
+    "en_boletin": false,
     "en_ventana": true
    },
    "financiamiento": {
@@ -122,75 +122,75 @@
     "url": "http://www.df.cl/regiones/nuble/mop-abre-precalificacion-internacional-por-us-430-millones-para-construir",
     "fuente": "Diario Financiero"
    },
-   "oportunidades": "Con crédito más caro, ganan interés las mejoras de eficiencia de rápido retorno; el embalse Nueva La Punilla plantea temas de uso eficiente del agua en la agroindustria."
+   "oportunidades": "La contingencia de Los Bronces refuerza el interés por la minería responsable y la gestión del agua; el embalse Nueva La Punilla plantea temas de uso eficiente del recurso."
   },
   "032": {
    "nombre": "Argentina",
    "principal": {
-    "texto": "Canadá bloqueó por seguridad nacional la venta a una empresa china del proyecto de litio Arizaro, en Salta, por US$ 175 millones.",
+    "texto": "Pampa Energía consiguió US$ 1.585 millones para construir en Bahía Blanca una planta de urea de 2,1 millones de toneladas anuales.",
     "fuente": "Bloomberg Línea",
-    "fecha": "2026-12-15",
-    "url": "https://www.bloomberglinea.com/latinoamerica/argentina/canada-bloquea-la-venta-de-un-proyecto-de-litio-argentino-a-china-por-us175-millones/",
+    "fecha": "2026-12-16",
+    "url": "https://www.bloomberglinea.com/latinoamerica/argentina/pampa-cierra-el-segundo-mayor-project-finance-en-la-historia-argentina-para-su-planta-de-urea/",
     "en_boletin": true,
     "en_ventana": true
    },
    "financiamiento": {
-    "texto": "Desembolso tras la tercera revisión del acuerdo con el Fondo.",
-    "institucion": "FMI (público)",
-    "monto": "Unos US$ 900 millones",
-    "fecha": "2026-12-15",
-    "url": "https://www.eleconomista.com.mx/economia/fmi-aprueba-desembolso-900-millones-dolares-argentina-pese-incumplir-objetivo-fiscal-20261215-849192.html",
-    "fuente": "El Economista"
+    "texto": "Préstamo a Pampa Energía para su planta de urea en Bahía Blanca, junto con seis bancos internacionales.",
+    "institucion": "IFC y BID Invest, con banca privada",
+    "monto": "US$ 1.585 millones",
+    "fecha": "2026-12-16",
+    "url": "https://www.bloomberglinea.com/latinoamerica/argentina/pampa-cierra-el-segundo-mayor-project-finance-en-la-historia-argentina-para-su-planta-de-urea/",
+    "fuente": "Bloomberg Línea"
    },
-   "oportunidades": "El bloqueo de Arizaro muestra el peso de la geopolítica en el litio y el interés de intercambiar experiencias sobre valor agregado; el desembolso del FMI apoya la estabilidad que requieren esas inversiones."
+   "oportunidades": "La planta de urea es un caso de industrialización del gas con banca multilateral; ofrece lecciones sobre proveedores locales, eficiencia energética y fertilizantes para la región."
   },
   "484": {
    "nombre": "México",
    "principal": {
-    "texto": "Estados Unidos prevé nuevos aranceles a México por exceso de capacidad productiva y un acuerdo para reducir los de los autos.",
-    "fuente": "El Economista",
+    "texto": "México y Estados Unidos extienden hasta fin de año la negociación de un acuerdo arancelario, tras quedar en suspenso su firma en el G20.",
+    "fuente": "Bloomberg Línea",
     "fecha": "2026-12-16",
-    "url": "https://www.eleconomista.com.mx/empresas/eu-ve-pacto-autos-acero-amago-arancelario-sigue-20261216-849261.html",
+    "url": "https://www.bloomberglinea.com/latinoamerica/mexico/mexico-y-eeuu-estiran-las-negociaciones-al-ultimo-minuto-del-ano-para-llegar-a-un-acuerdo-arancelario/",
     "en_boletin": false,
     "en_ventana": true
    },
    "financiamiento": {
-    "texto": "Emisión de capital para financiar redes eléctricas de transmisión, la mayor de México en ocho años según la CFE.",
-    "institucion": "CFE Fibra E (público)",
-    "monto": "US$ 776 millones",
-    "fecha": "2026-11-18",
-    "url": "https://www.bloomberglinea.com/latinoamerica/mexico/cfe-fibra-e-realiza-nueva-emision-de-capital-por-us776-millones-para-financiar-redes-electricas-de-mexico/",
-    "fuente": "Bloomberg Línea"
+    "texto": "Financiamiento de largo plazo para proyectos de generación eléctrica.",
+    "institucion": "BCIE, a la CFE (público)",
+    "monto": "US$ 500 millones",
+    "fecha": "2026-12-16",
+    "url": "https://www.eleconomista.com.mx/empresas/cfe-obtiene-500-millones-dolares-bcie-financiar-proyectos-generacion-20261216-849387.html",
+    "fuente": "El Economista"
    },
-   "oportunidades": "La presión arancelaria refuerza la necesidad de integrar proveedores locales y elevar el contenido regional; las redes eléctricas financiadas por la CFE son un insumo para esa industria."
+   "oportunidades": "La incertidumbre arancelaria refuerza el interés por proveedores regionales y mayor contenido local; la inversión en generación eléctrica es un insumo para esa industria."
   },
   "862": {
    "nombre": "Venezuela",
    "principal": {
-    "texto": "La Asamblea Nacional aprobó el presupuesto de 2027, equivalente a US$ 27.680 millones, con 80 % para inversión social.",
+    "texto": "Pdvsa firmó con Repsol, ONGC y Reliance un contrato para reactivar el campo Petrocarabobo, con una inversión estimada de US$ 7.500 millones.",
     "fuente": "El Nacional",
-    "fecha": "2026-12-15",
-    "url": "https://www.elnacional.com/2026/12/presupuesto-de-2027-destina-80-a-inversion-social/",
+    "fecha": "2026-12-16",
+    "url": "https://www.elnacional.com/2026/12/pdvsa-firmo-contrato-con-repsol-ongc-y-reliance-para-producir-gas-y-petroleo-en-la-faja-del-orinoco/",
     "en_boletin": false,
     "en_ventana": true
    },
    "financiamiento": {
-    "texto": "Techo indicativo para posibles préstamos al sector público venezolano durante el compromiso previsto de dos años.",
-    "institucion": "BID (público)",
-    "monto": "Hasta US$ 6.000 millones (límite indicativo a dos años)",
-    "fecha": "2026-11-23",
-    "url": "https://www.larepublica.co/globoeconomia/bid-establece-un-limite-maximo-indicativo-de-us-6-000-millones-para-prestamos-a-venezuela-4531259",
-    "fuente": "La República"
+    "texto": "Inversión estimada para producir crudo y gas en el campo Petrocarabobo, en la Faja del Orinoco.",
+    "institucion": "Repsol, ONGC y Reliance (privado), con Pdvsa",
+    "monto": "US$ 7.500 millones",
+    "fecha": "2026-12-16",
+    "url": "https://www.elnacional.com/2026/12/pdvsa-firmo-contrato-con-repsol-ongc-y-reliance-para-producir-gas-y-petroleo-en-la-faja-del-orinoco/",
+    "fuente": "El Nacional"
    },
-   "oportunidades": "El presupuesto prevé recuperar servicios de electricidad y agua; junto con los posibles recursos del BID, la rehabilitación de capacidades productivas sería un tema de cooperación técnica."
+   "oportunidades": "La reactivación petrolera puede generar demanda de proveedores y mantenimiento industrial; el regreso de las preferencias arancelarias europeas abre opciones para cacao, café y ron."
   },
   "858": {
    "nombre": "Uruguay",
    "principal": {
-    "texto": "El Gobierno acordó con HIF Global las condiciones de su planta de hidrógeno verde en Paysandú, con decisión final de inversión en 2028.",
-    "fuente": "Montevideo Portal",
-    "fecha": "2026-12-15",
-    "url": "https://www.montevideo.com.uy/auc.aspx?985712",
+    "texto": "La economía creció 1,5 % interanual en el tercer trimestre y dejó atrás la caída de 0,5 % del segundo, según el Banco Central.",
+    "fuente": "la diaria",
+    "fecha": "2026-12-16",
+    "url": "https://ladiaria.com.uy/economia/articulo/2026/12/la-economia-se-recupero-en-el-tercer-trimestre/",
     "en_boletin": false,
     "en_ventana": true
    },
@@ -202,15 +202,15 @@
     "url": "https://www.larepublica.co/globoeconomia/se-inauguro-nuevo-servicio-ferroviario-de-carga-en-uruguay-con-millonaria-inversion-4530172",
     "fuente": "La República"
    },
-   "oportunidades": "El proyecto de hidrógeno verde de Paysandú ofrece lecciones sobre acuerdos con inversionistas y desarrollo de la industria química, útiles para los países andinos con planes similares."
+   "oportunidades": "La recuperación de la actividad favorece la inversión en productividad; el nuevo servicio ferroviario de carga invita a compartir experiencias de logística regional."
   },
   "600": {
    "nombre": "Paraguay",
    "principal": {
-    "texto": "Diputados sancionó un préstamo del Banco Mundial de hasta US$ 150 millones para obras públicas y reformas que favorecen a las mipymes.",
+    "texto": "El Gobierno presentó líneas de crédito para mipymes a través de la Agencia Financiera de Desarrollo, con plazos largos y periodos de gracia.",
     "fuente": "La Nación (Paraguay)",
-    "fecha": "2026-12-15",
-    "url": "http://www.lanacion.com.py/negocios/2026/12/15/diputados-aprueban-prestamo-de-usd-150-millones-para-financiar-obras-publicas/",
+    "fecha": "2026-12-16",
+    "url": "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/17/mipymes-podran-acceder-a-creditos-a-plazo-largo-y-periodo-de-gracia/",
     "en_boletin": false,
     "en_ventana": true
    },
@@ -222,35 +222,35 @@
     "url": "http://www.lanacion.com.py/negocios/2026/12/15/diputados-aprueban-prestamo-de-usd-150-millones-para-financiar-obras-publicas/",
     "fuente": "La Nación (Paraguay)"
    },
-   "oportunidades": "Las reformas ligadas al préstamo buscan más competitividad y oportunidades para las mipymes, un punto de encuentro con programas de calidad y desarrollo de proveedores."
+   "oportunidades": "El crédito para mipymes afectadas por el ciclón y la crisis bancaria puede complementarse con asistencia técnica para recuperar capacidad productiva."
   },
   "222": {
    "nombre": "El Salvador",
    "principal": {
-    "texto": "Las exportaciones de bienes tecnológicos sumaron US$ 29,9 millones hasta octubre, un 54,5 % más que en 2025, impulsadas por componentes electrónicos.",
-    "fuente": "Diario El Salvador",
+    "texto": "La manufactura aportó 12,7 % del PIB en el primer semestre y creció 3,6 %, según la Asociación Salvadoreña de Industriales.",
+    "fuente": "Infobae",
     "fecha": "2026-12-16",
-    "url": "https://diarioelsalvador.com/dedinero/exportaciones-de-bienes-tecnologicos-crecen-54-5-hasta-octubre/887570/",
+    "url": "https://www.infobae.com/el-salvador/2026/12/16/la-manufactura-aporto-127-del-producto-interno-bruto-de-el-salvador-en-el-primer-semestre/",
     "en_boletin": false,
     "en_ventana": true
    },
    "financiamiento": {
-    "texto": "Programa habitacional para unas 39.000 familias de ingresos bajos y medios entre 2027 y 2031.",
-    "institucion": "Banco Mundial (público)",
-    "monto": "US$ 230 millones (primera etapa)",
-    "fecha": "2026-11-25",
-    "url": "https://www.infobae.com/el-salvador/2026/11/26/banco-mundial-aprobo-un-programa-habitacional-en-el-salvador-donde-el-deficit-afecta-al-68-de-los-hogares/",
+    "texto": "Segunda fase del programa para mejorar el clima de negocios, con servicios digitales y tres centros aduaneros.",
+    "institucion": "CAF (público)",
+    "monto": "Hasta US$ 214 millones",
+    "fecha": "2026-12-15",
+    "url": "https://www.infobae.com/el-salvador/2026/12/16/caf-aprueba-usd-214-millones-para-el-salvador-el-pais-seguira-digitalizando-sus-servicios-publicos/",
     "fuente": "Infobae"
    },
-   "oportunidades": "El alza de las exportaciones de componentes electrónicos, aún pequeñas, abre espacio para formar técnicos y certificar la calidad de los proveedores."
+   "oportunidades": "La recuperación de la manufactura y las aduanas modernizadas con CAF abren espacio para apoyar la productividad y las exportaciones industriales, sobre todo en textiles."
   },
   "591": {
    "nombre": "Panamá",
    "principal": {
-    "texto": "El empleo formal en la empresa privada llegó a 939.420 trabajadores, la cifra más alta registrada, aunque predominan los salarios bajos.",
+    "texto": "La economía creció 7,1 % en el tercer trimestre, impulsada por el Canal, el transporte aéreo, los puertos y el comercio.",
     "fuente": "La Prensa (Panamá)",
     "fecha": "2026-12-16",
-    "url": "https://www.prensa.com/economia/panama-crea-empleos-pero-los-jovenes-y-mayores-de-50-anos-se-quedan-rezagados/",
+    "url": "https://www.prensa.com/economia/panama-crece-71-en-el-tercer-trimestre-y-acumula-un-61-a-septiembre-pero-persiste-el-desafio-del-empleo/",
     "en_boletin": false,
     "en_ventana": true
    },
@@ -262,15 +262,15 @@
     "url": "https://www.laestrella.com.pa/economia/gobierno-autoriza-nuevos-prestamos-por-hasta-392-millones-a-dos-semanas-de-cerrar-2026-BI28021000",
     "fuente": "La Estrella de Panamá"
    },
-   "oportunidades": "El récord de empleo con salarios bajos apunta a la necesidad de elevar la productividad; el préstamo para la transición energética puede sumar formación en competencias verdes."
+   "oportunidades": "El crecimiento se concentra en logística y servicios, lo que da interés a la diversificación industrial; el préstamo para la transición energética puede apoyar la eficiencia en empresas."
   },
   "320": {
    "nombre": "Guatemala",
    "principal": {
-    "texto": "El país mejoró 8,7 % su calificación en el Índice Internacional de Derechos de Propiedad, pero sigue entre los de bajo desempeño.",
+    "texto": "Exportadores ven oportunidades para vender más café, frutas y cacao a Canadá, aunque las pymes tienen dificultades para cumplir los requisitos.",
     "fuente": "Prensa Libre",
-    "fecha": "2026-12-16",
-    "url": "https://www.prensalibre.com/economia/guatemala-mejora-en-derechos-de-propiedad-pero-debe-superar-cinco-desafios-para-atraer-inversiones/",
+    "fecha": "2026-12-17",
+    "url": "https://www.prensalibre.com/guatemala/guatemala-no-se-detiene/exportadores-pueden-subir-ventas-de-cafe-y-cacao-a-canada-pero-piden-apoyo-al-maga/",
     "en_boletin": false,
     "en_ventana": true
    },
@@ -282,15 +282,15 @@
     "url": null,
     "fuente": null
    },
-   "oportunidades": "La mejora en derechos de propiedad puede aprovecharse con apoyo a la propiedad intelectual y la calidad en las pymes; no hay financiamiento reciente registrado que la acompañe."
+   "oportunidades": "Las barreras que enfrentan las pymes exportadoras apuntan a un campo habitual de cooperación: calidad, certificación y cumplimiento de normas en café y cacao."
   },
   "558": {
    "nombre": "Nicaragua",
    "principal": {
-    "texto": "Nicaragua respondió a Colombia que romper relaciones no la libera de cumplir los fallos internacionales sobre su disputa marítima.",
+    "texto": "La reforma del presupuesto de 2026 recortó unos US$ 125 millones a proyectos vinculados con préstamos y empresas de China.",
     "fuente": "Infobae",
-    "fecha": "2026-12-15",
-    "url": "https://www.infobae.com/nicaragua/2026/12/15/regimen-de-nicaragua-responde-a-la-ruptura-diplomatica-anunciada-por-colombia/",
+    "fecha": "2026-12-16",
+    "url": "https://www.infobae.com/nicaragua/2026/12/16/reforma-presupuestaria-de-nicaragua-recorto-usd-12496-millones-a-proyectos-ligados-a-empresas-chinas/",
     "en_boletin": false,
     "en_ventana": true
    },
@@ -302,35 +302,35 @@
     "url": null,
     "fuente": null
    },
-   "oportunidades": "La tensión diplomática con Colombia y la falta de financiamiento reciente limitan la cooperación; por ahora, la opción es seguir la evolución del comercio y las zonas francas."
+   "oportunidades": "Los retrasos en la ejecución de obras muestran el valor de fortalecer la preparación de proyectos; no se registran operaciones recientes que orienten una oportunidad más concreta."
   },
   "340": {
    "nombre": "Honduras",
    "principal": {
-    "texto": "El subsecretario de Estado de EE. UU., Christopher Landau, visita Honduras para hablar de inversión y oportunidades comerciales con el presidente Asfura.",
+    "texto": "Estados Unidos anunció unos US$ 300 millones no reembolsables para infraestructura energética; los proyectos aún deben negociarse.",
     "fuente": "Infobae",
-    "fecha": "2026-12-15",
-    "url": "https://www.infobae.com/honduras/2026/12/16/christopher-landau-se-reunira-con-nasry-asfura-y-tomas-zambrano-en-honduras-para-impulsar-inversiones-de-eeuu/",
+    "fecha": "2026-12-16",
+    "url": "https://www.infobae.com/honduras/2026/12/16/estados-unidos-anuncia-inversion-no-reembolsable-de-usd-300-millones-para-infraestructura-energetica-de-honduras/",
     "en_boletin": false,
     "en_ventana": true
    },
    "financiamiento": {
-    "texto": "Estrategia de País 2027–2031, con financiamiento para el sector público y privado.",
-    "institucion": "Grupo BID (público)",
-    "monto": "US$ 2.407 millones (estimado 2027–2031)",
+    "texto": "Posible nuevo programa de la Cuenta del Milenio para infraestructura energética, por negociar.",
+    "institucion": "Corporación del Desafío del Milenio (EE. UU., público)",
+    "monto": "Unos US$ 300 millones (anunciado)",
     "fecha": "2026-12-15",
-    "url": "https://www.infobae.com/honduras/2026/12/15/el-bid-aprueba-estrategia-de-cooperacion-para-honduras-por-mas-de-2400-millones-de-dolares/",
+    "url": "https://www.infobae.com/honduras/2026/12/16/estados-unidos-anuncia-inversion-no-reembolsable-de-usd-300-millones-para-infraestructura-energetica-de-honduras/",
     "fuente": "Infobae"
    },
-   "oportunidades": "La nueva estrategia del BID incluye inversión privada, emprendimiento e innovación, una base para vincular a las pymes hondureñas con los inversionistas que busca el Gobierno."
+   "oportunidades": "Una electricidad más confiable favorecería a la industria; la negociación de los proyectos permite plantear eficiencia energética y energía limpia para usos productivos."
   },
   "188": {
    "nombre": "Costa Rica",
    "principal": {
-    "texto": "La industria alimentaria que abastece al mercado local acumula diez meses de contracción en 2026 y pide reformas de competitividad.",
-    "fuente": "La Nación (Costa Rica)",
-    "fecha": "2026-12-15",
-    "url": "https://www.nacion.com/economia/industria-alimentaria-acumula-diez-meses-de/7CPANMVA7NEYDKI6KKBE5DDTPU/story/",
+    "texto": "El Gobierno anunció cuatro medidas de emergencia tras el cierre de 11 fincas bananeras y el despido de unos 3.000 trabajadores.",
+    "fuente": "Infobae",
+    "fecha": "2026-12-16",
+    "url": "https://www.infobae.com/costa-rica/2026/12/17/gobierno-de-costa-rica-anuncia-cuatro-medidas-de-emergencia-tras-el-cierre-de-11-fincas-bananeras-y-el-despido-de-3000-trabajadores/",
     "en_boletin": false,
     "en_ventana": true
    },
@@ -342,7 +342,7 @@
     "url": "https://www.elfinancierocr.com/economia-y-politica/san-jose-recibira-25-millones-del-bid-para/XJ7OG3JAFZCJHEEIWUUESK3PGM/story/",
     "fuente": "El Financiero (Costa Rica)"
    },
-   "oportunidades": "El contraste entre la industria alimentaria local, en caída, y la de zonas francas, en alza, invita a cerrar brechas de productividad y enlazar a las pymes con los exportadores."
+   "oportunidades": "El cierre de fincas bananeras pone el foco en la reconversión productiva y la formación laboral en el Caribe, con opciones en procesamiento y valor agregado."
   }
  }
 }
