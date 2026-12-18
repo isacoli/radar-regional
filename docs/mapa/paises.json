@@ -1,16 +1,16 @@
 {
- "actualizado": "2026-12-17",
- "ventana": "16 dic 07:01 → 17 dic 07:00 (ventana del N.º 56)",
+ "actualizado": "2026-12-18",
+ "ventana": "17 dic 07:01 → 18 dic 07:00 (ventana del N.º 57)",
  "fuente": "Noticia del día por país (incluida o no en el boletín, solo fuentes de confianza) y financiamiento de los últimos 30 días",
  "nota_oportunidades": "Las oportunidades son un análisis orientativo del Radar a partir de la noticia y el financiamiento del país; no constituyen una posición oficial de la ONUDI.",
  "paises": {
   "604": {
    "nombre": "Perú",
    "principal": {
-    "texto": "PRODUCE financiará 35 iniciativas de economía circular en la industria textil, del cuero y de la madera, con más de S/ 1 millón.",
+    "texto": "Perú y Corea del Sur firmaron acuerdos para apoyar startups vía ProInnóvate, evaluar un centro de entrenamiento para la industria naval y promover el comercio.",
     "fuente": "PRODUCE (gob.pe)",
-    "fecha": "2026-12-16",
-    "url": "https://www.gob.pe/institucion/produce/noticias/1489060-produce-destina-mas-de-s-1-millon-a-35-iniciativas-para-impulsar-la-economia-circular-en-la-industria-manufacturera",
+    "fecha": "2026-12-17",
+    "url": "https://www.gob.pe/institucion/produce/noticias/1489422-peru-y-corea-del-sur-fortalecen-cooperacion-para-impulsar-startups-y-desarrollar-la-industria-naval",
     "en_boletin": true,
     "en_ventana": true
    },
@@ -22,15 +22,15 @@
     "url": "https://gestion.pe/economia/petroperu-se-concreta-acuerdo-para-recibir-financiamiento-hasta-por-us-2000-millones-para-que-se-usaran-noticia/",
     "fuente": "Gestión"
    },
-   "oportunidades": "El concurso de economía circular y la meta de 1.000 empresas en producción más limpia abren espacio para la asistencia técnica a pymes manufactureras y la medición de resultados; la liquidez de Petroperú sostiene el suministro energético."
+   "oportunidades": "La cooperación con Corea en startups e industria naval abre espacio para acompañar transferencia tecnológica y formación técnica en manufactura; la liquidez de Petroperú sostiene el suministro de combustibles para la industria."
   },
   "170": {
    "nombre": "Colombia",
    "principal": {
-    "texto": "Colombia y Estados Unidos cerraron un acuerdo: exportaciones por US$ 2.099,5 millones dejarán de pagar el arancel adicional de 12,5 %.",
-    "fuente": "MinCIT",
-    "fecha": "2026-12-16",
-    "url": "https://www.mincit.gov.co/prensa/noticias/comercio/acuerdo-arancel-cero-colombia-y-estados-unidos",
+    "texto": "Moody's cambió a negativa la perspectiva de Colombia y mantuvo la nota Baa3, el último escalón del grado de inversión, por dudas sobre el ajuste fiscal.",
+    "fuente": "El Tiempo",
+    "fecha": "2026-12-17",
+    "url": "https://www.eltiempo.com/economia/sectores/moody-s-cambia-a-negativa-la-perspectiva-de-colombia-y-eleva-el-riesgo-de-perder-el-grado-de-inversion-3610234",
     "en_boletin": true,
     "en_ventana": true
    },
@@ -42,15 +42,15 @@
     "url": "https://www.larepublica.co/finanzas/entrevista-con-carolina-cardenas-representante-de-ifc-en-colombia-4548750",
     "fuente": "La República"
    },
-   "oportunidades": "El mejor acceso a Estados Unidos para confecciones, palma y madera trabajada da valor al apoyo en calidad, trazabilidad y productividad; el interés de la IFC en las pymes puede complementarlo."
+   "oportunidades": "Con menos margen fiscal, la cooperación técnica y el financiamiento multilateral ganan peso; la operación de la IFC para empresas tecnológicas abre espacio para apoyar la innovación en mipymes."
   },
   "218": {
    "nombre": "Ecuador",
    "principal": {
-    "texto": "La Corte Constitucional halló incompatibles diez disposiciones del acuerdo comercial con Estados Unidos y pidió modificarlas antes de ratificarlo.",
+    "texto": "El acuerdo comercial de Ecuador con Corea del Sur entraría en vigor el 28 de diciembre, con arancel cero para 9.876 productos ecuatorianos.",
     "fuente": "Primicias",
-    "fecha": "2026-12-16",
-    "url": "https://www.primicias.ec/economia/acuerdo-comercial-reciproco-ecuador-estados-unidos-aclaracion-dictamen-corte-139641/",
+    "fecha": "2026-12-18",
+    "url": "https://www.primicias.ec/economia/acuerdo-comercial-corea-vigencia-ultima-semana-diciembre-139711/",
     "en_boletin": true,
     "en_ventana": true
    },
@@ -62,35 +62,35 @@
     "url": "https://www.primicias.ec/economia/empresas/nueva-planta-hibrida-energia-solar-termoelectrica-sangolqui-139526/",
     "fuente": "Primicias"
    },
-   "oportunidades": "La revisión del acuerdo con Estados Unidos mantiene vigente la necesidad de reforzar normas técnicas y calidad; la microrred de Enkador sigue como referencia de energía limpia para la industria."
+   "oportunidades": "La entrada en vigor del acuerdo con Corea abre espacio para apoyar a exportadores en calidad y normas técnicas; la microrred industrial de Enkador es un caso de autogeneración limpia replicable."
   },
   "068": {
    "nombre": "Bolivia",
    "principal": {
-    "texto": "El Senado sancionó la Ley de Inversiones, que crea la agencia Proinversión Bolivia y una ventanilla digital de trámites.",
-    "fuente": "El Deber",
-    "fecha": "2026-12-16",
-    "url": "https://eldeber.com.bo/pais/ley-inversiones-supera-ultimo-tramite-legislativo-pasa-ejecutivo-promulgacion_1797473825",
+    "texto": "El FMI aprobó un segundo desembolso de US$ 214 millones para Bolivia tras la primera revisión de su programa de US$ 1.900 millones.",
+    "fuente": "ABI",
+    "fecha": "2026-12-17",
+    "url": "https://abi.bo/fmi-anuncia-segundo-desembolso-inmediato-de-us-214-millones-para-bolivia/",
     "en_boletin": true,
     "en_ventana": true
    },
    "financiamiento": {
-    "texto": "Préstamo para asegurar el consumo básico de gas licuado de los hogares vulnerables.",
-    "institucion": "BID (público)",
-    "monto": "US$ 400 millones",
-    "fecha": "2026-12-15",
-    "url": "https://www.lostiempos.com/actualidad/economia/20261215/bid-aprueba-us-400-millones-asegurar-acceso-hogares-vulnerables-al-glp",
-    "fuente": "Los Tiempos"
+    "texto": "El Senado sancionó el crédito para la planta solar Chichas (120 MW) en Tupiza, Potosí, ejecutada por ENDE.",
+    "institucion": "CAF (público)",
+    "monto": "US$ 110 millones",
+    "fecha": "2026-12-17",
+    "url": "https://abi.bo/senado-sanciona-cuatro-proyectos-de-financiamiento-para-energia-desarrollo-economico-y-conectividad-vial/",
+    "fuente": "ABI"
    },
-   "oportunidades": "La nueva agencia de inversiones y la ley de financiamiento climático, ambas por promulgar, podrían abrir espacio para asistencia en promoción de inversiones y proyectos industriales sostenibles."
+   "oportunidades": "La planta solar Chichas y la estabilización macroeconómica abren espacio para apoyar el uso industrial de energía renovable y la eficiencia energética en la industria."
   },
   "076": {
    "nombre": "Brasil",
    "principal": {
-    "texto": "El Senado aprobó la Política Nacional de Economía Circular, aplicable a la industria, y la envió a sanción presidencial.",
-    "fuente": "Folha de S.Paulo",
-    "fecha": "2026-12-16",
-    "url": "https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/senado-aprova-politica-nacional-para-estimular-economia-circular-no-pais.shtml",
+    "texto": "La OMC abrió un panel para examinar los aranceles adicionales de 25 % y 12,5 % de EE. UU. a Brasil; el ministro de Hacienda celebró la decisión.",
+    "fuente": "Agência Brasil",
+    "fecha": "2026-12-17",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-elogia-decisao-da-omc-sobre-tarifas-dos-eua-ao-brasil",
     "en_boletin": true,
     "en_ventana": true
    },
@@ -102,7 +102,7 @@
     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fundo-amazonia-destina-r-96-milhoes-para-projetos-sustentaveis",
     "fuente": "Agência Brasil"
    },
-   "oportunidades": "La política de economía circular es un referente regulatorio para los países andinos; los proyectos productivos del Fondo Amazonia suman experiencias de valor agregado sostenible."
+   "oportunidades": "El litigio comercial con EE. UU. refuerza el interés en diversificar mercados y cadenas regionales de valor; los proyectos productivos sostenibles del Fondo Amazonia son una referencia de bioeconomía."
   },
   "152": {
    "nombre": "Chile",
@@ -112,7 +112,7 @@
     "fecha": "2026-12-16",
     "url": "http://www.df.cl/empresas/mineria/gobierno-confirma-que-sma-formulara-cargos-contra-anglo-american-y-minera",
     "en_boletin": false,
-    "en_ventana": true
+    "en_ventana": false
    },
    "financiamiento": {
     "texto": "Precalificación internacional para construir el embalse Nueva La Punilla.",
@@ -127,10 +127,10 @@
   "032": {
    "nombre": "Argentina",
    "principal": {
-    "texto": "Pampa Energía consiguió US$ 1.585 millones para construir en Bahía Blanca una planta de urea de 2,1 millones de toneladas anuales.",
-    "fuente": "Bloomberg Línea",
-    "fecha": "2026-12-16",
-    "url": "https://www.bloomberglinea.com/latinoamerica/argentina/pampa-cierra-el-segundo-mayor-project-finance-en-la-historia-argentina-para-su-planta-de-urea/",
+    "texto": "El Senado aprobó con cambios el «Súper RIGI» para inversiones de más de US$ 1.000 millones en industrias nuevas; el texto vuelve a Diputados.",
+    "fuente": "Infobae",
+    "fecha": "2026-12-18",
+    "url": "https://www.infobae.com/economia/2026/12/18/una-por-una-todas-las-claves-del-super-rigi-y-los-cambios-que-propone-el-senado/",
     "en_boletin": true,
     "en_ventana": true
    },
@@ -142,7 +142,7 @@
     "url": "https://www.bloomberglinea.com/latinoamerica/argentina/pampa-cierra-el-segundo-mayor-project-finance-en-la-historia-argentina-para-su-planta-de-urea/",
     "fuente": "Bloomberg Línea"
    },
-   "oportunidades": "La planta de urea es un caso de industrialización del gas con banca multilateral; ofrece lecciones sobre proveedores locales, eficiencia energética y fertilizantes para la región."
+   "oportunidades": "El régimen para industrias nuevas y la planta de urea de Pampa ofrecen referencias sobre incentivos a grandes inversiones y encadenamientos con proveedores locales."
   },
   "484": {
    "nombre": "México",
@@ -152,7 +152,7 @@
     "fecha": "2026-12-16",
     "url": "https://www.bloomberglinea.com/latinoamerica/mexico/mexico-y-eeuu-estiran-las-negociaciones-al-ultimo-minuto-del-ano-para-llegar-a-un-acuerdo-arancelario/",
     "en_boletin": false,
-    "en_ventana": true
+    "en_ventana": false
    },
    "financiamiento": {
     "texto": "Financiamiento de largo plazo para proyectos de generación eléctrica.",
@@ -172,7 +172,7 @@
     "fecha": "2026-12-16",
     "url": "https://www.elnacional.com/2026/12/pdvsa-firmo-contrato-con-repsol-ongc-y-reliance-para-producir-gas-y-petroleo-en-la-faja-del-orinoco/",
     "en_boletin": false,
-    "en_ventana": true
+    "en_ventana": false
    },
    "financiamiento": {
     "texto": "Inversión estimada para producir crudo y gas en el campo Petrocarabobo, en la Faja del Orinoco.",
@@ -192,7 +192,7 @@
     "fecha": "2026-12-16",
     "url": "https://ladiaria.com.uy/economia/articulo/2026/12/la-economia-se-recupero-en-el-tercer-trimestre/",
     "en_boletin": false,
-    "en_ventana": true
+    "en_ventana": false
    },
    "financiamiento": {
     "texto": "Nuevo servicio ferroviario de carga con siete locomotoras Wabtec y terminales de transferencia, para llevar cargas de Argentina, Brasil y Paraguay al puerto de Montevideo.",
@@ -212,7 +212,7 @@
     "fecha": "2026-12-16",
     "url": "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/17/mipymes-podran-acceder-a-creditos-a-plazo-largo-y-periodo-de-gracia/",
     "en_boletin": false,
-    "en_ventana": true
+    "en_ventana": false
    },
    "financiamiento": {
     "texto": "Préstamo para el crecimiento y el empleo impulsados por el sector privado, sancionado por Diputados.",
@@ -232,7 +232,7 @@
     "fecha": "2026-12-16",
     "url": "https://www.infobae.com/el-salvador/2026/12/16/la-manufactura-aporto-127-del-producto-interno-bruto-de-el-salvador-en-el-primer-semestre/",
     "en_boletin": false,
-    "en_ventana": true
+    "en_ventana": false
    },
    "financiamiento": {
     "texto": "Segunda fase del programa para mejorar el clima de negocios, con servicios digitales y tres centros aduaneros.",
@@ -252,7 +252,7 @@
     "fecha": "2026-12-16",
     "url": "https://www.prensa.com/economia/panama-crece-71-en-el-tercer-trimestre-y-acumula-un-61-a-septiembre-pero-persiste-el-desafio-del-empleo/",
     "en_boletin": false,
-    "en_ventana": true
+    "en_ventana": false
    },
    "financiamiento": {
     "texto": "El Gobierno autorizó contratar un préstamo para la segunda fase del programa de transición energética.",
@@ -272,7 +272,7 @@
     "fecha": "2026-12-17",
     "url": "https://www.prensalibre.com/guatemala/guatemala-no-se-detiene/exportadores-pueden-subir-ventas-de-cafe-y-cacao-a-canada-pero-piden-apoyo-al-maga/",
     "en_boletin": false,
-    "en_ventana": true
+    "en_ventana": false
    },
    "financiamiento": {
     "texto": "No se registran operaciones de financiamiento en los últimos 30 días.",
@@ -292,7 +292,7 @@
     "fecha": "2026-12-16",
     "url": "https://www.infobae.com/nicaragua/2026/12/16/reforma-presupuestaria-de-nicaragua-recorto-usd-12496-millones-a-proyectos-ligados-a-empresas-chinas/",
     "en_boletin": false,
-    "en_ventana": true
+    "en_ventana": false
    },
    "financiamiento": {
     "texto": "No se registran operaciones de financiamiento en los últimos 30 días.",
@@ -312,7 +312,7 @@
     "fecha": "2026-12-16",
     "url": "https://www.infobae.com/honduras/2026/12/16/estados-unidos-anuncia-inversion-no-reembolsable-de-usd-300-millones-para-infraestructura-energetica-de-honduras/",
     "en_boletin": false,
-    "en_ventana": true
+    "en_ventana": false
    },
    "financiamiento": {
     "texto": "Posible nuevo programa de la Cuenta del Milenio para infraestructura energética, por negociar.",
@@ -332,7 +332,7 @@
     "fecha": "2026-12-16",
     "url": "https://www.infobae.com/costa-rica/2026/12/17/gobierno-de-costa-rica-anuncia-cuatro-medidas-de-emergencia-tras-el-cierre-de-11-fincas-bananeras-y-el-despido-de-3000-trabajadores/",
     "en_boletin": false,
-    "en_ventana": true
+    "en_ventana": false
    },
    "financiamiento": {
     "texto": "Préstamo directo a la Municipalidad de San José para renovar el centro histórico y fortalecer sus finanzas.",

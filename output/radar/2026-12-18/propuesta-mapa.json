@@ -1,0 +1,127 @@
+{
+ "generado": "2026-12-18",
+ "estado": "aplicada",
+ "nota": "Cambios del N.º 57: noticia principal y oportunidades de Perú, Colombia, Ecuador, Bolivia, Brasil y Argentina; financiamiento de Bolivia. Los otros 11 países conservan su noticia más reciente (marcada fuera de ventana).",
+ "paises": {
+  "604": {
+   "nombre": "Perú",
+   "principal": {
+    "texto": "Perú y Corea del Sur firmaron acuerdos para apoyar startups vía ProInnóvate, evaluar un centro de entrenamiento para la industria naval y promover el comercio.",
+    "fuente": "PRODUCE (gob.pe)",
+    "fecha": "2026-12-17",
+    "url": "https://www.gob.pe/institucion/produce/noticias/1489422-peru-y-corea-del-sur-fortalecen-cooperacion-para-impulsar-startups-y-desarrollar-la-industria-naval",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Contratos de financiamiento para capital de trabajo, inventarios de combustibles y continuidad operativa; el desembolso está sujeto a condiciones previas.",
+    "institucion": "Petroperú, con ProInversión (público)",
+    "monto": "US$ 2.000 millones",
+    "fecha": "2026-12-16",
+    "url": "https://gestion.pe/economia/petroperu-se-concreta-acuerdo-para-recibir-financiamiento-hasta-por-us-2000-millones-para-que-se-usaran-noticia/",
+    "fuente": "Gestión"
+   },
+   "oportunidades": "La cooperación con Corea en startups e industria naval abre espacio para acompañar transferencia tecnológica y formación técnica en manufactura; la liquidez de Petroperú sostiene el suministro de combustibles para la industria."
+  },
+  "170": {
+   "nombre": "Colombia",
+   "principal": {
+    "texto": "Moody's cambió a negativa la perspectiva de Colombia y mantuvo la nota Baa3, el último escalón del grado de inversión, por dudas sobre el ajuste fiscal.",
+    "fuente": "El Tiempo",
+    "fecha": "2026-12-17",
+    "url": "https://www.eltiempo.com/economia/sectores/moody-s-cambia-a-negativa-la-perspectiva-de-colombia-y-eleva-el-riesgo-de-perder-el-grado-de-inversion-3610234",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Operación para financiar empresas tecnológicas de alto crecimiento; la IFC aporta hasta US$ 30 millones y prevé movilizar otros US$ 70 millones.",
+    "institucion": "IFC (Grupo Banco Mundial) y BBVA Spark",
+    "monto": "Hasta US$ 100 millones",
+    "fecha": "2026-12-17",
+    "url": "https://www.larepublica.co/finanzas/entrevista-con-carolina-cardenas-representante-de-ifc-en-colombia-4548750",
+    "fuente": "La República"
+   },
+   "oportunidades": "Con menos margen fiscal, la cooperación técnica y el financiamiento multilateral ganan peso; la operación de la IFC para empresas tecnológicas abre espacio para apoyar la innovación en mipymes."
+  },
+  "218": {
+   "nombre": "Ecuador",
+   "principal": {
+    "texto": "El acuerdo comercial de Ecuador con Corea del Sur entraría en vigor el 28 de diciembre, con arancel cero para 9.876 productos ecuatorianos.",
+    "fuente": "Primicias",
+    "fecha": "2026-12-18",
+    "url": "https://www.primicias.ec/economia/acuerdo-comercial-corea-vigencia-ultima-semana-diciembre-139711/",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Microrred industrial de 13,23 MW en Sangolquí, con parte de los recursos del Banco del Pacífico.",
+    "institucion": "Enkador (inversión privada)",
+    "monto": "US$ 14 millones",
+    "fecha": "2026-12-15",
+    "url": "https://www.primicias.ec/economia/empresas/nueva-planta-hibrida-energia-solar-termoelectrica-sangolqui-139526/",
+    "fuente": "Primicias"
+   },
+   "oportunidades": "La entrada en vigor del acuerdo con Corea abre espacio para apoyar a exportadores en calidad y normas técnicas; la microrred industrial de Enkador es un caso de autogeneración limpia replicable."
+  },
+  "068": {
+   "nombre": "Bolivia",
+   "principal": {
+    "texto": "El FMI aprobó un segundo desembolso de US$ 214 millones para Bolivia tras la primera revisión de su programa de US$ 1.900 millones.",
+    "fuente": "ABI",
+    "fecha": "2026-12-17",
+    "url": "https://abi.bo/fmi-anuncia-segundo-desembolso-inmediato-de-us-214-millones-para-bolivia/",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "El Senado sancionó el crédito para la planta solar Chichas (120 MW) en Tupiza, Potosí, ejecutada por ENDE.",
+    "institucion": "CAF (público)",
+    "monto": "US$ 110 millones",
+    "fecha": "2026-12-17",
+    "url": "https://abi.bo/senado-sanciona-cuatro-proyectos-de-financiamiento-para-energia-desarrollo-economico-y-conectividad-vial/",
+    "fuente": "ABI"
+   },
+   "oportunidades": "La planta solar Chichas y la estabilización macroeconómica abren espacio para apoyar el uso industrial de energía renovable y la eficiencia energética en la industria."
+  },
+  "076": {
+   "nombre": "Brasil",
+   "principal": {
+    "texto": "La OMC abrió un panel para examinar los aranceles adicionales de 25 % y 12,5 % de EE. UU. a Brasil; el ministro de Hacienda celebró la decisión.",
+    "fuente": "Agência Brasil",
+    "fecha": "2026-12-17",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-elogia-decisao-da-omc-sobre-tarifas-dos-eua-ao-brasil",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Contratos de 40 proyectos productivos sostenibles en la Amazonia.",
+    "institucion": "Fondo Amazonia / BNDES (público)",
+    "monto": "R$ 96,6 millones",
+    "fecha": "2026-12-15",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fundo-amazonia-destina-r-96-milhoes-para-projetos-sustentaveis",
+    "fuente": "Agência Brasil"
+   },
+   "oportunidades": "El litigio comercial con EE. UU. refuerza el interés en diversificar mercados y cadenas regionales de valor; los proyectos productivos sostenibles del Fondo Amazonia son una referencia de bioeconomía."
+  },
+  "032": {
+   "nombre": "Argentina",
+   "principal": {
+    "texto": "El Senado aprobó con cambios el «Súper RIGI» para inversiones de más de US$ 1.000 millones en industrias nuevas; el texto vuelve a Diputados.",
+    "fuente": "Infobae",
+    "fecha": "2026-12-18",
+    "url": "https://www.infobae.com/economia/2026/12/18/una-por-una-todas-las-claves-del-super-rigi-y-los-cambios-que-propone-el-senado/",
+    "en_boletin": true,
+    "en_ventana": true
+   },
+   "financiamiento": {
+    "texto": "Préstamo a Pampa Energía para su planta de urea en Bahía Blanca, junto con seis bancos internacionales.",
+    "institucion": "IFC y BID Invest, con banca privada",
+    "monto": "US$ 1.585 millones",
+    "fecha": "2026-12-16",
+    "url": "https://www.bloomberglinea.com/latinoamerica/argentina/pampa-cierra-el-segundo-mayor-project-finance-en-la-historia-argentina-para-su-planta-de-urea/",
+    "fuente": "Bloomberg Línea"
+   },
+   "oportunidades": "El régimen para industrias nuevas y la planta de urea de Pampa ofrecen referencias sobre incentivos a grandes inversiones y encadenamientos con proveedores locales."
+  }
+ }
+}

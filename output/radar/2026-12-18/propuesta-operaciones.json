@@ -1,0 +1,66 @@
+{
+ "generado": "2026-12-18",
+ "estado": "aplicada",
+ "nuevas": [
+  {
+   "fecha": "2026-12-17",
+   "pais": "Bolivia",
+   "iso": "BO",
+   "publico_privado": "Público",
+   "institucion": "Fondo Monetario Internacional (FMI)",
+   "tipo_institucion": "Organismo financiero internacional",
+   "monto_usd_millones": 214,
+   "monto_original": "US$ 214 millones (segundo desembolso)",
+   "sector": "Gobernanza y finanzas públicas",
+   "descripcion": "El Directorio concluyó la primera revisión del Servicio Ampliado y aprobó un segundo desembolso inmediato; Bolivia suma unos US$ 428 millones del programa de US$ 1.900 millones.",
+   "fuente": "ABI",
+   "url": "https://abi.bo/fmi-anuncia-segundo-desembolso-inmediato-de-us-214-millones-para-bolivia/",
+   "nota": "Actualiza el acuerdo a nivel técnico del 26 nov 2026 (US$ 212 millones), cuyo monto quedó en null para no duplicar.",
+   "instrumento": "Préstamo",
+   "estado": "Aprobado",
+   "relevancia_onudi": "Baja",
+   "lectura": "Sostiene la estabilización y el acceso a divisas del que dependen las importaciones de insumos industriales."
+  },
+  {
+   "fecha": "2026-12-17",
+   "pais": "Bolivia",
+   "iso": "BO",
+   "publico_privado": "Público",
+   "institucion": "CAF",
+   "tipo_institucion": "Banco multilateral de desarrollo",
+   "monto_usd_millones": 110,
+   "monto_original": "US$ 110 millones",
+   "sector": "Energía",
+   "descripcion": "Crédito para la planta solar Chichas (120 MW, unos 195.000 paneles) en Tupiza, Potosí, ejecutada por ENDE en 27 meses; sancionado por el Senado.",
+   "fuente": "ABI",
+   "url": "https://abi.bo/senado-sanciona-cuatro-proyectos-de-financiamiento-para-energia-desarrollo-economico-y-conectividad-vial/",
+   "nota": "Pasa al Ejecutivo para su promulgación.",
+   "instrumento": "Préstamo",
+   "estado": "Aprobado",
+   "relevancia_onudi": "Media",
+   "lectura": "Sería la mayor planta solar del país y amplía la oferta de energía renovable disponible para la industria."
+  },
+  {
+   "fecha": "2026-12-17",
+   "pais": "Bolivia",
+   "iso": "BO",
+   "publico_privado": "Público",
+   "institucion": "Banco Mundial, BID y CAF",
+   "tipo_institucion": "Multilateral",
+   "monto_usd_millones": null,
+   "monto_original": "Hasta US$ 500 millones (Banco Mundial), US$ 250 millones (BID) y hasta US$ 95 millones (CAF)",
+   "sector": "Gobernanza y finanzas públicas",
+   "descripcion": "El Senado sancionó los créditos de apoyo a políticas de sostenibilidad fiscal y crecimiento (Banco Mundial y BID) y el de obras complementarias en la carretera Santa Bárbara–Caranavi (CAF).",
+   "fuente": "ABI",
+   "url": "https://abi.bo/senado-sanciona-cuatro-proyectos-de-financiamiento-para-energia-desarrollo-economico-y-conectividad-vial/",
+   "nota": "Monto en null: estos créditos ya están contados en el registro del 12 dic 2026 (aprobación en Diputados, hasta US$ 1.345 millones). Pasan al Ejecutivo para su promulgación.",
+   "instrumento": "Préstamo",
+   "estado": "Aprobado",
+   "relevancia_onudi": "Baja",
+   "lectura": "Completa el trámite legislativo del financiamiento que respalda la estabilización fiscal de Bolivia."
+  }
+ ],
+ "modificadas": [
+  "Bolivia · FMI · 2026-11-26: monto_usd_millones → null (actualizado por el registro del 17 dic)"
+ ]
+}
